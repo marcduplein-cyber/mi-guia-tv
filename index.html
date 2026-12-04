@@ -89,7 +89,8 @@
       border-top: none;
       border-left: 1px dashed #334155;
       padding-left: 16px;
-      min-width: 240px;
+      min-width: 260px;
+      max-height: 200px;
     }
     @media (max-width: 680px) {
       .grid.vista-lista .card {
@@ -103,6 +104,7 @@
         padding-top: 10px;
         min-width: 0;
         width: 100%;
+        box-sizing: border-box;
       }
     }
     .card {
@@ -190,6 +192,9 @@
       padding-top: 10px;
       border-top: 1px dashed #334155;
       font-size: 0.85rem;
+      max-height: 185px;
+      overflow-y: auto;
+      padding-right: 4px;
     }
     .sig-item {
       display: flex;
@@ -247,7 +252,7 @@
       "41 · Teledeporte"
     ];
 
-    const NUM_SIGUIENTES = 3;
+    const LIMITAR_HASTA_CORTE = true;
     const MOSTRAR_DESCRIPCION = true;
 
     let datosGuia = null;
@@ -282,6 +287,18 @@
       return d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
     }
 
+    function obtenerLimiteFuturoTs() {
+      const ahoraDate = new Date();
+      const limite = new Date(ahoraDate);
+      limite.setHours(4, 0, 0, 0);
+
+      if (ahoraDate >= limite) {
+        limite.setDate(limite.getDate() + 1);
+      }
+
+      return limite.getTime() / 1000;
+    }
+
     function obtenerCanalesOrdenados(canalesObj) {
       const todos = Object.keys(canalesObj);
       if (!ORDEN_CANALES.length) return todos;
@@ -293,6 +310,7 @@
 
     function renderizar() {
       const ahora = Date.now() / 1000;
+      const limiteFuturo = obtenerLimiteFuturoTs();
       const relojEl = document.getElementById('reloj');
       if (relojEl) {
         relojEl.textContent = new Date().toLocaleTimeString('es-ES', {
@@ -315,11 +333,14 @@
         const programas = datosGuia.canales[canal] || [];
         const idxActual = programas.findIndex(p => p.inicio <= ahora && p.fin > ahora);
         const actual = idxActual !== -1 ? programas[idxActual] : null;
-        const siguientes = NUM_SIGUIENTES > 0
-          ? (idxActual !== -1
-              ? programas.slice(idxActual + 1, idxActual + 1 + NUM_SIGUIENTES)
-              : programas.filter(p => p.inicio > ahora).slice(0, NUM_SIGUIENTES))
-          : [];
+
+        const candidatosFuturos = idxActual !== -1
+          ? programas.slice(idxActual + 1)
+          : programas.filter(p => p.inicio > ahora);
+
+        const siguientes = LIMITAR_HASTA_CORTE
+          ? candidatosFuturos.filter(p => p.inicio <= limiteFuturo)
+          : candidatosFuturos;
 
         let porcentaje = 0;
         if (actual && actual.fin > actual.inicio) {
