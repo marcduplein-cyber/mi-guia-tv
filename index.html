@@ -412,4 +412,181 @@
 
     function obtenerLimiteFuturoTs() {
       const ahoraDate = new Date();
-      const limite = new
+      const limite = new Date(ahoraDate);
+      limite.setHours(4, 0, 0, 0);
+
+      if (ahoraDate >= limite) {
+        limite.setDate(limite.getDate() + 1);
+      }
+
+      return limite.getTime() / 1000;
+    }
+
+    function obtenerCanalesOrdenados(canalesObj) {
+      const todos = Object.keys(canalesObj);
+      if (!ORDEN_CANALES.length) return todos;
+
+      const enOrden = ORDEN_CANALES.filter(nombre => todos.includes(nombre));
+      const restantes = todos.filter(nombre => !ORDEN_CANALES.includes(nombre));
+      return [...enOrden, ...restantes];
+    }
+
+    function calcularPorcentaje(programa, ahora) {
+      if (!programa || programa.fin <= programa.inicio) return 0;
+      return Math.min(100, Math.max(0, ((ahora - programa.inicio) / (programa.fin - programa.inicio)) * 100));
+    }
+
+    function actualizarProgresosEnVivo(ahora, listaCanales) {
+      if (!datosGuia || !datosGuia.canales) return;
+      for (const canal of listaCanales) {
+        const programas = datosGuia.canales[canal] || [];
+        const actual = programas.find(p => p.inicio <= ahora && p.fin > ahora) || null;
+        const barra = document.querySelector(`.barra-progreso[data-canal="${CSS.escape(canal)}"]`);
+        if (barra && actual) {
+          barra.style.width = `${calcularPorcentaje(actual, ahora)}%`;
+        }
+      }
+    }
+
+    function escaparAtributo(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function renderizar(forzarReconstruccion = false) {
+      const ahoraDate = new Date();
+      const ahora = ahoraDate.getTime() / 1000;
+      const minutoActual = `${ahoraDate.getFullYear()}-${ahoraDate.getMonth()}-${ahoraDate.getDate()}-${ahoraDate.getHours()}-${ahoraDate.getMinutes()}`;
+
+      const relojEl = document.getElementById('reloj');
+      if (relojEl) {
+        relojEl.textContent = ahoraDate.toLocaleTimeString('es-ES', {
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit'
+        });
+      }
+
+      if (!datosGuia || !datosGuia.canales) return;
+      const contenedor = document.getElementById('contenedor');
+      if (!contenedor) return;
+
+      const listaCanales = obtenerCanalesOrdenados(datosGuia.canales);
+
+      if (!forzarReconstruccion && ultimoMinutoRender === minutoActual && contenedor.querySelector('.card')) {
+        actualizarProgresosEnVivo(ahora, listaCanales);
+        return;
+      }
+
+      ultimoMinutoRender = minutoActual;
+      indiceProgramas = {};
+
+      const posicionesScroll = {};
+      contenedor.querySelectorAll('.siguientes[data-canal]').forEach(el => {
+        posicionesScroll[el.dataset.canal] = el.scrollTop;
+      });
+
+      const limiteFuturo = obtenerLimiteFuturoTs();
+      contenedor.innerHTML = '';
+      aplicarVista();
+
+      for (const canal of listaCanales) {
+        const programas = datosGuia.canales[canal] || [];
+        const idxActual = programas.findIndex(p => p.inicio <= ahora && p.fin > ahora);
+        const actual = idxActual !== -1 ? programas[idxActual] : null;
+
+        const candidatosFuturos = idxActual !== -1
+          ? programas.slice(idxActual + 1)
+          : programas.filter(p => p.inicio > ahora);
+
+        const siguientes = LIMITAR_HASTA_CORTE
+          ? candidatosFuturos.filter(p => p.inicio <= limiteFuturo)
+          : candidatosFuturos;
+
+        const porcentaje = calcularPorcentaje(actual, ahora);
+
+        const partes = canal.split(' · ');
+        const tieneDial = partes.length > 1;
+        const dialHtml = tieneDial ? `<span class="dial">${escaparAtributo(partes[0])}</span>` : '';
+        const nombreLimpio = tieneDial ? partes.slice(1).join(' · ') : canal;
+
+        let actualHtml = '<div class="ahora-titulo">Sin información en este momento</div>';
+        if (actual) {
+          const claveActual = `${canal}__${actual.inicio}`;
+          indiceProgramas[claveActual] = actual;
+          const descHtml = MOSTRAR_DESCRIPCION
+            ? `<div class="ahora-desc">${escaparAtributo(actual.descripcion || 'Sin descripción disponible.')}</div>`
+            : '';
+
+          actualHtml = `
+            <div class="ahora-bloque prog-clicable" onclick="abrirModal('${escaparAtributo(canal)}', '${escaparAtributo(claveActual)}')">
+              <div class="ahora-hora">${formatearHora(actual.inicio)} - ${formatearHora(actual.fin)}</div>
+              <div class="ahora-titulo">${escaparAtributo(actual.titulo)}</div>
+              <div class="barra-fondo"><div class="barra-progreso" data-canal="${escaparAtributo(canal)}" style="width: ${porcentaje}%"></div></div>
+              ${descHtml}
+            </div>
+          `;
+        }
+
+        const sigHtml = siguientes.length
+          ? `<div class="siguientes" data-canal="${escaparAtributo(canal)}">
+              ${siguientes.map(s => {
+                const claveSig = `${canal}__${s.inicio}`;
+                indiceProgramas[claveSig] = s;
+                return `
+                  <div class="sig-item prog-clicable" onclick="abrirModal('${escaparAtributo(canal)}', '${escaparAtributo(claveSig)}')">
+                    <span class="sig-hora">${formatearHora(s.inicio)}</span>
+                    <span class="sig-titulo">${escaparAtributo(s.titulo)}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>`
+          : '';
+
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-actual">
+            <div class="canal-header">
+              <div class="canal-titulo-wrap">${dialHtml}<span class="canal-nombre">${escaparAtributo(nombreLimpio)}</span></div>
+              ${actual ? '<span class="badge-directo">En emisión</span>' : ''}
+            </div>
+            ${actualHtml}
+          </div>
+          ${sigHtml}
+        `;
+        contenedor.appendChild(card);
+      }
+
+      contenedor.querySelectorAll('.siguientes[data-canal]').forEach(el => {
+        if (posicionesScroll[el.dataset.canal] !== undefined) {
+          el.scrollTop = posicionesScroll[el.dataset.canal];
+        }
+      });
+    }
+
+    async function cargarDatos() {
+      try {
+        const res = await fetch('programacion.json?t=' + Date.now());
+        datosGuia = await res.json();
+        renderizar(true);
+      } catch (e) {
+        const contenedor = document.getElementById('contenedor');
+        if (contenedor) {
+          contenedor.innerHTML =
+            'Aún no se ha generado el archivo de programación. Ejecuta el flujo en la pestaña Actions de GitHub.';
+        }
+      }
+    }
+
+    aplicarVista();
+    cargarDatos();
+    setInterval(() => renderizar(false), 1000);
+    setInterval(cargarDatos, 300000);
+  </script>
+</body>
+</html>
