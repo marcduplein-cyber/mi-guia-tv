@@ -30,12 +30,18 @@ CANALES_BUSCADOS = {
     "24 · Mega": ["mega"],
     "13 · DMAX": ["dmax"],
     "16 · Energy": ["energy"],
-    "18 · FDF": ["fdf"],
+    "18 · FDF": ["fdf", "factoría de ficción"],
     "28 · Squirrel": ["squirrel"],
     "29 · Squirrel 2": ["squirrel 2"],
     "8 · Boing": ["boing"],
     "10 · Clan": ["clan"],
-    "41 · Teledeporte": ["tdp", "teledeporte"],
+    "14 · Divinity": ["tdp", "teledeporte"],
+    "17 · Esports3": ["esports3", "esports 3"],
+    "23 · La2Cat": ["la2cat", "la 2 cat"],
+    "26 · RealMadridTV": ["realmadridTV", "Real madrid tv"],
+    "31 · Ten": ["ten", "ten"],
+    "36 · Tele5": ["tele 5", "telecinco", "tele cinco"],
+    "37 · Veo7": ["veo 7", "veo7"],
 }
 
 def descargar_xml():
