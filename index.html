@@ -74,14 +74,10 @@
       gap: 12px;
     }
     .grid.vista-lista .card {
-      flex-direction: row;
-      align-items: flex-start;
-      justify-content: space-between;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, 1fr);
+      align-items: start;
       gap: 20px;
-      flex-wrap: wrap;
-    }
-    .grid.vista-lista .card-actual {
-      flex: 1 1 320px;
     }
     .grid.vista-lista .siguientes {
       margin-top: 0;
@@ -89,12 +85,11 @@
       border-top: none;
       border-left: 1px dashed #334155;
       padding-left: 16px;
-      min-width: 260px;
       max-height: 200px;
     }
-    @media (max-width: 680px) {
+    @media (max-width: 720px) {
       .grid.vista-lista .card {
-        flex-direction: column;
+        grid-template-columns: 1fr;
         gap: 12px;
       }
       .grid.vista-lista .siguientes {
@@ -102,9 +97,7 @@
         border-top: 1px dashed #334155;
         padding-left: 0;
         padding-top: 10px;
-        min-width: 0;
-        width: 100%;
-        box-sizing: border-box;
+        max-height: 185px;
       }
     }
     .card {
@@ -185,7 +178,7 @@
       height: 100%;
       background: #38bdf8;
       width: 0%;
-      transition: width 1s;
+      transition: width 0.4s linear;
     }
     .siguientes {
       margin-top: 14px;
@@ -257,6 +250,7 @@
 
     let datosGuia = null;
     let vistaActual = localStorage.getItem('vistaGuiaTV') || 'lista';
+    let ultimoMinutoRender = null;
 
     function aplicarVista() {
       const contenedor = document.getElementById('contenedor');
@@ -308,12 +302,31 @@
       return [...enOrden, ...restantes];
     }
 
-    function renderizar() {
-      const ahora = Date.now() / 1000;
-      const limiteFuturo = obtenerLimiteFuturoTs();
+    function calcularPorcentaje(programa, ahora) {
+      if (!programa || programa.fin <= programa.inicio) return 0;
+      return Math.min(100, Math.max(0, ((ahora - programa.inicio) / (programa.fin - programa.inicio)) * 100));
+    }
+
+    function actualizarProgresosEnVivo(ahora, listaCanales) {
+      if (!datosGuia || !datosGuia.canales) return;
+      for (const canal of listaCanales) {
+        const programas = datosGuia.canales[canal] || [];
+        const actual = programas.find(p => p.inicio <= ahora && p.fin > ahora) || null;
+        const barra = document.querySelector(`.barra-progreso[data-canal="${CSS.escape(canal)}"]`);
+        if (barra && actual) {
+          barra.style.width = `${calcularPorcentaje(actual, ahora)}%`;
+        }
+      }
+    }
+
+    function renderizar(forzarReconstruccion = false) {
+      const ahoraDate = new Date();
+      const ahora = ahoraDate.getTime() / 1000;
+      const minutoActual = `${ahoraDate.getFullYear()}-${ahoraDate.getMonth()}-${ahoraDate.getDate()}-${ahoraDate.getHours()}-${ahoraDate.getMinutes()}`;
+
       const relojEl = document.getElementById('reloj');
       if (relojEl) {
-        relojEl.textContent = new Date().toLocaleTimeString('es-ES', {
+        relojEl.textContent = ahoraDate.toLocaleTimeString('es-ES', {
           hour: '2-digit',
           minute: '2-digit',
           second: '2-digit'
@@ -324,10 +337,24 @@
       const contenedor = document.getElementById('contenedor');
       if (!contenedor) return;
 
+      const listaCanales = obtenerCanalesOrdenados(datosGuia.canales);
+
+      if (!forzarReconstruccion && ultimoMinutoRender === minutoActual && contenedor.querySelector('.card')) {
+        actualizarProgresosEnVivo(ahora, listaCanales);
+        return;
+      }
+
+      ultimoMinutoRender = minutoActual;
+
+      // Guardar posición de scroll actual por canal antes de reconstruir
+      const posicionesScroll = {};
+      contenedor.querySelectorAll('.siguientes[data-canal]').forEach(el => {
+        posicionesScroll[el.dataset.canal] = el.scrollTop;
+      });
+
+      const limiteFuturo = obtenerLimiteFuturoTs();
       contenedor.innerHTML = '';
       aplicarVista();
-
-      const listaCanales = obtenerCanalesOrdenados(datosGuia.canales);
 
       for (const canal of listaCanales) {
         const programas = datosGuia.canales[canal] || [];
@@ -342,10 +369,7 @@
           ? candidatosFuturos.filter(p => p.inicio <= limiteFuturo)
           : candidatosFuturos;
 
-        let porcentaje = 0;
-        if (actual && actual.fin > actual.inicio) {
-          porcentaje = Math.min(100, Math.max(0, ((ahora - actual.inicio) / (actual.fin - actual.inicio)) * 100));
-        }
+        const porcentaje = calcularPorcentaje(actual, ahora);
 
         const partes = canal.split(' · ');
         const tieneDial = partes.length > 1;
@@ -357,7 +381,7 @@
           : '';
 
         const sigHtml = siguientes.length
-          ? `<div class="siguientes">
+          ? `<div class="siguientes" data-canal="${canal.replace(/"/g, '&quot;')}">
               ${siguientes.map(s => `
                 <div class="sig-item">
                   <span class="sig-hora">${formatearHora(s.inicio)}</span>
@@ -378,7 +402,7 @@
             ${actual ? `
               <div class="ahora-hora">${formatearHora(actual.inicio)} - ${formatearHora(actual.fin)}</div>
               <div class="ahora-titulo">${actual.titulo}</div>
-              <div class="barra-fondo"><div class="barra-progreso" style="width: ${porcentaje}%"></div></div>
+              <div class="barra-fondo"><div class="barra-progreso" data-canal="${canal.replace(/"/g, '&quot;')}" style="width: ${porcentaje}%"></div></div>
               ${descHtml}
             ` : '<div class="ahora-titulo">Sin información en este momento</div>'}
           </div>
@@ -386,13 +410,20 @@
         `;
         contenedor.appendChild(card);
       }
+
+      // Restaurar posición de scroll de cada canal
+      contenedor.querySelectorAll('.siguientes[data-canal]').forEach(el => {
+        if (posicionesScroll[el.dataset.canal] !== undefined) {
+          el.scrollTop = posicionesScroll[el.dataset.canal];
+        }
+      });
     }
 
     async function cargarDatos() {
       try {
         const res = await fetch('programacion.json?t=' + Date.now());
         datosGuia = await res.json();
-        renderizar();
+        renderizar(true);
       } catch (e) {
         const contenedor = document.getElementById('contenedor');
         if (contenedor) {
@@ -404,7 +435,7 @@
 
     aplicarVista();
     cargarDatos();
-    setInterval(renderizar, 1000);
+    setInterval(() => renderizar(false), 1000);
     setInterval(cargarDatos, 300000);
   </script>
 </body>
