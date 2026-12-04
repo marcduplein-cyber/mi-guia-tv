@@ -221,12 +221,20 @@
   <div class="grid" id="contenedor">Cargando programación...</div>
 
   <script>
-    const ORDEN_CANALES = [];
+const ORDEN_CANALES = [
+  "La 1",
+  "La 2",
+  "TV3",
+  "Canal 33",
+  "Antena 3",
+  "Cuatro",
+  "La Sexta",
+];
     const NUM_SIGUIENTES = 3;
     const MOSTRAR_DESCRIPCION = true;
 
     let datosGuia = null;
-    let vistaActual = localStorage.getItem('vistaGuiaTV') || 'cuadricula';
+    let vistaActual = localStorage.getItem('vistaGuiaTV') || 'lista';
 
     function aplicarVista() {
       const contenedor = document.getElementById('contenedor');
