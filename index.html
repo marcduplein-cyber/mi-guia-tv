@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Guía TV en Directo</title>
+  <title>La meva guia TV en directe</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -217,7 +217,7 @@
       color: #e2e8f0;
     }
 
-    /* Estilos del Pop-up / Modal */
+    /* Estils del Pop-up / Modal */
     .modal-fondo {
       position: fixed;
       inset: 0;
@@ -292,16 +292,16 @@
 </head>
 <body>
   <header>
-    <h1>📺 Mi Parrilla TV</h1>
+    <h1>📺 La meva graella TV</h1>
     <div class="header-controles">
-      <div class="botones-vista" role="group" aria-label="Cambiar vista">
-        <button id="btnCuadricula" class="btn-vista" type="button" onclick="cambiarVista('cuadricula')">Cuadrícula</button>
-        <button id="btnLista" class="btn-vista activo" type="button" onclick="cambiarVista('lista')">Lista</button>
+      <div class="botones-vista" role="group" aria-label="Canviar vista">
+        <button id="btnCuadricula" class="btn-vista" type="button" onclick="cambiarVista('cuadricula')">Quadrícula</button>
+        <button id="btnLista" class="btn-vista activo" type="button" onclick="cambiarVista('lista')">Llista</button>
       </div>
       <div id="reloj">--:--</div>
     </div>
   </header>
-  <div class="grid vista-lista" id="contenedor">Cargando programación...</div>
+  <div class="grid vista-lista" id="contenedor">Carregant programació...</div>
 
   <div id="modalInfo" class="modal-fondo" onclick="cerrarModalFondo(event)">
     <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
@@ -310,7 +310,7 @@
           <div id="modalCanal" class="modal-canal"></div>
           <div id="modalHora" class="modal-hora" style="margin: 4px 0 0 0;"></div>
         </div>
-        <button class="modal-cerrar" type="button" aria-label="Cerrar" onclick="cerrarModal()">&times;</button>
+        <button class="modal-cerrar" type="button" aria-label="Tancar" onclick="cerrarModal()">&times;</button>
       </div>
       <h2 id="modalTitulo" class="modal-titulo"></h2>
       <div id="modalDesc" class="modal-desc"></div>
@@ -321,10 +321,8 @@
     const ORDEN_CANALES = [
       "21 · La 1",
       "22 · La 2",
-      "23 · La2Cat",
       "35 · TV3",
       "30 · Canal 33",
-      "36 · Tele5",
       "5 · Antena 3",
       "11 · Cuatro",
       "38 · La Sexta",
@@ -338,17 +336,12 @@
       "24 · Mega",
       "13 · DMAX",
       "16 · Energy",
-      "14 · Divinity",
       "18 · FDF",
-      "31 · Ten",
-      "37 · Veo7",
       "28 · Squirrel",
       "29 · Squirrel 2",
       "8 · Boing",
       "10 · Clan",
-      "41 · Teledeporte",
-      "17 · Esports3",
-      "26 · RealMadridTV",
+      "41 · Teledeporte"
     ];
 
     const LIMITAR_HASTA_CORTE = true;
@@ -365,11 +358,11 @@
 
       document.getElementById('modalCanal').textContent = canal;
       document.getElementById('modalHora').textContent = `${formatearHora(prog.inicio)} - ${formatearHora(prog.fin)}`;
-      document.getElementById('modalTitulo').textContent = prog.titulo || 'Sin título';
+      document.getElementById('modalTitulo').textContent = prog.titulo || 'Sense títol';
       document.getElementById('modalDesc').textContent =
         prog.descripcion && prog.descripcion.trim()
           ? prog.descripcion.trim()
-          : 'No hay sinopsis o información adicional disponible para este programa en la guía.';
+          : 'No hi ha sinopsi o informació addicional disponible per a aquest programa a la guia.';
 
       document.getElementById('modalInfo').classList.add('abierto');
     }
@@ -414,7 +407,7 @@
 
     function formatearHora(ts) {
       const d = new Date(ts * 1000);
-      return d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
+      return d.toLocaleTimeString('ca-ES', { hour: '2-digit', minute: '2-digit' });
     }
 
     function obtenerLimiteFuturoTs() {
@@ -471,7 +464,7 @@
 
       const relojEl = document.getElementById('reloj');
       if (relojEl) {
-        relojEl.textContent = ahoraDate.toLocaleTimeString('es-ES', {
+        relojEl.textContent = ahoraDate.toLocaleTimeString('ca-ES', {
           hour: '2-digit',
           minute: '2-digit',
           second: '2-digit'
@@ -521,12 +514,12 @@
         const dialHtml = tieneDial ? `<span class="dial">${escaparAtributo(partes[0])}</span>` : '';
         const nombreLimpio = tieneDial ? partes.slice(1).join(' · ') : canal;
 
-        let actualHtml = '<div class="ahora-titulo">Sin información en este momento</div>';
+        let actualHtml = '<div class="ahora-titulo">Sense informació en aquest moment</div>';
         if (actual) {
           const claveActual = `${canal}__${actual.inicio}`;
           indiceProgramas[claveActual] = actual;
           const descHtml = MOSTRAR_DESCRIPCION
-            ? `<div class="ahora-desc">${escaparAtributo(actual.descripcion || 'Sin descripción disponible.')}</div>`
+            ? `<div class="ahora-desc">${escaparAtributo(actual.descripcion || 'Sense descripció disponible.')}</div>`
             : '';
 
           actualHtml = `
@@ -560,7 +553,7 @@
           <div class="card-actual">
             <div class="canal-header">
               <div class="canal-titulo-wrap">${dialHtml}<span class="canal-nombre">${escaparAtributo(nombreLimpio)}</span></div>
-              ${actual ? '<span class="badge-directo">En emisión</span>' : ''}
+              ${actual ? '<span class="badge-directo">En emissió</span>' : ''}
             </div>
             ${actualHtml}
           </div>
@@ -585,7 +578,7 @@
         const contenedor = document.getElementById('contenedor');
         if (contenedor) {
           contenedor.innerHTML =
-            'Aún no se ha generado el archivo de programación. Ejecuta el flujo en la pestaña Actions de GitHub.';
+            'Encara no s\'ha generat el fitxer de programació. Executa el flux a la pestanya Actions de GitHub.';
         }
       }
     }
