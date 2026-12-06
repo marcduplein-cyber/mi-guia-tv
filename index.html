@@ -384,7 +384,7 @@
 </head>
 <body>
   <header>
-    <h1>📺 La meva graella TV</h1>
+    <h1>La meva graella TV</h1>
     <div class="header-controles">
       <div class="botones-vista" role="group" aria-label="Canviar vista">
         <button id="btnCuadricula" class="btn-vista" type="button" onclick="cambiarVista('cuadricula')">Quadrícula</button>
@@ -661,8 +661,21 @@
         .replace(/>/g, '&gt;');
     }
 
+    function obtenerEtiquetaJornadaCatala(fecha = new Date()) {
+      const d = new Date(fecha);
+      if (d.getHours() < 4) {
+        d.setDate(d.getDate() - 1);
+      }
+      return d.toLocaleDateString('ca-ES', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long'
+      });
+    }
+
     function construirTargetaMarcats() {
       const estat = carregarMarcats();
+      const etiquetaJornada = obtenerEtiquetaJornadaCatala();
       const card = document.createElement('div');
       card.className = 'card card-marcados';
 
@@ -684,6 +697,19 @@
           `;
         }).join('')}</div>`;
       }
+
+      card.innerHTML = `
+        <div class="canal-header">
+          <div class="canal-titulo-wrap">
+            <span class="dial">★</span>
+            <span class="canal-nombre">Programes marcats</span>
+          </div>
+          <span class="badge-directo" style="background:#0284c7;">${escaparAtributo(etiquetaJornada)}</span>
+        </div>
+        ${contingutHtml}
+      `;
+      return card;
+    }
 
       card.innerHTML = `
         <div class="canal-header">
