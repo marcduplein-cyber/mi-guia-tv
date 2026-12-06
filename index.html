@@ -79,6 +79,9 @@
       align-items: start;
       gap: 20px;
     }
+    .grid.vista-lista .card.card-marcados {
+      grid-template-columns: 1fr;
+    }
     .grid.vista-lista .siguientes {
       margin-top: 0;
       padding-top: 0;
@@ -108,6 +111,68 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+    .card-marcados {
+      border-color: #38bdf8;
+      background: #17253b;
+    }
+    .marcados-vacio {
+      font-size: 0.88rem;
+      color: #94a3b8;
+      margin: 0;
+    }
+    .marcados-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .marcado-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.55);
+      font-size: 0.88rem;
+    }
+    .marcado-info {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      flex: 1;
+    }
+    .marcado-info:hover .marcado-titulo {
+      color: #38bdf8;
+    }
+    .marcado-canal {
+      color: #38bdf8;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .marcado-hora {
+      color: #94a3b8;
+      font-weight: 600;
+    }
+    .marcado-titulo {
+      color: #f8fafc;
+      font-weight: 600;
+    }
+    .btn-quitar-marcado {
+      background: #334155;
+      color: #e2e8f0;
+      border: none;
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .btn-quitar-marcado:hover {
+      background: #475569;
     }
     .canal-header {
       display: flex;
@@ -154,6 +219,10 @@
     }
     .prog-clicable:hover {
       background: rgba(56, 189, 248, 0.08);
+    }
+    .prog-marcado {
+      box-shadow: inset 3px 0 0 #38bdf8;
+      background: rgba(56, 189, 248, 0.07);
     }
     .ahora-bloque {
       padding: 4px 6px;
@@ -288,11 +357,34 @@
       color: #e2e8f0;
       white-space: pre-line;
     }
+    .modal-accions {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid #334155;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn-marcar {
+      background: #38bdf8;
+      color: #0f172a;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-marcar.marcat {
+      background: #334155;
+      color: #f8fafc;
+      border: 1px solid #64748b;
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>La meva graella TV</h1>
+    <h1>📺 La meva graella TV</h1>
     <div class="header-controles">
       <div class="botones-vista" role="group" aria-label="Canviar vista">
         <button id="btnCuadricula" class="btn-vista" type="button" onclick="cambiarVista('cuadricula')">Quadrícula</button>
@@ -314,6 +406,9 @@
       </div>
       <h2 id="modalTitulo" class="modal-titulo"></h2>
       <div id="modalDesc" class="modal-desc"></div>
+      <div class="modal-accions">
+        <button id="btnMarcarModal" class="btn-marcar" type="button" onclick="alternarMarcatModal()">Marcar programa</button>
+      </div>
     </div>
   </div>
 
@@ -353,15 +448,115 @@
 
     const LIMITAR_HASTA_CORTE = true;
     const MOSTRAR_DESCRIPCION = true;
+    const CLAVE_MARCATS = 'guiaTV_marcats_v1';
 
     let datosGuia = null;
     let vistaActual = localStorage.getItem('vistaGuiaTV') || 'lista';
     let ultimoMinutoRender = null;
     let indiceProgramas = {};
+    let programaModalActual = null;
+
+    // Identificador de la jornada televisiva actual (canvia a les 4:00 AM)
+    function obtenerClauJornada(fecha = new Date()) {
+      const d = new Date(fecha);
+      if (d.getHours() < 4) {
+        d.setDate(d.getDate() - 1);
+      }
+      const any = d.getFullYear();
+      const mes = String(d.getMonth() + 1).padStart(2, '0');
+      const dia = String(d.getDate()).padStart(2, '0');
+      return `${any}-${mes}-${dia}`;
+    }
+
+    function carregarMarcats() {
+      const jornadaActual = obtenerClauJornada();
+      try {
+        const brut = localStorage.getItem(CLAVE_MARCATS);
+        if (!brut) return { jornada: jornadaActual, items: [] };
+        const parsed = JSON.parse(brut);
+        if (!parsed || parsed.jornada !== jornadaActual || !Array.isArray(parsed.items)) {
+          const buit = { jornada: jornadaActual, items: [] };
+          localStorage.setItem(CLAVE_MARCATS, JSON.stringify(buit));
+          return buit;
+        }
+        return parsed;
+      } catch (e) {
+        return { jornada: jornadaActual, items: [] };
+      }
+    }
+
+    function guardarMarcats(estat) {
+      localStorage.setItem(CLAVE_MARCATS, JSON.stringify(estat));
+    }
+
+    function comprovarCaducitatMarcats() {
+      const jornadaActual = obtenerClauJornada();
+      const estat = carregarMarcats();
+      if (estat.jornada !== jornadaActual) {
+        guardarMarcats({ jornada: jornadaActual, items: [] });
+        return true;
+      }
+      return false;
+    }
+
+    function construirIdMarcat(canal, prog) {
+      return `${canal}||${prog.inicio}||${prog.titulo || ''}`;
+    }
+
+    function estaMarcat(idMarcat) {
+      const estat = carregarMarcats();
+      return estat.items.some(item => item.id === idMarcat);
+    }
+
+    function alternarMarcat(canal, prog) {
+      if (!prog) return;
+      const estat = carregarMarcats();
+      const id = construirIdMarcat(canal, prog);
+      const existeix = estat.items.some(item => item.id === id);
+
+      if (existeix) {
+        estat.items = estat.items.filter(item => item.id !== id);
+      } else {
+        estat.items.push({
+          id,
+          canal,
+          inicio: prog.inicio,
+          fin: prog.fin,
+          titulo: prog.titulo || 'Sense títol',
+          descripcion: prog.descripcion || ''
+        });
+        estat.items.sort((a, b) => a.inicio - b.inicio);
+      }
+
+      guardarMarcats(estat);
+      actualitzarBotoModal();
+      renderizar(true);
+    }
+
+    function actualitzarBotoModal() {
+      const btn = document.getElementById('btnMarcarModal');
+      if (!btn || !programaModalActual) return;
+      const id = construirIdMarcat(programaModalActual.canal, programaModalActual.prog);
+      if (estaMarcat(id)) {
+        btn.textContent = 'Treure dels marcats';
+        btn.classList.add('marcat');
+      } else {
+        btn.textContent = 'Marcar programa';
+        btn.classList.remove('marcat');
+      }
+    }
+
+    function alternarMarcatModal() {
+      if (!programaModalActual) return;
+      alternarMarcat(programaModalActual.canal, programaModalActual.prog);
+    }
 
     function abrirModal(canal, claveProg) {
       const prog = indiceProgramas[claveProg];
       if (!prog) return;
+
+      programaModalActual = { canal, prog };
+      indiceProgramas['__modal_actiu__'] = prog;
 
       document.getElementById('modalCanal').textContent = canal;
       document.getElementById('modalHora').textContent = `${formatearHora(prog.inicio)} - ${formatearHora(prog.fin)}`;
@@ -371,11 +566,13 @@
           ? prog.descripcion.trim()
           : 'No hi ha sinopsi o informació addicional disponible per a aquest programa a la guia.';
 
+      actualitzarBotoModal();
       document.getElementById('modalInfo').classList.add('abierto');
     }
 
     function cerrarModal() {
       document.getElementById('modalInfo').classList.remove('abierto');
+      programaModalActual = null;
     }
 
     function cerrarModalFondo(event) {
@@ -464,7 +661,45 @@
         .replace(/>/g, '&gt;');
     }
 
+    function construirTargetaMarcats() {
+      const estat = carregarMarcats();
+      const card = document.createElement('div');
+      card.className = 'card card-marcados';
+
+      let contingutHtml = '<p class="marcados-vacio">Encara no has marcat cap programa per avui. Clica sobre un programa per veure\'n la fitxa i marcar-lo. A les 4:00 AM es netejarà automàticament.</p>';
+
+      if (estat.items.length > 0) {
+        contingutHtml = `<div class="marcados-lista">${estat.items.map(item => {
+          const claveItem = `marcat__${item.id}`;
+          indiceProgramas[claveItem] = item;
+          return `
+            <div class="marcado-item">
+              <div class="marcado-info" onclick="abrirModal('${escaparAtributo(item.canal)}', '${escaparAtributo(claveItem)}')">
+                <span class="marcado-hora">${formatearHora(item.inicio)}</span>
+                <span class="marcado-canal">${escaparAtributo(item.canal)}</span>
+                <span class="marcado-titulo">${escaparAtributo(item.titulo)}</span>
+              </div>
+              <button class="btn-quitar-marcado" type="button" title="Treure" onclick="alternarMarcat('${escaparAtributo(item.canal)}', indiceProgramas['${escaparAtributo(claveItem)}'])">Treure</button>
+            </div>
+          `;
+        }).join('')}</div>`;
+      }
+
+      card.innerHTML = `
+        <div class="canal-header">
+          <div class="canal-titulo-wrap">
+            <span class="dial">★</span>
+            <span class="canal-nombre">Programes marcats</span>
+          </div>
+          <span class="badge-directo" style="background:#0284c7;">Fins a les 04:00</span>
+        </div>
+        ${contingutHtml}
+      `;
+      return card;
+    }
+
     function renderizar(forzarReconstruccion = false) {
+      const haCaducat = comprovarCaducitatMarcats();
       const ahoraDate = new Date();
       const ahora = ahoraDate.getTime() / 1000;
       const minutoActual = `${ahoraDate.getFullYear()}-${ahoraDate.getMonth()}-${ahoraDate.getDate()}-${ahoraDate.getHours()}-${ahoraDate.getMinutes()}`;
@@ -484,7 +719,7 @@
 
       const listaCanales = obtenerCanalesOrdenados(datosGuia.canales);
 
-      if (!forzarReconstruccion && ultimoMinutoRender === minutoActual && contenedor.querySelector('.card')) {
+      if (!forzarReconstruccion && !haCaducat && ultimoMinutoRender === minutoActual && contenedor.querySelector('.card')) {
         actualizarProgresosEnVivo(ahora, listaCanales);
         return;
       }
@@ -500,6 +735,9 @@
       const limiteFuturo = obtenerLimiteFuturoTs();
       contenedor.innerHTML = '';
       aplicarVista();
+
+      // Primer requadre sempre a dalt de tot
+      contenedor.appendChild(construirTargetaMarcats());
 
       for (const canal of listaCanales) {
         const programas = datosGuia.canales[canal] || [];
@@ -525,12 +763,13 @@
         if (actual) {
           const claveActual = `${canal}__${actual.inicio}`;
           indiceProgramas[claveActual] = actual;
+          const marcatActual = estaMarcat(construirIdMarcat(canal, actual));
           const descHtml = MOSTRAR_DESCRIPCION
             ? `<div class="ahora-desc">${escaparAtributo(actual.descripcion || 'Sense descripció disponible.')}</div>`
             : '';
 
           actualHtml = `
-            <div class="ahora-bloque prog-clicable" onclick="abrirModal('${escaparAtributo(canal)}', '${escaparAtributo(claveActual)}')">
+            <div class="ahora-bloque prog-clicable ${marcatActual ? 'prog-marcado' : ''}" onclick="abrirModal('${escaparAtributo(canal)}', '${escaparAtributo(claveActual)}')">
               <div class="ahora-hora">${formatearHora(actual.inicio)} - ${formatearHora(actual.fin)}</div>
               <div class="ahora-titulo">${escaparAtributo(actual.titulo)}</div>
               <div class="barra-fondo"><div class="barra-progreso" data-canal="${escaparAtributo(canal)}" style="width: ${porcentaje}%"></div></div>
@@ -544,8 +783,9 @@
               ${siguientes.map(s => {
                 const claveSig = `${canal}__${s.inicio}`;
                 indiceProgramas[claveSig] = s;
+                const marcatSig = estaMarcat(construirIdMarcat(canal, s));
                 return `
-                  <div class="sig-item prog-clicable" onclick="abrirModal('${escaparAtributo(canal)}', '${escaparAtributo(claveSig)}')">
+                  <div class="sig-item prog-clicable ${marcatSig ? 'prog-marcado' : ''}" onclick="abrirModal('${escaparAtributo(canal)}', '${escaparAtributo(claveSig)}')">
                     <span class="sig-hora">${formatearHora(s.inicio)}</span>
                     <span class="sig-titulo">${escaparAtributo(s.titulo)}</span>
                   </div>
