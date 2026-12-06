@@ -468,6 +468,19 @@
       return `${any}-${mes}-${dia}`;
     }
 
+    // Data en català de la jornada activa (no canvia fins a les 4:00 AM)
+    function obtenerEtiquetaJornadaCatala(fecha = new Date()) {
+      const d = new Date(fecha);
+      if (d.getHours() < 4) {
+        d.setDate(d.getDate() - 1);
+      }
+      return d.toLocaleDateString('ca-ES', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long'
+      });
+    }
+
     function carregarMarcats() {
       const jornadaActual = obtenerClauJornada();
       try {
@@ -661,18 +674,6 @@
         .replace(/>/g, '&gt;');
     }
 
-    function obtenerEtiquetaJornadaCatala(fecha = new Date()) {
-      const d = new Date(fecha);
-      if (d.getHours() < 4) {
-        d.setDate(d.getDate() - 1);
-      }
-      return d.toLocaleDateString('ca-ES', {
-        weekday: 'long',
-        day: 'numeric',
-        month: 'long'
-      });
-    }
-
     function construirTargetaMarcats() {
       const estat = carregarMarcats();
       const etiquetaJornada = obtenerEtiquetaJornadaCatala();
@@ -705,19 +706,6 @@
             <span class="canal-nombre">Programes marcats</span>
           </div>
           <span class="badge-directo" style="background:#0284c7;">${escaparAtributo(etiquetaJornada)}</span>
-        </div>
-        ${contingutHtml}
-      `;
-      return card;
-    }
-
-      card.innerHTML = `
-        <div class="canal-header">
-          <div class="canal-titulo-wrap">
-            <span class="dial">★</span>
-            <span class="canal-nombre">Programes marcats</span>
-          </div>
-          <span class="badge-directo" style="background:#0284c7;">Fins a les 04:00</span>
         </div>
         ${contingutHtml}
       `;
