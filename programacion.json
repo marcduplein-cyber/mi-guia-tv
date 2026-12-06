@@ -1,5 +1,5 @@
 {
-  "actualizado": 1796495770.476819,
+  "actualizado": 1796517485.348572,
   "canales": {
     "21 · La 1": [
       {
@@ -36,36 +36,36 @@
         "titulo": "Telediario 1 Fin de Semana",
         "descripcion": "· Noticiario del fin de semana, que pone especial énfasis en los acontecimientos deportivos.\n· País: España\n· Presenta: Marc Sala, Lourdes Maldonado.\n· Productora: Televisión Española (TVE).",
         "inicio": 1796478900.0,
-        "fin": 1796481900.0
+        "fin": 1796481660.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1796481900.0,
-        "fin": 1796482200.0
+        "inicio": 1796481660.0,
+        "fin": 1796482080.0
       },
       {
         "titulo": "La suerte en tus manos",
         "descripcion": "· Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.\n· País: España\n· Presenta: Silvia Salgado.\n· Productora: Televisión Española (TVE).",
-        "inicio": 1796482200.0,
-        "fin": 1796482500.0
+        "inicio": 1796482080.0,
+        "fin": 1796482320.0
       },
       {
         "titulo": "The Holiday (Vacaciones)",
         "descripcion": "· Dos mujeres que viven a diez mil kilómetros de distancia se intercambian sus respectivas casas para probar nuevos ambientes. Este cambio de aires temporal trae consigo algo totalmente inesperado para ambas: un nuevo romance.\n· País: Estados Unidos\n· Dirección: Nancy Meyers, Patricia Irving.\n· Reparto: Cameron Diaz, Drew Barrymore, Kate Winslet, Jude Law, Charles Dinsdale, Jack Black.\n· Guion: Nancy Meyers.\n· Música: Hans Zimmer.\n· Producción: Nancy Meyers, Bruce A. Block.\n· Productora: Columbia Pictures, Universal Pictures, Columbia Pictures Corporation, Waverly Films, Relativity Media.",
-        "inicio": 1796482500.0,
-        "fin": 1796490000.0
+        "inicio": 1796482320.0,
+        "fin": 1796490120.0
       },
       {
         "titulo": "Los fantasmas de mis exnovias",
         "descripcion": "· Un conocido fotógrafo soltero y playboy, en la boda de su hermano, recibe la visita de un fantasma, un tío suyo vividor que le irá recordando todas las mujeres que dejó atrás. No es tarde: aún tiene una segunda oportunidad para encontrar el amor.\n· País: Estados Unidos\n· Dirección: Mark Waters.\n· Reparto: Matthew McConaughey, Jennifer Garner, Christa B. Allen, Michael Douglas, Dan Whelton, Devin Brochu, Kasey Russell, Heather Wilde, Michael R Pouliot, Logan Miller, Samantha Rose Goober, Anne Archer, Robert Forster, Breckin Meyer, Lacey Chabert, Emma Stone.\n· Guion: Jon Lucas, Scott Moore, Scotty Moore.\n· Música: Rolfe Kent.\n· Producción: Jon Shestack, Brad Epstein, Jonathan Shestack.\n· Productora: Panthera Productions, New Line Cinema, Jon Shestack Productions, Panther.",
-        "inicio": 1796490000.0,
-        "fin": 1796496000.0
+        "inicio": 1796490120.0,
+        "fin": 1796495820.0
       },
       {
         "titulo": "Cosas nuestras T1 E19",
         "descripcion": "· Programa de entretenimiento para los fines de semana.\n· País: España",
-        "inicio": 1796496000.0,
+        "inicio": 1796495820.0,
         "fin": 1796500500.0
       },
       {
@@ -842,24 +842,24 @@
         "titulo": "El cazador silencioso",
         "descripcion": "· En lo más profundo de un bosque situado en el centro de la península ibérica, tiene su territorio una rapaz formidable: el azor. Conoceremos los comportamientos más íntimos de una familia de azores y sus estrategias para cazar.\n· País: Argentina y España\n· Dirección: Fernando Gómez, Martín De Salvo.\n· Reparto: Alberto Ammann, Pascual Condito, Néstor Gallo, Sandro Marquez, Maximiliano Juañuk, Alfredo Braga, María Etelvina Peredez, Isabelino Paredez.\n· Guion: Francisco Kosterlitz.\n· Productora: Julieta Sánchez, Nicolas Capola.",
         "inicio": 1796484300.0,
-        "fin": 1796487600.0
+        "fin": 1796487660.0
       },
       {
         "titulo": "Cuidado: frágiles. Los estanques de Brenne",
         "descripcion": "· Brenne, situado en el corazón de Francia, alberga una de las zonas continentales húmedas más grandes de Europa. Famosa por su fauna y flora excepcionales y sus paisajes preservados. Como suele suceder, las apariencias engañan.\n· País: Francia\n· Dirección: Patrick Luneau, Nicolas Van Ingen.",
-        "inicio": 1796487600.0,
-        "fin": 1796490900.0
+        "inicio": 1796487660.0,
+        "fin": 1796491080.0
       },
       {
         "titulo": "¡Atención Obras! T15 · Pablo Messiez y Omar Ayuso",
         "descripcion": "· Pablo Messiez, creador y director de 'La forma humana', y el actor Omar Ayuso nos acercan a esta investigación escénica sobre el amor y las relaciones humanas. Repasamos sus trayectorias en el teatro, el cine y la televisión.\n· País: España\n· Dirección: Ana Mazuecos.",
-        "inicio": 1796490900.0,
-        "fin": 1796492700.0
+        "inicio": 1796491080.0,
+        "fin": 1796492760.0
       },
       {
         "titulo": "Días de cine T37 E485",
         "descripcion": "· Programa que informa sobre la actualidad cinematográfica nacional e internacional.\n· País: España\n· Dirección: Gerardo Sánchez.",
-        "inicio": 1796492700.0,
+        "inicio": 1796492760.0,
         "fin": 1796496300.0
       },
       {
@@ -3306,42 +3306,42 @@
         "titulo": "km33 - Las Vegas Gran Canyon. La gran aposta",
         "descripcion": "· L'Anna i l'Adrià fugen als Estats Units en busca de contrastos. Amb un 4x4 recorren els impressionants parcs naturals de Zion, Bryce i el Grand Canyon, una ruta plena de moments màgics i amb una natura espectacular. El viatge acaba a Las Vegas, la ciutat del joc, on tot és possible.",
         "inicio": 1796553000.0,
-        "fin": 1796555608.0
+        "fin": 1796555609.0
       },
       {
         "titulo": "km33 - Islàndia. Una terra viva i salvatge",
         "descripcion": "· L'Ignasi i la Mercè visiten Islàndia atrets per la seva naturalesa extrema i per l'ambient modern de la capital. La moda i la marxa nocturna de Reykjavík, sumades a les glaceres, els paisatges misteriosos i els banys d'aigües calentes a l'aire lliure.",
-        "inicio": 1796555608.0,
+        "inicio": 1796555609.0,
         "fin": 1796560806.0
       },
       {
         "titulo": "La Renaixença - La guardiola",
         "descripcion": "· Tots hem tingut una guardiola amb forma de porquet i heu de saber que té aquesta forma per una confusió lingüística: a Anglaterra s'anomenava \"pygg\" un tipus d'argila i algú va entendre \"pig\" (porc en anglès). \"Apreneu idiomes.",
         "inicio": 1796560806.0,
-        "fin": 1796562603.0
+        "fin": 1796562604.0
       },
       {
         "titulo": "Quèquicom - Esquerrans, el món al revés?",
         "descripcion": "· És veritat que els esquerrans tenen un do per a les arts, els esports i les matemàtiques? Com funciona el seu cervell? Quèquicom respon a aquestes i altres preguntes amb les proves que li fan a la reportera d'\"Els Matins\" de TV3, Marta Casagolda, que és esquerrana. El cervell està dividit en dos hemisferis. La lateralitat és conseqüència de la distribució de funcions que s'estableix entre els dos hemisferis cerebrals. En els dretans, les neurones destinades al llenguatge oral acostumen a estar en l'hemisferi de l'esquerra, però en els esquerrans poden estar en diferents llocs. En el cas que a un esquerrà l'hagin d'operar del cervell és imprescindible saber des de quina àrea precisa controla la parla. Sobre aquesta hipòtesi, un equip d'investigadors de la CRC, Corporació Sanitària, sotmet Marta Casagolda a una ressonància magnètica funcional. A més, el Dr. Josep Espadaler, cap de neurologia del Parc de Salut Mar, li fa una estimulació magnètica transcranial. Es tracta d'excitar elèctricament el seu cervell, sense tocar-lo, de manera que es trobi sense marge d'error la zona de la parla. La Marta queda durant uns segons muda. Ja tenen localitzades les neurones que no haurien de tocar en cas que hagués d'entrar a quiròfan per no deixar-la sense parla. Ara, els neurocirurgians operen sempre els esquerrans tenint un mapa exacte de l'organització del seu cervell. Només els humans som dretans o esquerrans? No. \"Quèquicom\" visita la Fundació Mona de Riudellots de la Selva on han estudiat quina mà prefereixen els ximpanzès en la motricitat precisa. I han vist que són iguals que els humans, hi ha un 10% d'esquerrans i el 90% són dretans. És un estudi pioner que han comparat amb ximpanzés salvatges al Congo i n'han extret les mateixes conclusions. El Dr. Joan Déus, de CRC Corporació Sanitària, assegura que l'important és definir la lateralitat. Als 6 anys hauria d'estar adquidida del tot, perquè és el moment que el nen comença a llegir i escriure. Si no és així, s'ha d'ajudar els nens a definir-la. El fet de ser esquerrà no està relacionat ni amb la dislèxia, ni amb el tartamudeig, ni amb més dificultats per aprendre la lectoescriptura, però sí que la persona que escriu amb l'esquerra té tendència a fer el grafisme al revés.",
-        "inicio": 1796562603.0,
+        "inicio": 1796562604.0,
         "fin": 1796564259.0
       },
       {
         "titulo": "Quèquicom - La influència de la lluna",
         "descripcion": "· A les fases de la Lluna se'ls atribueixen efectes relacionats amb el nombre de naixements, crims, suïcidis, amb el cicle menstrual i fins i tot amb els cabells. Tenen alguna base aquestes creences? \"Quèquicom\" assisteix a un eclipsi de Lluna i explica la influència d'aquest astre sobre les marees i altres fenòmens. A més, visita un equip català que es proposa enviar un robot a trepitjar la superfície lunar.",
         "inicio": 1796564259.0,
-        "fin": 1796566055.0
+        "fin": 1796566056.0
       },
       {
         "titulo": "Volcans i homes - Mayotte. El naixement d'un gegant submarí",
         "descripcion": "· Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat. Página 1 de 1.",
-        "inicio": 1796566055.0,
-        "fin": 1796567605.0
+        "inicio": 1796566056.0,
+        "fin": 1796567606.0
       },
       {
         "titulo": "Volcans i homes - El Perú. La ciutat blanca amenaçada",
         "descripcion": "· La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.",
-        "inicio": 1796567605.0,
+        "inicio": 1796567606.0,
         "fin": 1796569177.0
       },
       {
@@ -4640,36 +4640,36 @@
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
         "inicio": 1796479140.0,
-        "fin": 1796481900.0
+        "fin": 1796481360.0
       },
       {
         "titulo": "Deportes fin de semana",
         "descripcion": "· Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1796481900.0,
-        "fin": 1796482200.0
+        "inicio": 1796481360.0,
+        "fin": 1796481720.0
       },
       {
         "titulo": "Al detalle T1 E339",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1796482200.0,
-        "fin": 1796482500.0
+        "inicio": 1796481720.0,
+        "fin": 1796481840.0
       },
       {
         "titulo": "Tu tiempo fin de semana",
         "descripcion": "· Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Himar González.",
-        "inicio": 1796482500.0,
+        "inicio": 1796481840.0,
         "fin": 1796482800.0
       },
       {
         "titulo": "El juez",
         "descripcion": "· Un importante abogado regresa a su localidad natal donde su padre, el juez del pueblo, de quien está distanciado, es sospechoso de asesinato. Decidido a descubrir la verdad, durante el proceso vuelve a encontrarse con la familia que había dejado atrás.\n· País: Estados Unidos\n· Dirección: David Dobkin.\n· Reparto: Robert Downey Jr., Robert Duvall, Vera Farmiga, Matt Riedy, Vincent D'Onofrio, Gary Wayne Farris, Jeremy Strong, Johnny Orlando, Cody Pettola, Bobby Bryan, Michael Celata, Marcus D'Angelo, Carol Smith Austin, Billy Bob Thornton.\n· Guion: David Dobkin, Nick Schenk, Bill Dubuque.\n· Música: Thomas Newman.\n· Producción: David Dobkin, Susan Downey, David Gambino.\n· Productora: Warner Bros, Big Kid Pictures, Team Downey, Village Roadshow Pictures, Jeff Kleeman, Jeffrey Harlacker, Greg Garthe.",
         "inicio": 1796482800.0,
-        "fin": 1796492400.0
+        "fin": 1796493000.0
       },
       {
         "titulo": "Wonder",
         "descripcion": "· Un niño de 10 años nacido con una deformidad facial, que le ha obligado a ser operado 27 veces de cirugía, se esfuerza por encajar en su nuevo colegio.\n· País: Canadá, Estados Unidos y Hong Kong\n· Dirección: Stephen Chbosky.\n· Reparto: Julia Roberts, Owen Wilson, Jacob Tremblay, Mandy Patinkin, Kyle Breitkopf, Nicole Oliver.\n· Guion: Stephen Chbosky, Steve Conrad, Jack Thorne.\n· Música: Marcelo Zarvos.\n· Producción: David Hoberman, Todd Lieberman.\n· Productora: Lionsgate, Mandeville Films, Participant Media, Walden Media, Robert Kessel, Jeffrey Harlacker.",
-        "inicio": 1796492400.0,
+        "inicio": 1796493000.0,
         "fin": 1796500800.0
       },
       {
@@ -5674,24 +5674,24 @@
         "titulo": "ElDesmarque de Cuatro mediodía fin de semana",
         "descripcion": "· Espacio que repasa la actualidad futbolística.\n· País: España",
         "inicio": 1796479020.0,
-        "fin": 1796480400.0
+        "fin": 1796480640.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1796480400.0,
-        "fin": 1796481300.0
+        "inicio": 1796480640.0,
+        "fin": 1796481240.0
       },
       {
         "titulo": "Marvel Los vengadores",
         "descripcion": "· Un enemigo inesperado amenaza la supervivencia del planeta. Nick Furia, director de la agencia internacional para el mantenimiento de la paz conocida como SHIELD, decide reunir urgentemente un equipo que luche contra el peligroso Loki.\n· País: Estados Unidos\n· Dirección: Joss Whedon.\n· Reparto: Robert Downey Jr., Chris Evans, Mark Ruffalo, Chris Hemsworth, Scarlett Johansson, Jeremy Renner, Tom Hiddleston, Samuel L. Jackson, James Eckhouse, Alexis Denisof, Clark Gregg.\n· Guion: Joss Whedon, Zak Penn, Linda Vester.\n· Música: Alan Silvestri.\n· Productora: Paramount Pictures, Marvel Studios Inc.",
-        "inicio": 1796481300.0,
-        "fin": 1796490600.0
+        "inicio": 1796481240.0,
+        "fin": 1796490780.0
       },
       {
         "titulo": "Furia de titanes",
         "descripcion": "· Hijo de un dios, pero criado como hombre, Perseo no puede salvar a su familia de Hades, el dios del inframundo. Sin nada que perder, Perseo lidera una peligrosa misión para derrotar a Hades antes de que desate el infierno en la tierra.\n· País: Australia, Estados Unidos y Reino Unido\n· Dirección: Louis Leterrier.\n· Reparto: Sam Worthington, Liam Neeson, Ralph Fiennes, Jason Flemyng, Gemma Arterton, Alexa Davalos, Tine Stapelfeldt, Mads Mikkelsen, Luke Evans, Pete Postlethwaite, Liam Cunningham, Alexander Siddig.\n· Guion: Travis Beacham, Phil Hay, Matt Manfredi.\n· Música: Ramin Djawadi.\n· Producción: Basil Iwanyk, Kevin De La Noy.\n· Productora: Warner Bros. Pictures, Legendary Entertainment, Thunder Road Pictures, The Zanuck Company, Moving Picture Company (MPC).",
-        "inicio": 1796490600.0,
+        "inicio": 1796490780.0,
         "fin": 1796497200.0
       },
       {
@@ -7535,7 +7535,7 @@
         "fin": 1796550300.0
       },
       {
-        "titulo": "DIRECTO · Retransmisión deportiva",
+        "titulo": "DIRECTO Retransmissió esportiva · Retransmisión deportiva",
         "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
         "inicio": 1796550300.0,
         "fin": 1796554800.0
@@ -10542,7 +10542,7 @@
       },
       {
         "titulo": "Crimen en el paraíso T3 E6",
-        "descripcion": "· El equipo investiga el asesinato de un observador de aves en la jungla de Saint Maine.\n· País: Francia y Reino Unido\n· Reparto: Sara Martins, Danny John-Jules, Élizabeth Bourgine, Gary Carr, Kris Marshall.\n· Música: Magnus Fiennes.\n· Productora: BBC (British Broadcasting Corporation), Red Planet Pictures, Atlantique Productions.",
+        "descripcion": "· Cuando se descubre a un observador de aves asesinado en la selva Saint-Marie, el equipo tiene un dilema particularmente desconcertante para resolver.\n· País: Francia y Reino Unido\n· Reparto: Sara Martins, Danny John-Jules, Élizabeth Bourgine, Gary Carr, Kris Marshall.\n· Música: Magnus Fiennes.\n· Productora: BBC (British Broadcasting Corporation), Red Planet Pictures, Atlantique Productions.",
         "inicio": 1796470740.0,
         "fin": 1796474460.0
       },
@@ -17341,7 +17341,7 @@
     ],
     "18 · FDF": [
       {
-        "titulo": "Love Shopping TV FDF",
+        "titulo": "Love Shopping TV FDF T1",
         "descripcion": "· Programa de venta de productos.\n· País: España",
         "inicio": 1796448360.0,
         "fin": 1796450160.0
@@ -17449,7 +17449,7 @@
         "fin": 1796535540.0
       },
       {
-        "titulo": "Love Shopping TV FDF",
+        "titulo": "Love Shopping TV FDF T1",
         "descripcion": "· Programa de venta de productos.\n· País: España",
         "inicio": 1796535540.0,
         "fin": 1796537640.0
@@ -24614,12 +24614,6 @@
         "titulo": "The Resident T3 E9 · En busca de sangre",
         "descripcion": "· Conrad está en el punto de mira cuando un ex paciente presenta una demanda por negligencia contra él, poniendo a Bell en una posición difícil frente a Red Rock. Devon descubre que su paciente VIP tiene una afección cerebral potencialmente mortal.\n· País: Estados Unidos\n· Reparto: Matt Czuchry, Bruce Greenwood, Melina Kanakaredes, Shaunette Renée Wilson, Morris Chestnut.",
         "inicio": 1796517900.0,
-        "fin": 1796518200.0
-      },
-      {
-        "titulo": "New Amsterdam T1",
-        "descripcion": "· El Bellevue Hospital tiene nuevo director. Este volverá a llenarlo de vida y solidaridad.\n· País: Estados Unidos\n· Reparto: Ryan Eggold, Jocko Sims, Freema Agyeman, Anupam Kher, Janet Montgomery, Tyler Labine, Eggold, Ryan, Agyeman, Freema, Montgomery, Janet, Sims, Jocko, Labine, Tyler, Kher, Anupam.\n· Música: Craig Wedren.\n· Productora: NBC Universal Television.",
-        "inicio": 1796518200.0,
         "fin": 1796520600.0
       },
       {
@@ -24818,47 +24812,65 @@
         "titulo": "Chicago Fire T2 E4 · Llamada de atención",
         "descripcion": "· Problemas internos amenazan a la brigada 51.\n· País: Estados Unidos\n· Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.\n· Productora: Universal Television, Wolf Films.",
         "inicio": 1796618100.0,
-        "fin": 1796622000.0
+        "fin": 1796620500.0
       },
       {
-        "titulo": "Pasión Prohibida T1",
-        "descripcion": "· Bianca vive con resentimiento hacia su madre al creerla culpable de la muerte de su padre. Bianca se casa con Ariel, un viudo millonario que le gustaba a su madre por el dinero. La joven cree que es amor verdadero, pero todo cambia cuando conoce a Bruno.\n· País: Estados Unidos\n· Dirección: Ricardo Schwarz, Vicente Albarracín.\n· Reparto: Liannet Borrego, Rubén Morales, Carlos Fuentes, Miguel Ángel Tovar, Wdeth Gabriel, Alfonso Amaro.\n· Guion: Juan Camilo Ferrand, Vicente Albarracín, Melek Gençoglu, Ece Yörenç.\n· Productora: Telemundo Studios, Luisa Ibáñez, Mariana Iskandariani, Joshua Mintz.",
-        "inicio": 1796622000.0,
-        "fin": 1796624400.0
+        "titulo": "Rosalinda T1 E7",
+        "descripcion": "· Soledad, madre de Rosalinda, cumple una condena en prisión por inculparse del asesinato del padre.",
+        "inicio": 1796620500.0,
+        "fin": 1796622900.0
       },
       {
-        "titulo": "Pasión Prohibida T1",
-        "descripcion": "· Bianca vive con resentimiento hacia su madre al creerla culpable de la muerte de su padre. Bianca se casa con Ariel, un viudo millonario que le gustaba a su madre por el dinero. La joven cree que es amor verdadero, pero todo cambia cuando conoce a Bruno.\n· País: Estados Unidos\n· Dirección: Ricardo Schwarz, Vicente Albarracín.\n· Reparto: Liannet Borrego, Rubén Morales, Carlos Fuentes, Miguel Ángel Tovar, Wdeth Gabriel, Alfonso Amaro.\n· Guion: Juan Camilo Ferrand, Vicente Albarracín, Melek Gençoglu, Ece Yörenç.\n· Productora: Telemundo Studios, Luisa Ibáñez, Mariana Iskandariani, Joshua Mintz.",
-        "inicio": 1796624400.0,
-        "fin": 1796628900.0
+        "titulo": "Rosalinda T1 E8",
+        "descripcion": "· Soledad, madre de Rosalinda, cumple una condena en prisión por inculparse del asesinato del padre.",
+        "inicio": 1796622900.0,
+        "fin": 1796625300.0
       },
       {
-        "titulo": "Pasión Prohibida T1",
-        "descripcion": "· Bianca vive con resentimiento hacia su madre al creerla culpable de la muerte de su padre. Bianca se casa con Ariel, un viudo millonario que le gustaba a su madre por el dinero. La joven cree que es amor verdadero, pero todo cambia cuando conoce a Bruno.\n· País: Estados Unidos\n· Dirección: Ricardo Schwarz, Vicente Albarracín.\n· Reparto: Liannet Borrego, Rubén Morales, Carlos Fuentes, Miguel Ángel Tovar, Wdeth Gabriel, Alfonso Amaro.\n· Guion: Juan Camilo Ferrand, Vicente Albarracín, Melek Gençoglu, Ece Yörenç.\n· Productora: Telemundo Studios, Luisa Ibáñez, Mariana Iskandariani, Joshua Mintz.",
-        "inicio": 1796628900.0,
-        "fin": 1796630400.0
+        "titulo": "Rosalinda T1 E9",
+        "descripcion": "· Soledad, madre de Rosalinda, cumple una condena en prisión por inculparse del asesinato del padre.",
+        "inicio": 1796625300.0,
+        "fin": 1796626200.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
-        "inicio": 1796630400.0,
+        "titulo": "Love Shopping TV FDF T1 E67",
+        "descripcion": "· Programa de venta de productos.",
+        "inicio": 1796626200.0,
+        "fin": 1796628000.0
+      },
+      {
+        "titulo": "Rosalinda T1 E9",
+        "descripcion": "· Soledad, madre de Rosalinda, cumple una condena en prisión por inculparse del asesinato del padre.",
+        "inicio": 1796628000.0,
+        "fin": 1796629800.0
+      },
+      {
+        "titulo": "Rosalinda T1 E10",
+        "descripcion": "· Soledad, madre de Rosalinda, cumple una condena en prisión por inculparse del asesinato del padre.",
+        "inicio": 1796629800.0,
+        "fin": 1796630100.0
+      },
+      {
+        "titulo": "Bones T8 E22 · Fiesta al desnudo",
+        "descripcion": "· El equipo investiga el asesinato de Spindler, un hombre con una vida agitada por la noche.\n· País: Estados Unidos\n· Reparto: David Boreanaz, Emily Deschanel, John Francis Daley, T.J Thyne, Michaela Conlin, Tamara Taylor.\n· Productora: 20th Century Fox Television.",
+        "inicio": 1796630100.0,
         "fin": 1796633400.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
+        "titulo": "Bones T8 E23 · La pathos en los patógenos",
+        "descripcion": "· El equipo tendrá que ir contra reloj para prevenir un brote viral a gran escala.\n· País: Estados Unidos\n· Reparto: David Boreanaz, Emily Deschanel, John Francis Daley, T.J Thyne, Michaela Conlin, Tamara Taylor.\n· Productora: 20th Century Fox Television.",
         "inicio": 1796633400.0,
-        "fin": 1796636700.0
+        "fin": 1796636400.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
-        "inicio": 1796636700.0,
+        "titulo": "Bones T8 E24 · El secreto del asedio",
+        "descripcion": "· Christopher Pelant vuelve a jugar con el equipo del Jeffersonian, en concreto con Booth.\n· País: Estados Unidos\n· Reparto: David Boreanaz, Emily Deschanel, John Francis Daley, T.J Thyne, Michaela Conlin, Tamara Taylor.\n· Productora: 20th Century Fox Television.",
+        "inicio": 1796636400.0,
         "fin": 1796640000.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
+        "titulo": "Bones T9 E1 · Los secretos en la proposición",
+        "descripcion": "· El equipo de forenses del Jeffersonian se enfrenta a un complicado caso: la muerte de Jason Siedel. Se trata de un contable de un departamento de estado, cuyos restos fueron encontrados en una unidad de aire acondicionado de un hotel.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley, Andrew Harrison Leeds.\n· Productora: 20th Century Fox Television.",
         "inicio": 1796640000.0,
         "fin": 1796643600.0
       },
@@ -25705,7 +25717,7 @@
         "fin": 1796491500.0
       },
       {
-        "titulo": "DIRECTO Universitario Ferrol - Estudiantes T26/27 · LF Endesa",
+        "titulo": "LF Endesa T26/27 · Universitario Ferrol - Estudiantes",
         "descripcion": "· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.\n· País: España",
         "inicio": 1796491500.0,
         "fin": 1796499000.0
@@ -26505,8 +26517,8 @@
         "fin": 1796477100.0
       },
       {
-        "titulo": "DIRECTO Semifinales: Semifinal 2 T2026 · CUPRA FIP Finals Tarragona",
-        "descripcion": "· Semifinales: Semifinal 2 -.\n· País: España",
+        "titulo": "CUPRA FIP Finals Tarragona T2026 · Semifinales: Caldera/Goenaga - Fassio/Bidahorria",
+        "descripcion": "· Fassio/Bidahorria -.\n· País: España",
         "inicio": 1796477100.0,
         "fin": 1796484300.0
       },
@@ -26529,8 +26541,8 @@
         "fin": 1796495700.0
       },
       {
-        "titulo": "DIRECTO Semifinales: Semifinal Masculina Evento 2 T2026 · CUPRA FIP Finals Tarragona",
-        "descripcion": "· Semifinales: Semifinal Masculina Evento 2 -.\n· País: España",
+        "titulo": "CUPRA FIP Finals Tarragona T2026 · Semifinales: Aragon/Roglan - Esbri/Bergamini",
+        "descripcion": "· Esbri/Bergamini -.\n· País: España",
         "inicio": 1796495700.0,
         "fin": 1796497200.0
       },
@@ -26643,8 +26655,8 @@
         "fin": 1796554500.0
       },
       {
-        "titulo": "DIRECTO Final Femenina T2026 · CUPRA FIP Finals Tarragona",
-        "descripcion": "· Final Femenina -.\n· País: España",
+        "titulo": "DIRECTO Final: Velasco/Eugenio - Caldera/Goenaga T2026 · CUPRA FIP Finals Tarragona",
+        "descripcion": "· Caldera/Goenaga -.\n· País: España",
         "inicio": 1796554500.0,
         "fin": 1796562000.0
       },
@@ -28500,18 +28512,18 @@
         "titulo": "ElDesmarque Telecinco fin de semana",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Luis García (Presentador).",
         "inicio": 1796481300.0,
-        "fin": 1796481900.0
+        "fin": 1796482080.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1796481900.0,
-        "fin": 1796482800.0
+        "inicio": 1796482080.0,
+        "fin": 1796482740.0
       },
       {
         "titulo": "Fiesta T7 E38",
         "descripcion": "· Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.\n· País: España",
-        "inicio": 1796482800.0,
+        "inicio": 1796482740.0,
         "fin": 1796500800.0
       },
       {
