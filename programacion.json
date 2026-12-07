@@ -1,5 +1,5 @@
 {
-  "actualizado": 1796581947.670681,
+  "actualizado": 1796603896.652347,
   "canales": {
     "21 · La 1": [
       {
@@ -18,48 +18,48 @@
         "titulo": "Especial Día de la Constitución",
         "descripcion": "· Especial que ofrece el acto institucional del Día de la Constitución y todas las declaraciones de los líderes políticos.\n· País: España",
         "inicio": 1796547600.0,
-        "fin": 1796558400.0
+        "fin": 1796559780.0
       },
       {
         "titulo": "D Corazón T4 E296",
         "descripcion": "· Anne Igartiburu y Jordi González hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.\n· País: España\n· Dirección: Eric Trenkamp.",
-        "inicio": 1796558400.0,
+        "inicio": 1796559780.0,
         "fin": 1796565240.0
       },
       {
         "titulo": "Telediario 1 Fin de Semana",
         "descripcion": "· Noticiario del fin de semana, que pone especial énfasis en los acontecimientos deportivos.\n· País: España\n· Presenta: Marc Sala, Lourdes Maldonado.\n· Productora: Televisión Española (TVE).",
         "inicio": 1796565240.0,
-        "fin": 1796568300.0
+        "fin": 1796568120.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1796568300.0,
-        "fin": 1796568600.0
+        "inicio": 1796568120.0,
+        "fin": 1796568540.0
       },
       {
         "titulo": "La suerte en tus manos",
         "descripcion": "· Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.\n· País: España\n· Presenta: Silvia Salgado.\n· Productora: Televisión Española (TVE).",
-        "inicio": 1796568600.0,
+        "inicio": 1796568540.0,
         "fin": 1796568900.0
       },
       {
         "titulo": "Grease",
         "descripcion": "· Dos jóvenes viven un amor de verano pero al coincidir en el instituto, él simula no concocer a la chica para no provocar las burlas de su pandilla.\n· País: Estados Unidos y Reino Unido\n· Dirección: Randal Kleiser.\n· Reparto: John Travolta, Olivia Newton-John, Stockard Channing, Jeff Conaway, Eve Arden, Barry Pearl, Jamie Donnelly.\n· Guion: Allan Carr, Bronte Woodard.\n· Música: Louis St. Louis, Jim Jacobs, Warren Casey, John Farrar, Bill Oakes, Barry Gibb.\n· Producción: Allan Carr, Robert Stigwood.\n· Productora: Paramount Pictures.",
         "inicio": 1796568900.0,
-        "fin": 1796575200.0
+        "fin": 1796575380.0
       },
       {
         "titulo": "Mamma Mia! · La Película",
         "descripcion": "· ¡Pásatelo genial con Meryl Streep y un elenco lleno de estrellas en esta divertidísima celebración de madres e hijas, viejos amigos y el descubrimiento de una nueva familia!\n· País: Alemania, Estados Unidos y Reino Unido\n· Dirección: Phyllida Lloyd.\n· Reparto: Meryl Streep, Pierce Brosnan, Colin Firth, Julie Walters, Amanda Seyfried, Stellan Skarsgård, Dominic Cooper, Christine Baranski, Rachel McDowall.\n· Guion: Catherine Johnson.\n· Música: Benny Andersson, Björn Ulvaeus.\n· Producción: Judy Craymer, Gary Goetzman.\n· Productora: Universal Pictures, Littlestar Productions, Playtone, Relativity Media.",
-        "inicio": 1796575200.0,
-        "fin": 1796581500.0
+        "inicio": 1796575380.0,
+        "fin": 1796581560.0
       },
       {
         "titulo": "Cosas nuestras T1 E20",
         "descripcion": "· Programa de entretenimiento para los fines de semana.\n· País: España",
-        "inicio": 1796581500.0,
+        "inicio": 1796581560.0,
         "fin": 1796586900.0
       },
       {
@@ -896,42 +896,42 @@
         "titulo": "Saber y ganar fin de semana T16 E574",
         "descripcion": "· Programa concurso en el que seis participantes demuestran sus conocimientos y su agilidad mental. Concursantes: XAVIER MASSÓ, BELINDA NAVARRO, SANTIAGO JIMÉNEZ, JAIRO FERNÁNDEZ, MAITE VERGARA, BIEL COPONS.\n· Presenta: Rodrigo Vázquez.",
         "inicio": 1796567760.0,
-        "fin": 1796570700.0
+        "fin": 1796570820.0
       },
       {
         "titulo": "Cuentos de Zambia: El río de los hipopótamos · Zambia salvaje: El río de los hipopótamos",
         "descripcion": "· En el río Luangwa, el reto es sobrevivir. Algo que no resulta nada fácil en el río que alberga la mayor concentración de hipopótamos del mundo.\n· País: Canadá y Reino Unido\n· Dirección: Andrew Jackson, Martha Holmes, Hannah Hoare.\n· Productora: Blue Ant Media.",
-        "inicio": 1796570700.0,
+        "inicio": 1796570820.0,
         "fin": 1796574000.0
       },
       {
         "titulo": "La carrera por la vida: La gran carrera del desierto",
         "descripcion": "· Los desiertos no son hábitats fáciles para los animales. Los habitantes del desierto han evolucionado para adaptarse al calor y la falta de agua. Han adaptado sus organismos y su comportamiento al clima desértico.\n· País: Estados Unidos y República Checa\n· Dirección: Max Serio, Bettina Dalton.\n· Productora: Max Serio.",
         "inicio": 1796574000.0,
-        "fin": 1796575500.0
+        "fin": 1796575620.0
       },
       {
         "titulo": "De tapas por España T3 · Mérida. Ciudad noble y emérita",
         "descripcion": "· Un viaje donde se marida la historia, el arte y la gastronomía.\n· País: España\n· Dirección: José Velázquez.",
-        "inicio": 1796575500.0,
-        "fin": 1796579100.0
+        "inicio": 1796575620.0,
+        "fin": 1796579040.0
       },
       {
         "titulo": "Beatus Ille T3 · Zahara de la sierra",
         "descripcion": "· El concepto del programa se centra en destacar la riqueza y diversidad de la vida rural en España a través de la lente de un evento anual en un pueblo.\n· País: España",
-        "inicio": 1796579100.0,
-        "fin": 1796580600.0
+        "inicio": 1796579040.0,
+        "fin": 1796580780.0
       },
       {
         "titulo": "Arqueomanía: El robo de Aratis",
         "descripcion": "· Manuel Pimentel se centra en la recuperación de un gran expolio: el de la colección de los cascos celtibéricos de Aratis, yacimiento ubicado en Aranda de Duero.\n· País: España\n· Presenta: Manuel Pimentel.\n· Dirección: Manuel Navarro Espinosa, Manuel Pimentel.\n· Productora: La Nave del Tharsis, New Atlantis.",
-        "inicio": 1796580600.0,
-        "fin": 1796582400.0
+        "inicio": 1796580780.0,
+        "fin": 1796582460.0
       },
       {
         "titulo": "Los seis continentes al descubierto · Europa",
         "descripcion": "· Europa es uno de los continentes más pequeños, pero de los más habitados.\n· País: Alemania\n· Presenta: Mirko Drotschmann.\n· Dirección: Tugay Tumay, Sigrun Laste.\n· Reparto: Silla Berg, Karen Strehlow, Thorsten Börsmann, Michael Wurst, Arinbjörn Vilhjálmsson, Bénédicte Savoy, Hayri Nargili, Luis Mokoroa.\n· Productora: Arne Peisker, Peppe D'Urso, Nicos Beatty.",
-        "inicio": 1796582400.0,
+        "inicio": 1796582460.0,
         "fin": 1796585700.0
       },
       {
@@ -4622,42 +4622,42 @@
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
         "inicio": 1796565540.0,
-        "fin": 1796568300.0
+        "fin": 1796567700.0
       },
       {
         "titulo": "Deportes fin de semana",
         "descripcion": "· Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1796568300.0,
-        "fin": 1796568600.0
+        "inicio": 1796567700.0,
+        "fin": 1796568000.0
       },
       {
         "titulo": "Al detalle T1 E341",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1796568600.0,
+        "inicio": 1796568000.0,
         "fin": 1796568900.0
       },
       {
         "titulo": "Tu tiempo fin de semana",
         "descripcion": "· Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Himar González.",
         "inicio": 1796568900.0,
-        "fin": 1796569200.0
+        "fin": 1796569140.0
       },
       {
         "titulo": "Navidad por contrato",
         "descripcion": "· Una mujer que acaba de recuperar la soltería, teme volver a su ciudad por Navidad porque se va a reencontrar con su exnovio, quien estará también allí pasando las fiestas en compañía de su pareja.\n· País: Estados Unidos\n· Dirección: Monika Mitchell.\n· Reparto: Hilarie Burton, Robert Buckley, Danneel Ackles, Antwon Tanner, Jason London, Cheryl Ladd, Bruce Boxleitner.\n· Guion: Cassie Doyle.\n· Música: Andrew Morgan Smith.\n· Productora: Active Entertainment.",
-        "inicio": 1796569200.0,
-        "fin": 1796575500.0
+        "inicio": 1796569140.0,
+        "fin": 1796575620.0
       },
       {
         "titulo": "Encontrando el amor en Navidad",
         "descripcion": "· Martin espera que Erin, su nueva empleada, le ayude a salvar la compañía y a encontrar un hogar para doce perritos que fueron abandonados tras una sesión fotográfica.\n· País: Estados Unidos\n· Dirección: Michael Feifer.\n· Reparto: Charlotte Sullivan, Donny Boaz, Elizabeth Small, Deepti Kingra, Philip Boyd, Rebecca Brink, Jen Nikolaisen, Brian T Arnold, Skylar Witte, Lyana Ferrino, Morgan Fay.\n· Guion: Michael Feifer.\n· Productora: Feifer Worldwide, MarVista Entertainment, Michael Moran.",
-        "inicio": 1796575500.0,
-        "fin": 1796581200.0
+        "inicio": 1796575620.0,
+        "fin": 1796581140.0
       },
       {
         "titulo": "Nieve de verano",
         "descripcion": "· Dan está pasando por el peor momento de su vida tras la muerte de su esposa. Además, le cuesta ocuparse de los niños sin desatender a su trabajo. Todo esto no le permite ver el gran corazón de Hallie.\n· País: Estados Unidos\n· Dirección: Jeremy White, Kendra White.\n· Reparto: Eric Geary, Pete Sears, Gretchen Reinersman, Joshua Loren, Shannon Falo, Andrew Hunter, Amy Hess, Brett Rice, David Chisum, Cameron Goodman, Matthew Alan, Rachel Eggleston, Garrett Backstrom.\n· Guion: Jeremy White, Kendra White.\n· Productora: Bright Light, American Family Studios, Dan Atchison, Brightlight Pictures Inc.",
-        "inicio": 1796581200.0,
+        "inicio": 1796581140.0,
         "fin": 1796587200.0
       },
       {
@@ -5650,24 +5650,24 @@
         "titulo": "ElDesmarque de Cuatro mediodía fin de semana",
         "descripcion": "· Espacio que repasa la actualidad futbolística.\n· País: España",
         "inicio": 1796565480.0,
-        "fin": 1796567400.0
+        "fin": 1796567340.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1796567400.0,
+        "inicio": 1796567340.0,
         "fin": 1796568000.0
       },
       {
         "titulo": "Vengadores: La era de Ultrón",
         "descripcion": "· Tras recuperar el Cetro de Loki de una fortaleza de HYDRA, Iron Man, Capitán América, Thor, Hulk, Viuda Negra y Ojo de Halcón vuelven a la Torre de los Vengadores en Nueva York. Allí, Tony Stark convence a Bruce Banner de que retome su trabajo en Ultrón.\n· País: Alemania y Estados Unidos\n· Dirección: Joss Whedon.\n· Reparto: Robert Downey Jr., Chris Hemsworth, Mark Ruffalo, Chris Evans, Scarlett Johansson, Jeremy Renner, James Spader, Samuel L. Jackson.\n· Guion: Joss Whedon.\n· Música: Danny Elfman, Brian Tyler.\n· Producción: Kevin Feige, Mitchell Bell.\n· Productora: Marvel Studios Inc, Walt Disney Pictures.",
         "inicio": 1796568000.0,
-        "fin": 1796577000.0
+        "fin": 1796577300.0
       },
       {
         "titulo": "Ira de titanes · Ira de Titanes",
         "descripcion": "· Worthington es Perseo, el hijo semidiós de Zeus, en esta secuela de aventuras que tiene lugar diez años después de haber derrotado heroicamente a Kraken. Perseo participa en la batalla por la supremacía entre los dioses y los titanes.\n· País: Estados Unidos y España\n· Dirección: Jonathan Liebesman.\n· Reparto: Sam Worthington, Liam Neeson, Ralph Fiennes, Rosamund Pike, Bill Nighy, Toby Kebbell, Édgar Ramírez, Freddy Drabble.\n· Guion: Dan Mazeau, David Johnson, Greg Berlanti.\n· Música: Javier Navarrete.\n· Productora: Cott Productions, Thunder Road Pictures, Legendary Pictures.",
-        "inicio": 1796577000.0,
+        "inicio": 1796577300.0,
         "fin": 1796583600.0
       },
       {
@@ -10614,7 +10614,7 @@
       },
       {
         "titulo": "Crimen en el paraíso T4 E2",
-        "descripcion": "· El equipo se adentra en el mundo del surf a raíz de un asesinato, donde Goodman advierte algo más en la muerte del instructor de surf de lo que se ve a simple vista. Mientras, Dwayne trabajará duro para impresionar a la nueva sargento.\n· País: Francia y Reino Unido\n· Reparto: Sara Martins, Danny John-Jules, Élizabeth Bourgine, Kris Marshall, Joséphine Jobert, Tobi Bakare.\n· Música: Magnus Fiennes.\n· Productora: BBC (British Broadcasting Corporation), Red Planet Pictures, Atlantique Productions.",
+        "descripcion": "· Cuando asesinan a un monitor de surf, el inspector Goodman cree que no todo es lo que parece.\n· País: Francia y Reino Unido\n· Reparto: Sara Martins, Danny John-Jules, Élizabeth Bourgine, Kris Marshall, Joséphine Jobert, Tobi Bakare.\n· Música: Magnus Fiennes.\n· Productora: BBC (British Broadcasting Corporation), Red Planet Pictures, Atlantique Productions.",
         "inicio": 1796560860.0,
         "fin": 1796564580.0
       },
@@ -28218,12 +28218,12 @@
         "titulo": "Got Talent España T11 · Tercera semifinal",
         "descripcion": "· Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.\n· País: España\n· Presenta: Santi Millán.",
         "inicio": 1796542140.0,
-        "fin": 1796555400.0
+        "fin": 1796555460.0
       },
       {
         "titulo": "Honesty House T1 E1",
         "descripcion": "· Raquel Sánchez Silva conduce este nuevo espacio, en el que seis mujeres y seis hombres conviven en una paradisíaca villa en pleno Caribe colombiano para tratar de encontrar el amor usando una única herramienta: la honestidad.\n· País: España",
-        "inicio": 1796555400.0,
+        "inicio": 1796555460.0,
         "fin": 1796560860.0
       },
       {
@@ -28236,24 +28236,24 @@
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1796565600.0,
-        "fin": 1796567700.0
+        "fin": 1796567640.0
       },
       {
         "titulo": "ElDesmarque Telecinco fin de semana",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Luis García (Presentador).",
-        "inicio": 1796567700.0,
-        "fin": 1796568300.0
+        "inicio": 1796567640.0,
+        "fin": 1796568420.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1796568300.0,
-        "fin": 1796569200.0
+        "inicio": 1796568420.0,
+        "fin": 1796569140.0
       },
       {
         "titulo": "Fiesta T7 E39",
         "descripcion": "· Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.\n· País: España",
-        "inicio": 1796569200.0,
+        "inicio": 1796569140.0,
         "fin": 1796587200.0
       },
       {
