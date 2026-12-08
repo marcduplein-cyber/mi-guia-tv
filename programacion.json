@@ -1,11 +1,11 @@
 {
-  "actualizado": 1796734655.114568,
+  "actualizado": 1796755475.68374,
   "canales": {
     "21 · La 1": [
       {
         "titulo": "La hora de La 1: La hora de la actualidad T10 E242",
         "descripcion": "· Magazine matinal en el que se reúne información de actualidad.\n· País: España\n· Dirección: Miguel Román.",
-        "inicio": 1796712600.0,
+        "inicio": 1796712540.0,
         "fin": 1796722500.0
       },
       {
@@ -776,48 +776,48 @@
         "titulo": "Agrosfera T26 E817",
         "descripcion": "· \"Agrosfera\" lleva la actualidad del campo y el mar a agricultores, ganaderos, pescadores y habitantes del medio rural.\n· País: España",
         "inicio": 1796716200.0,
-        "fin": 1796718600.0
+        "fin": 1796718780.0
       },
       {
         "titulo": "Reduce tu huella T3 · Doñana, el santuario de las aves",
         "descripcion": "· Adela Úcar comienza la temporada en el Parque Nacional de Doñana. Este rico ecosistema se encuentra amenazado por el cambio climático y el estrés hídrico, aunque habitantes e investigadores luchan por paliar sus efectos.\n· País: España\n· Dirección: Nahúm Varas.",
-        "inicio": 1796718600.0,
+        "inicio": 1796718780.0,
         "fin": 1796720100.0
       },
       {
         "titulo": "La aventura del saber",
         "descripcion": "· Entrevistas y series documentales educativas sobre cultura y sociedad.\n· País: España\n· Dirección: Mara Peterssen, Lurdes Martín.\n· Productora: Televisión Española (TVE).",
         "inicio": 1796720100.0,
-        "fin": 1796722200.0
+        "fin": 1796722140.0
       },
       {
         "titulo": "El día del señor",
         "descripcion": "· Programa religioso que retransmite la celebración de la eucaristía desde diferentes parroquias de toda España y un reportaje relacionado con la localidad, su patrimonio cultural, artístico, o de la festividad que se celebra en la liturgia.\n· País: España\n· Dirección: Juan Carlos Ramos.\n· Productora: Televisión Española (TVE).",
-        "inicio": 1796722200.0,
-        "fin": 1796725800.0
+        "inicio": 1796722140.0,
+        "fin": 1796726160.0
       },
       {
         "titulo": "Castillos de leyenda: Locura",
         "descripcion": "· Juana la Loca vivió encerrada en el castillo de La Mota.\n· País: España y Reino Unido\n· Productora: Radio Televisión Española (RTVE), Zona Mixta.",
-        "inicio": 1796725800.0,
-        "fin": 1796727600.0
+        "inicio": 1796726160.0,
+        "fin": 1796727960.0
       },
       {
         "titulo": "Coraje, sudor y pólvora",
         "descripcion": "· Un joven granjero que siempre ha deseado ser vaquero entabla amistad con un ganadero, que le emplea para conducir ganado por un largo viaje.\n· País: Estados Unidos\n· Dirección: Dick Richards.\n· Reparto: Bob Orrison, Lu Shoemaker, William O'Connell, Dennis Fimple, John Pearce, Gregory Sierra, Ted Gehring, Arthur Malet, Bo Hopkins, Gary Grimes, Geoffrey Lewis, Luke Askew, John McLiam, Billy Green Bush, Matt Clark, Anthony James, Raymond Guth, Wayne Sutherlin.\n· Guion: Dick Richards, Eric Bercovici, Gregory Prentiss.\n· Música: Jerry Goldsmith, Tom Scott.\n· Producción: Paul Helmick.\n· Productora: Paul Helmick, Jerry Bruckheimer, Twentieth Century Fox.",
-        "inicio": 1796727600.0,
-        "fin": 1796733300.0
+        "inicio": 1796727960.0,
+        "fin": 1796733420.0
       },
       {
         "titulo": "El cazador T8 E153",
         "descripcion": "· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.\n· País: España\n· Presenta: Rodrigo Vázquez.\n· Productora: Mediacrest, Radio Televisión Española (RTVE).",
-        "inicio": 1796733300.0,
-        "fin": 1796736600.0
+        "inicio": 1796733420.0,
+        "fin": 1796736840.0
       },
       {
         "titulo": "El cazador T8 E154",
         "descripcion": "· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.\n· País: España\n· Presenta: Rodrigo Vázquez.\n· Productora: Mediacrest, Radio Televisión Española (RTVE).",
-        "inicio": 1796736600.0,
+        "inicio": 1796736840.0,
         "fin": 1796740500.0
       },
       {
@@ -2089,7 +2089,7 @@
         "fin": 1796726700.0
       },
       {
-        "titulo": "DIRECTO Jornada 11: Barça - iLERNA Lleida T26/27 · Liga Endesa",
+        "titulo": "Liga Endesa T26/27 · Jornada 11: Barça - iLERNA Lleida",
         "descripcion": "· La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.\n· País: España",
         "inicio": 1796726700.0,
         "fin": 1796734740.0
@@ -2119,8 +2119,8 @@
         "fin": 1796757000.0
       },
       {
-        "titulo": "Zona Zàping T19",
-        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.",
+        "titulo": "Zona Zàping T19 · Episodi 163",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España",
         "inicio": 1796757000.0,
         "fin": 1796757840.0
       },
@@ -4466,18 +4466,18 @@
         "titulo": "Pelopicopata T1 E49",
         "descripcion": "· Docudrama en el que se muestran cuatro historias reales sobre las relaciones entre animales y seres humanos. El espacio cuenta también con una sección en la que personajes famosos presentan a sus mascotas.\n· País: España",
         "inicio": 1796708700.0,
-        "fin": 1796711100.0
+        "fin": 1796710140.0
       },
       {
         "titulo": "Pelopicopata T1 E50",
         "descripcion": "· Docudrama en el que se muestran cuatro historias reales sobre las relaciones entre animales y seres humanos. El espacio cuenta también con una sección en la que personajes famosos presentan a sus mascotas.\n· País: España",
-        "inicio": 1796711100.0,
-        "fin": 1796712600.0
+        "inicio": 1796710140.0,
+        "fin": 1796711460.0
       },
       {
         "titulo": "Pelopicopata T1 E51",
         "descripcion": "· Docudrama en el que se muestran cuatro historias reales sobre las relaciones entre animales y seres humanos. El espacio cuenta también con una sección en la que personajes famosos presentan a sus mascotas.\n· País: España",
-        "inicio": 1796712600.0,
+        "inicio": 1796711460.0,
         "fin": 1796714100.0
       },
       {
@@ -4490,42 +4490,42 @@
         "titulo": "La Voz Kids: Grandes momentos T6 E10",
         "descripcion": "· Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.\n· País: España",
         "inicio": 1796715600.0,
-        "fin": 1796722620.0
+        "fin": 1796722380.0
       },
       {
         "titulo": "La Voz Kids: Grandes momentos T6 E11",
         "descripcion": "· Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.\n· País: España",
-        "inicio": 1796722620.0,
-        "fin": 1796729400.0
+        "inicio": 1796722380.0,
+        "fin": 1796729340.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16 · Cabezada de lomo asada con patatas y chalotas y cogollos con tomate y langostinos",
         "descripcion": "· El famoso cocinero Karlos Arguiñano abre las puertas de su cocina. Por el programa pasan conocidos colaboradores como Eva Arguiñano, Martín Berasategui, Ainhoa Sánchez y Joseba Arguiñano, entre otros.\n· País: España",
-        "inicio": 1796729400.0,
-        "fin": 1796730900.0
+        "inicio": 1796729340.0,
+        "fin": 1796730840.0
       },
       {
         "titulo": "Cocina abierta de Joseba Arguiñano T1 · Migas con yema, trufa y uvas",
         "descripcion": "· Joseba Arguiñano abre las puertas de su cocina. Junto a diferentes invitados, el cocinero comparte recetas y conversaciones entre fogones.\n· País: España",
-        "inicio": 1796730900.0,
-        "fin": 1796732400.0
+        "inicio": 1796730840.0,
+        "fin": 1796732700.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16 · Pochas con níscalos y tortilla de espinacas y queso con miel",
         "descripcion": "· El famoso cocinero Karlos Arguiñano abre las puertas de su cocina. Por el programa pasan conocidos colaboradores como Eva Arguiñano, Martín Berasategui, Ainhoa Sánchez y Joseba Arguiñano, entre otros.\n· País: España",
-        "inicio": 1796732400.0,
-        "fin": 1796733900.0
+        "inicio": 1796732700.0,
+        "fin": 1796734620.0
       },
       {
         "titulo": "La ruleta de la suerte T2026 E4599",
         "descripcion": "· Concurso en el que los participantes hacen girar una ruleta para obtener premios.\n· País: España",
-        "inicio": 1796733900.0,
-        "fin": 1796738400.0
+        "inicio": 1796734620.0,
+        "fin": 1796738340.0
       },
       {
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
-        "inicio": 1796738400.0,
+        "inicio": 1796738340.0,
         "fin": 1796741100.0
       },
       {
@@ -5494,48 +5494,48 @@
         "titulo": "¡Toma Salami!: La tv que nos parió T3 E103",
         "descripcion": "· Espacio vespertino que ofrece en tira diaria los momentos más destacados de los 30 años de historia de Mediaset España. Se recuperan momentos míticos y estará narrado por Javier Capitán.\n· País: España\n· Presenta: Javier Capitán.\n· Productora: Mediaset, Mandarina Producciones.",
         "inicio": 1796712300.0,
-        "fin": 1796714100.0
+        "fin": 1796714160.0
       },
       {
         "titulo": "¡Toma Salami!: La tv que nos parió T3 E86",
         "descripcion": "· Espacio vespertino que ofrece en tira diaria los momentos más destacados de los 30 años de historia de Mediaset España. Se recuperan momentos míticos y estará narrado por Javier Capitán.\n· País: España\n· Presenta: Javier Capitán.\n· Productora: Mediaset, Mandarina Producciones.",
-        "inicio": 1796714100.0,
-        "fin": 1796715900.0
+        "inicio": 1796714160.0,
+        "fin": 1796715960.0
       },
       {
         "titulo": "Volando voy: Serra do Courel (Lugo)",
         "descripcion": "· Calleja se propone recuperar el patrimonio histórico oculto en los bosques de Lugo. Los espectadores descubren las alvarizas, unas centenarias construcciones de piedra con una curiosa utilidad, escondidas en la vegetación de la Serra do Courel.\n· País: España\n· Presenta: Jesús Calleja.",
-        "inicio": 1796715900.0,
+        "inicio": 1796715960.0,
         "fin": 1796720400.0
       },
       {
         "titulo": "Volando voy T8 · Alto Mijares (Castellón)",
         "descripcion": "· Alto Mijares (Castellón) es una de las comarcas más despobladas de la Comunidad Valenciana, pero en varias localidades, como Argelita, está trabajando para remediarlo.\n· País: España\n· Presenta: Jesús Calleja.",
         "inicio": 1796720400.0,
-        "fin": 1796725200.0
+        "fin": 1796725440.0
       },
       {
         "titulo": "Viajeros Cuatro: Castellón",
         "descripcion": "· El espacio viaja hasta la provincia de Castellón para dar a conocer los secretos y las costumbres de la región. El recorrido está acompañado por el peluquero Juan Miguel Martínez, y con la actriz y modelo María Querol.\n· País: España\n· Presenta: Eva Rojas, Pablo de Miguel, Mónica Domínguez, Lucas Goikoetxea, Marina Romero.\n· Productora: Cuatro, Producciones Mandarina.",
-        "inicio": 1796725200.0,
-        "fin": 1796730000.0
+        "inicio": 1796725440.0,
+        "fin": 1796730120.0
       },
       {
         "titulo": "Viajeros Cuatro: Los Ángeles",
         "descripcion": "· De Oriente Medio a los Estados Unidos de América. El programa vuela hacia su segundo destino internacional: Los Ángeles, para recorrer los enclaves más emblemáticos de Los Ángeles de la mano de quienes mejor los conocen.\n· País: España\n· Presenta: Marina Romero.\n· Productora: Cuatro, Producciones Mandarina.",
-        "inicio": 1796730000.0,
-        "fin": 1796734800.0
+        "inicio": 1796730120.0,
+        "fin": 1796734620.0
       },
       {
         "titulo": "Noticias Cuatro mediodía",
         "descripcion": "· Alba Lago repasa cada sobremesa las últimas noticias que marcan la actualidad informativa mundial. Un análisis con rigor de toda la realidad política, social y cultural.\n· País: España\n· Presenta: Alba Lago.",
-        "inicio": 1796734800.0,
-        "fin": 1796738100.0
+        "inicio": 1796734620.0,
+        "fin": 1796738220.0
       },
       {
         "titulo": "ElDesmarque de Cuatro mediodía. Lunes a viernes",
         "descripcion": "· Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo.\n· País: España\n· Presenta: Manu Carreño.",
-        "inicio": 1796738100.0,
+        "inicio": 1796738220.0,
         "fin": 1796739900.0
       },
       {
@@ -6303,18 +6303,6 @@
     ],
     "38 · La Sexta": [
       {
-        "titulo": "Pazy: Que te recuerden como has vivido",
-        "descripcion": "· Pazy: Que te recuerden como has vivido.\n· País: España",
-        "inicio": 1796706900.0,
-        "fin": 1796707800.0
-      },
-      {
-        "titulo": "Equipo de investigación",
-        "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1796707800.0,
-        "fin": 1796708460.0
-      },
-      {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1796708460.0,
@@ -6324,18 +6312,18 @@
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1796711460.0,
-        "fin": 1796715000.0
+        "fin": 1796715180.0
       },
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1796715000.0,
-        "fin": 1796719500.0
+        "inicio": 1796715180.0,
+        "fin": 1796719560.0
       },
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1796719500.0,
+        "inicio": 1796719560.0,
         "fin": 1796723100.0
       },
       {
@@ -6354,30 +6342,30 @@
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1796730900.0,
-        "fin": 1796734800.0
+        "fin": 1796734500.0
       },
       {
         "titulo": "laSexta Noticias",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.\n· País: España\n· Presenta: Helena Resano.\n· Dirección: César G. Antón.\n· Productora: Globomedia.",
-        "inicio": 1796734800.0,
-        "fin": 1796738700.0
+        "inicio": 1796734500.0,
+        "fin": 1796738280.0
       },
       {
         "titulo": "laSexta Deportes",
         "descripcion": "· Conducido por José Luis Sánchez, este espacio ofrece la más completa información deportiva.\n· País: España\n· Presenta: Carlota Reig, José Luis Sánchez.",
-        "inicio": 1796738700.0,
-        "fin": 1796739300.0
+        "inicio": 1796738280.0,
+        "fin": 1796739240.0
       },
       {
         "titulo": "laSexta Meteo",
         "descripcion": "· Tras el informativo, \"laSexta Meteo\" ofrecerá al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente de nuestro planeta.\n· País: España\n· Presenta: Isabel Zubiaurre, Francisco Cacho, Joanna Ivars.",
-        "inicio": 1796739300.0,
-        "fin": 1796740200.0
+        "inicio": 1796739240.0,
+        "fin": 1796739840.0
       },
       {
         "titulo": "Zapeando",
         "descripcion": "· Espacio que comenta con humor la actualidad televisiva.\n· País: España\n· Presenta: Dani Mateo.\n· Productora: Globomedia.",
-        "inicio": 1796740200.0,
+        "inicio": 1796739840.0,
         "fin": 1796745600.0
       },
       {
@@ -7188,7 +7176,7 @@
       },
       {
         "titulo": "Especiales Comité de Ética 2026",
-        "descripcion": "· Comité de Ética 2026.",
+        "descripcion": "· Comité de Ética 2026.\n· País: España",
         "inicio": 1796716500.0,
         "fin": 1796720400.0
       },
@@ -11680,7 +11668,7 @@
       },
       {
         "titulo": "Maestros de la restauración: coches clásicos T3 · Volvo 122S Amazon y Toyota MR2",
-        "descripcion": "· La subasta de Drew es un fracaso debido al mal tiempo, y también le cuesta persuadir a un comerciante. Por último, visita una casa hechizada.",
+        "descripcion": "· La subasta de Drew es un fracaso debido al mal tiempo, y también le cuesta persuadir a un comerciante. Por último, visita una casa hechizada.\n· País: Reino Unido\n· Reparto: Drew Pritchard, Ralph Ineson.",
         "inicio": 1796709960.0,
         "fin": 1796712600.0
       },
@@ -11704,7 +11692,7 @@
       },
       {
         "titulo": "Los gemelos reforman dos veces: el duelo T8 · ¡Sin reglas!",
-        "descripcion": "· Los hermanos deciden que no hay reglas en esta competición y, como primer desafío, empiezan con los salones y los accesos delanteros.",
+        "descripcion": "· Los hermanos deciden que no hay reglas en esta competición y, como primer desafío, empiezan con los salones y los accesos delanteros.\n· País: Estados Unidos",
         "inicio": 1796720820.0,
         "fin": 1796723820.0
       },
@@ -11716,25 +11704,25 @@
       },
       {
         "titulo": "Los gemelos reforman dos veces: el duelo T8 · Una habitación principal de ensueño",
-        "descripcion": "· Los hermanos renuevan las habitaciones. Drew cree que se ha metido en camisa de once varas mientras que Jonathan intenta seguirle el ritmo.",
+        "descripcion": "· Los hermanos renuevan las habitaciones. Drew cree que se ha metido en camisa de once varas mientras que Jonathan intenta seguirle el ritmo.\n· País: Estados Unidos",
         "inicio": 1796726640.0,
         "fin": 1796729640.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: el duelo T8 · De garajes a habitación de invitados",
-        "descripcion": "· Los hermanos se enfrentan en el desafío y Jonathan hace todo lo posible para conseguir la victoria.",
+        "descripcion": "· Los hermanos se enfrentan en el desafío y Jonathan hace todo lo posible para conseguir la victoria.\n· País: Estados Unidos",
         "inicio": 1796729640.0,
         "fin": 1796732700.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: el duelo T8 · Confrontación de los espacios extra",
-        "descripcion": "· Jonathan y Drew compiten con varios espacios cerrados cuando participan en la final. El ganador se va a dar un paseo en el c oche de sus sueños.",
+        "descripcion": "· Jonathan y Drew compiten con varios espacios cerrados cuando participan en la final. El ganador se va a dar un paseo en el c oche de sus sueños.\n· País: Estados Unidos",
         "inicio": 1796732700.0,
         "fin": 1796735520.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: el duelo T8 · Sin reglas, un ganador",
-        "descripcion": "· La competición sin reglas de Jonathan y Drew está casi completa y, al final, el hermano que obtenga más beneficios con la venta celebrará la victoria.",
+        "descripcion": "· La competición sin reglas de Jonathan y Drew está casi completa y, al final, el hermano que obtenga más beneficios con la venta celebrará la victoria.\n· País: Estados Unidos",
         "inicio": 1796735520.0,
         "fin": 1796738640.0
       },
@@ -11752,7 +11740,7 @@
       },
       {
         "titulo": "Cómo reconocer a un psicópata E11",
-        "descripcion": "· Descubren los cuerpos de un hombre y una mujer junto a la I-85. Los detectives dan con un psicópata aficionado a las armas y las fantasías violentas.",
+        "descripcion": "· Descubren los cuerpos de un hombre y una mujer junto a la I-85. Los detectives dan con un psicópata aficionado a las armas y las fantasías violentas.\n· País: Estados Unidos",
         "inicio": 1796743440.0,
         "fin": 1796745120.0
       },
@@ -11782,7 +11770,7 @@
       },
       {
         "titulo": "La doctora Lee: directa al grano T4 E6",
-        "descripcion": "· Jason perdió confianza y motivación por el gran bulto que le sale del cuello. Shawnell tiene muchos bultos en la cabeza que han minado su autoestima.",
+        "descripcion": "· Jason perdió confianza y motivación por el gran bulto que le sale del cuello. Shawnell tiene muchos bultos en la cabeza que han minado su autoestima.\n· País: Estados Unidos",
         "inicio": 1796754540.0,
         "fin": 1796757480.0
       },
@@ -11800,7 +11788,7 @@
       },
       {
         "titulo": "Alaska paranormal E3",
-        "descripcion": "· Tammy está feliz cuando se muda a una increíble cabaña. Cuando empieza a arañarla un ente invisible, recurre a los investigadores de lo paranormal.",
+        "descripcion": "· Tammy está feliz cuando se muda a una increíble cabaña. Cuando empieza a arañarla un ente invisible, recurre a los investigadores de lo paranormal.\n· País: Estados Unidos",
         "inicio": 1796763600.0,
         "fin": 1796766720.0
       },
@@ -11908,31 +11896,31 @@
       },
       {
         "titulo": "Los gemelos reforman dos veces: Edición Celebrity T5 · El patio trasero de Danny Trejo",
-        "descripcion": "· Danny Trejo une fuerzas con Jonathan y Drew para crear un rinconcito multifuncional en el garaje para su mejor amiga y madre de sus hijos.",
+        "descripcion": "· Danny Trejo une fuerzas con Jonathan y Drew para crear un rinconcito multifuncional en el garaje para su mejor amiga y madre de sus hijos.\n· País: Estados Unidos",
         "inicio": 1796810040.0,
         "fin": 1796812860.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: Edición Celebrity T5 · Tony Hawk da un giro por su amigo",
-        "descripcion": "· Danny Trejo une fuerzas con Jonathan y Drew para crear un rinconcito multifuncional en el garaje para su mejor amiga y madre de sus hijos.",
+        "descripcion": "· Danny Trejo une fuerzas con Jonathan y Drew para crear un rinconcito multifuncional en el garaje para su mejor amiga y madre de sus hijos.\n· País: Estados Unidos",
         "inicio": 1796812860.0,
         "fin": 1796815860.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: Edición Celebrity T5 · Sorpresa de Jennifer Jason Leigh",
-        "descripcion": "· Mira Sorvino recluta a Jonathan y Drew para remozar la casa de alguien que es como una hermana. La familia debe mudarse por problemas de fontanería.",
+        "descripcion": "· Mira Sorvino recluta a Jonathan y Drew para remozar la casa de alguien que es como una hermana. La familia debe mudarse por problemas de fontanería.\n· País: Estados Unidos",
         "inicio": 1796815860.0,
         "fin": 1796818860.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: Edición Celebrity T5 · El garaje de Cheryl Hines",
-        "descripcion": "· Jennifer Jason Leigh recurre a Jonathan y Drew para sorprender a una amiga de toda la vida con una elegante renovación de sus espacios vitales.",
+        "descripcion": "· Jennifer Jason Leigh recurre a Jonathan y Drew para sorprender a una amiga de toda la vida con una elegante renovación de sus espacios vitales.\n· País: Estados Unidos",
         "inicio": 1796818860.0,
         "fin": 1796821740.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: Edición Celebrity T5 · Zach Braff dirige una reforma",
-        "descripcion": "· Zach Braff regala una reforma especial a su mejor amigo, nuevo propietario. Jonathan y Drew ayudan a crear una casa de ensueño para toda la familia.",
+        "descripcion": "· Zach Braff regala una reforma especial a su mejor amigo, nuevo propietario. Jonathan y Drew ayudan a crear una casa de ensueño para toda la familia.\n· País: Estados Unidos",
         "inicio": 1796821740.0,
         "fin": 1796824920.0
       },
@@ -11944,13 +11932,13 @@
       },
       {
         "titulo": "Cómo reconocer a un psicópata E12",
-        "descripcion": "· Cuando una joven desaparece, los investigadores se centran rápidamente en su exmarido y descubren a un psicópata que no puede tolerar el rechazo.",
+        "descripcion": "· Cuando una joven desaparece, los investigadores se centran rápidamente en su exmarido y descubren a un psicópata que no puede tolerar el rechazo.\n· País: Estados Unidos",
         "inicio": 1796827980.0,
         "fin": 1796829600.0
       },
       {
         "titulo": "Cómo reconocer a un psicópata E13",
-        "descripcion": "· Durante años, varios casos de agresiones sexuales quedan sin resolver. Los avances en la tecnología del ADN ayudan a detener a un asesino psicópata.",
+        "descripcion": "· Durante años, varios casos de agresiones sexuales quedan sin resolver. Los avances en la tecnología del ADN ayudan a detener a un asesino psicópata.\n· País: Estados Unidos",
         "inicio": 1796829600.0,
         "fin": 1796830980.0
       },
@@ -11986,19 +11974,19 @@
       },
       {
         "titulo": "Los gemelos reforman dos veces: edición celebrity T3 · La sorpresa de Lisa Kudrow",
-        "descripcion": "· Los hermanos Scott expresan su gratitud a las personas que han impactado en sus vidas con sorprendentes reformas que emocionan al público.",
+        "descripcion": "· Los hermanos Scott expresan su gratitud a las personas que han impactado en sus vidas con sorprendentes reformas que emocionan al público.\n· País: Estados Unidos\n· Productora: Scott Brothers Entertainment.",
         "inicio": 1796843580.0,
         "fin": 1796846880.0
       },
       {
         "titulo": "Los gemelos reforman dos veces: Edición Celebrity T5 · La renovación del exterior de Terry Crews",
-        "descripcion": "· Anthony Anderson se asocia con Jonathan y Drew para devolverle el favor a su hermano. Transforman su casa en el espacio moderno que se merece.",
+        "descripcion": "· Anthony Anderson se asocia con Jonathan y Drew para devolverle el favor a su hermano. Transforman su casa en el espacio moderno que se merece.\n· País: Estados Unidos",
         "inicio": 1796846880.0,
         "fin": 1796850240.0
       },
       {
         "titulo": "Reformas en Chicago T4 · Nowhere to Go",
-        "descripcion": "· Alison se enfrenta a una reforma para una familia que lleva años en una casa que apenas funciona. Los continuos retrasos llevan a todos al límite.",
+        "descripcion": "· Alison se enfrenta a una reforma para una familia que lleva años en una casa que apenas funciona. Los continuos retrasos llevan a todos al límite.\n· País: Estados Unidos\n· Reparto: Alison Victoria, Brett Wojciechowski.",
         "inicio": 1796850240.0,
         "fin": 1796853840.0
       },
@@ -13616,13 +13604,13 @@
       },
       {
         "titulo": "Vida bajo cero",
-        "descripcion": "· Sumérgete en el fascinante mundo de los documentales en Movistar Plus. Descubre historias reales, cultura y más. ¡Únete hoy y comienza tu viaje!",
+        "descripcion": "· Cuatro familias luchan por sobrevivir a los inviernos extremos de Alaska, a temperaturas bajo cero.\n· País: Estados Unidos\n· Música: Jonathan Miller.\n· Productora: BBC Worldwide.",
         "inicio": 1796825100.0,
         "fin": 1796828280.0
       },
       {
         "titulo": "Vida bajo cero",
-        "descripcion": "· Sumérgete en el fascinante mundo de los documentales en Movistar Plus. Descubre historias reales, cultura y más. ¡Únete hoy y comienza tu viaje!",
+        "descripcion": "· Cuatro familias luchan por sobrevivir a los inviernos extremos de Alaska, a temperaturas bajo cero.\n· País: Estados Unidos\n· Música: Jonathan Miller.\n· Productora: BBC Worldwide.",
         "inicio": 1796828280.0,
         "fin": 1796831460.0
       },
@@ -22618,13 +22606,13 @@
       },
       {
         "titulo": "Vera y el Reino Arcoíris T1 E18 · Reinas del día y de la noche",
-        "descripcion": "· La Reina del Día y la Reina de la Noche llegan de visita.",
+        "descripcion": "· La Reina del Día y la Reina de la Noche llegan de visita.\n· País: Canadá\n· Productora: Home Plate Entertainment, Guru Animation Studio, Friends With You.",
         "inicio": 1796891040.0,
         "fin": 1796892360.0
       },
       {
         "titulo": "Vera y el Reino Arcoíris T1 E19 · Vera-Cambia-Tón",
-        "descripcion": "· Vera y Bartleby desentierran un hermoso cristal que, al frotarlo, emite rayos que cambian los objetos a los que se aplica el rayo. Apodado \"el Cambiatón\", el cristal acaba cambiando los cuerpos de Vera y Bartleby.",
+        "descripcion": "· Vera y Bartleby desentierran un hermoso cristal que, al frotarlo, emite rayos que cambian los objetos a los que se aplica el rayo. Apodado \"el Cambiatón\", el cristal acaba cambiando los cuerpos de Vera y Bartleby.\n· País: Canadá\n· Productora: Home Plate Entertainment, Guru Animation Studio, Friends With You.",
         "inicio": 1796892360.0,
         "fin": 1796893680.0
       },
@@ -22708,7 +22696,7 @@
       },
       {
         "titulo": "The Black Diamond Race T1 E6 · La puerta que no se puede abrir",
-        "descripcion": "· India, 1929. El Maharajá Singh, adicto a las apuestas, recibe una invitación para competir en una carrera de coches. Si pierde, le tocará cedir el Diamante Negro, su joya más preciada que acaba de recuperar.",
+        "descripcion": "· India, 1929. El Maharajá Singh, adicto a las apuestas, recibe una invitación para competir en una carrera de coches. Si pierde, le tocará cedir el Diamante Negro, su joya más preciada que acaba de recuperar.\n· País: Italia\n· Dirección: Sergio Manfio.\n· Productora: Studio56, Motion Pictures Entertainment.",
         "inicio": 1796905140.0,
         "fin": 1796907780.0
       },
@@ -22930,7 +22918,7 @@
       },
       {
         "titulo": "Mya Go T1 E62 · cava un pozo",
-        "descripcion": "· Serie de animación preescolar sobre una niña cuyo entusiasmo por la vida contagia a todos los que la rodean. Mya Go vive en Everyday City y allá donde vaya siempre está rodeada de su familia y amigos.",
+        "descripcion": "· Serie de animación preescolar sobre una niña cuyo entusiasmo por la vida contagia a todos los que la rodean. Mya Go vive en Everyday City y allá donde vaya siempre está rodeada de su familia y amigos.\n· País: España e Irlanda\n· Productora: Piranha Bar, Motion Pictures Entertainment.",
         "inicio": 1796964900.0,
         "fin": 1796965200.0
       },
@@ -23044,7 +23032,7 @@
       },
       {
         "titulo": "Vera y el Reino Arcoíris T1 E17 · ¡Fi-Fai-Fu-Frookie!",
-        "descripcion": "· Vera y Bartleby están disfrutando del aire libre con Grizelda y Frookie cuando un Troll los espía y trama conseguir la ayuda de Frookie para encontrar su tesoro perdido. El Troll lleva a Frookie a un laberinto gigante en el bosque.",
+        "descripcion": "· Vera y Bartleby están disfrutando del aire libre con Grizelda y Frookie cuando un Troll los espía y trama conseguir la ayuda de Frookie para encontrar su tesoro perdido. El Troll lleva a Frookie a un laberinto gigante en el bosque.\n· País: Canadá\n· Productora: Home Plate Entertainment, Guru Animation Studio, Friends With You.",
         "inicio": 1796977440.0,
         "fin": 1796978760.0
       },
@@ -23134,7 +23122,7 @@
       },
       {
         "titulo": "The Black Diamond Race T1 E7 · El festival de los colores",
-        "descripcion": "· Entre los colores del festival Holi, surgen romances inesperados y pistas sobre el pasado de los huérfanos. Pero la fiesta termina abruptamente cuando Vikram atrapa a Shashee manipulando los autos.",
+        "descripcion": "· Entre los colores del festival Holi, surgen romances inesperados y pistas sobre el pasado de los huérfanos. Pero la fiesta termina abruptamente cuando Vikram atrapa a Shashee manipulando los autos.\n· País: Italia\n· Dirección: Sergio Manfio.\n· Productora: Studio56, Motion Pictures Entertainment.",
         "inicio": 1796991540.0,
         "fin": 1796994180.0
       },
@@ -23308,7 +23296,7 @@
       },
       {
         "titulo": "Mya Go T1 E63 · y los juegos de cadadía",
-        "descripcion": "· Serie de animación preescolar sobre una niña cuyo entusiasmo por la vida contagia a todos los que la rodean. Mya Go vive en Everyday City y allá donde vaya siempre está rodeada de su familia y amigos.",
+        "descripcion": "· Serie de animación preescolar sobre una niña cuyo entusiasmo por la vida contagia a todos los que la rodean. Mya Go vive en Everyday City y allá donde vaya siempre está rodeada de su familia y amigos.\n· País: España e Irlanda\n· Productora: Piranha Bar, Motion Pictures Entertainment.",
         "inicio": 1797051360.0,
         "fin": 1797051600.0
       },
@@ -25687,13 +25675,13 @@
         "fin": 1796723700.0
       },
       {
-        "titulo": "DIRECTO Rodiles - Alcorcón T26/27 · Primera División de Fútbol Sala F",
+        "titulo": "Primera División de Fútbol Sala F T26/27 · Rodiles - Alcorcón",
         "descripcion": "· La Primera FS Iberdrola 26/27 es la máxima liga de fútbol sala femenino en España. Reúne a 16 equipos en 30 jornadas regulares antes del playoff por el título. Arrancó el 4 de septiembre con el Futsi Navalcarnero como defensor de la corona.\n· País: España",
         "inicio": 1796723700.0,
         "fin": 1796730900.0
       },
       {
-        "titulo": "Jornada 13: Badalona Women - Valencia T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Badalona Women - Valencia",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796730900.0,
         "fin": 1796738400.0
@@ -26035,7 +26023,7 @@
         "fin": 1796832000.0
       },
       {
-        "titulo": "Jornada 13: Badalona Women - Valencia T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Badalona Women - Valencia",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796832000.0,
         "fin": 1796833500.0
@@ -26095,7 +26083,7 @@
         "fin": 1796876700.0
       },
       {
-        "titulo": "Jornada 13: Badalona Women - Valencia T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Badalona Women - Valencia",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796876700.0,
         "fin": 1796878200.0
@@ -26337,7 +26325,7 @@
         "fin": 1796730900.0
       },
       {
-        "titulo": "DIRECTO Jornada 13: Badalona Women - Valencia T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Badalona Women - Valencia",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796730900.0,
         "fin": 1796738100.0
@@ -26421,7 +26409,7 @@
         "fin": 1796780400.0
       },
       {
-        "titulo": "DIRECTO Jornada 11: Barça - iLERNA Lleida T26/27 · Liga Endesa",
+        "titulo": "Liga Endesa T26/27 · Jornada 11: Barça - iLERNA Lleida",
         "descripcion": "· La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.\n· País: España",
         "inicio": 1796780400.0,
         "fin": 1796786400.0
@@ -26786,13 +26774,13 @@
       },
       {
         "titulo": "Judge Jerry T1 E27",
-        "descripcion": "· Juez Jerry.",
+        "descripcion": "· Juez Jerry.\n· País: Estados Unidos",
         "inicio": 1796718900.0,
         "fin": 1796720400.0
       },
       {
         "titulo": "Judge Jerry T1 E28",
-        "descripcion": "· Juez Jerry.",
+        "descripcion": "· Juez Jerry.\n· País: Estados Unidos",
         "inicio": 1796720400.0,
         "fin": 1796721960.0
       },
@@ -26804,13 +26792,13 @@
       },
       {
         "titulo": "Caso cerrado T7 E38",
-        "descripcion": "· Programa centrado en la resolución de conflictos presentado por la doctora cubana Ana María Polo. En cada edición se presentan varios casos entre participantes en litigio, y Ana María intenta resolver la situación como juez árbitro.",
+        "descripcion": "· Programa centrado en la resolución de conflictos presentado por la doctora cubana Ana María Polo. En cada edición se presentan varios casos entre participantes en litigio, y Ana María intenta resolver la situación como juez árbitro.\n· País: Estados Unidos",
         "inicio": 1796725440.0,
         "fin": 1796729040.0
       },
       {
         "titulo": "Caso cerrado T13 E119",
-        "descripcion": "· Programa centrado en la resolución de conflictos presentado por la doctora cubana Ana María Polo. En cada edición se presentan varios casos entre participantes en litigio, y Ana María intenta resolver la situación como juez árbitro.",
+        "descripcion": "· Programa centrado en la resolución de conflictos presentado por la doctora cubana Ana María Polo. En cada edición se presentan varios casos entre participantes en litigio, y Ana María intenta resolver la situación como juez árbitro.\n· País: Estados Unidos\n· Presenta: Ana María Polo.",
         "inicio": 1796729040.0,
         "fin": 1796732640.0
       },
@@ -26828,7 +26816,7 @@
       },
       {
         "titulo": "Caso cerrado T11 E66",
-        "descripcion": "· Programa centrado en la resolución de conflictos presentado por la doctora cubana Ana María Polo. En cada edición se presentan varios casos entre participantes en litigio, y Ana María intenta resolver la situación como juez árbitro.",
+        "descripcion": "· Programa centrado en la resolución de conflictos presentado por la doctora cubana Ana María Polo. En cada edición se presentan varios casos entre participantes en litigio, y Ana María intenta resolver la situación como juez árbitro.\n· País: Estados Unidos\n· Presenta: Ana María Polo.",
         "inicio": 1796740020.0,
         "fin": 1796743620.0
       },
@@ -26864,19 +26852,19 @@
       },
       {
         "titulo": "Enterrados en el jardín E15",
-        "descripcion": "· Para la mayoría de las personas los patios traseros de su vecindario son refugios seguros.",
+        "descripcion": "· Para la mayoría de las personas los patios traseros de su vecindario son refugios seguros.\n· País: Estados Unidos\n· Dirección: Erik S. Weigel.\n· Reparto: Amir Mo, Rhoda Pell, Kelly Ann Barrett.\n· Productora: Renegade 83.6.",
         "inicio": 1796759940.0,
         "fin": 1796763600.0
       },
       {
         "titulo": "Enterrados en el jardín E16",
-        "descripcion": "· Para la mayoría de las personas los patios traseros de su vecindario son refugios seguros.",
+        "descripcion": "· Para la mayoría de las personas los patios traseros de su vecindario son refugios seguros.\n· País: Estados Unidos\n· Dirección: Erik S. Weigel.\n· Reparto: Amir Mo, Rhoda Pell, Kelly Ann Barrett.\n· Productora: Renegade 83.6.",
         "inicio": 1796763600.0,
         "fin": 1796767080.0
       },
       {
         "titulo": "Enterrados en el jardín E17",
-        "descripcion": "· Para la mayoría de las personas los patios traseros de su vecindario son refugios seguros.",
+        "descripcion": "· Para la mayoría de las personas los patios traseros de su vecindario son refugios seguros.\n· País: Estados Unidos\n· Dirección: Erik S. Weigel.\n· Reparto: Amir Mo, Rhoda Pell, Kelly Ann Barrett.\n· Productora: Renegade 83.6.",
         "inicio": 1796767080.0,
         "fin": 1796770380.0
       },
@@ -27909,6 +27897,12 @@
     ],
     "36 · Tele5": [
       {
+        "titulo": "Enphorma",
+        "descripcion": "· Programa especializado en temas actuales de alimentación, psicología y ejercicio.\n· País: España",
+        "inicio": 1796707860.0,
+        "fin": 1796708700.0
+      },
+      {
         "titulo": "Got Talent: All-Stars. Momentazos T1 E13",
         "descripcion": "· Selección de los mejores momentos del concurso que busca a los mejores entre los finalistas de otras ediciones de 'Got Talent: All-Stars'.\n· País: España",
         "inicio": 1796708700.0,
@@ -27918,30 +27912,30 @@
         "titulo": "Got Talent España T11 · Cuarta semifinal",
         "descripcion": "· Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.\n· País: España\n· Presenta: Santi Millán.",
         "inicio": 1796712360.0,
-        "fin": 1796723400.0
+        "fin": 1796723340.0
       },
       {
         "titulo": "El precio justo (diario) T3 E45",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1796723400.0,
-        "fin": 1796728200.0
+        "inicio": 1796723340.0,
+        "fin": 1796728560.0
       },
       {
         "titulo": "El precio justo (diario) T3 E46",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1796728200.0,
-        "fin": 1796733600.0
+        "inicio": 1796728560.0,
+        "fin": 1796733780.0
       },
       {
         "titulo": "El precio justo (diario) T3 E60",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1796733600.0,
-        "fin": 1796738400.0
+        "inicio": 1796733780.0,
+        "fin": 1796738340.0
       },
       {
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
-        "inicio": 1796738400.0,
+        "inicio": 1796738340.0,
         "fin": 1796740500.0
       },
       {
