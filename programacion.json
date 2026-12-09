@@ -1,5 +1,5 @@
 {
-  "actualizado": 1796755475.68374,
+  "actualizado": 1796777547.604507,
   "canales": {
     "21 · La 1": [
       {
@@ -18,24 +18,24 @@
         "titulo": "Telediario 1",
         "descripcion": "· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.\n· País: España\n· Presenta: Alejandra Herranz.\n· Productora: Televisión Española (TVE).",
         "inicio": 1796738100.0,
-        "fin": 1796741400.0
+        "fin": 1796741160.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1796741400.0,
+        "inicio": 1796741160.0,
         "fin": 1796741700.0
       },
       {
         "titulo": "Ocean's 8",
         "descripcion": "· Tras cinco años en la cárcel, Debbie Ocean consigue la libertad condicional con una sola idea en la mente: robar el Toussaint, un collar de diamantes de Cartier valorado en 150 millones de dólares.\n· País: Estados Unidos\n· Dirección: Gary Ross.\n· Reparto: Sandra Bullock, Cate Blanchett, Anne Hathaway, Mindy Kaling, Sas Goldberg, Sarah Paulson.\n· Guion: George Clayton Johnson, Gary Ross, Olivia Milch.\n· Música: Daniel Pemberton.\n· Producción: Steven Soderbergh, Susan Ekins.\n· Productora: Warner Bros. Pictures, Village Roadshow Pictures, Rahway Road, Smokehouse Pictures, Michael Tadross, Bruce Berman.",
         "inicio": 1796741700.0,
-        "fin": 1796748000.0
+        "fin": 1796747940.0
       },
       {
         "titulo": "Miss Agente Especial 2: Armada y fabulosa",
         "descripcion": "· Tras hacerse famosa salvando un concurso de belleza, Gracie Hart pasa más tiempo en la peluquería que en el campo de tiro. Cuando secuestran a sus amigas Cheryl y Emcee en Las Vegas, Gracie vuelve a la acción para salvarlas.\n· País: Estados Unidos\n· Dirección: John Pasquin.\n· Reparto: Sandra Bullock, Regina King, William Shatner, Enrique Murciano, Ernie Hudson, Diedrich Bader, Heather Burns, Treat Williams, Abraham Benrubi, Lusia Strus, Nick Offerman, Emilio Giandomenico, Rachel Smith.\n· Guion: Marc Lawrence, Mark Lawrence Miller.\n· Música: John Van Tongeren.\n· Producción: Sandra Bullock, Marc Lawrence.\n· Productora: Castle Rock Entertainment, Village Roadshow Pictures, Fortis Films Productions.",
-        "inicio": 1796748000.0,
+        "inicio": 1796747940.0,
         "fin": 1796754300.0
       },
       {
@@ -824,24 +824,24 @@
         "titulo": "Saber y ganar T30 E678",
         "descripcion": "· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: ALICIA NAVARRO, LYDIA RODRÍGUEZ, RAÚL MOYA.\n· País: España\n· Dirección: Abigail Schaaff.",
         "inicio": 1796740500.0,
-        "fin": 1796743500.0
+        "fin": 1796743440.0
       },
       {
         "titulo": "Perros salvajes: Los secretos del éxito",
         "descripcion": "· En el desierto del Kalahari, en Botsuana, África, vive uno de los perros salvajes más oportunistas: el chacal de lomo negro. Siempre están al acecho, esperando que la buena suerte se cruce en su camino.\n· País: Reino Unido\n· Dirección: Gavin Maxwell.\n· Productora: BBC Birmingham.",
-        "inicio": 1796743500.0,
-        "fin": 1796746500.0
+        "inicio": 1796743440.0,
+        "fin": 1796746680.0
       },
       {
         "titulo": "La carrera por la vida: Aves rapaces",
         "descripcion": "· En este capítulo analizamos tres escenarios distintos de ataque y huída entre aves rapaces y sus presas. Una táctica de escape consiste en ascender más alto, otra es la velocidad horizontal, y en tercer lugar, darse la vuelta y lanzarse al agua.\n· País: Estados Unidos y República Checa\n· Dirección: Max Serio, Bettina Dalton.\n· Productora: Max Serio.",
-        "inicio": 1796746500.0,
-        "fin": 1796748000.0
+        "inicio": 1796746680.0,
+        "fin": 1796748180.0
       },
       {
         "titulo": "La Costa Quebrada: Naturaleza entre las mareas",
         "descripcion": "· Este documental recorre la belleza indómita de La Costa Quebrada, un tramo escarpado de la costa cantábrica del norte de España.\n· País: España",
-        "inicio": 1796748000.0,
+        "inicio": 1796748180.0,
         "fin": 1796749800.0
       },
       {
@@ -854,12 +854,12 @@
         "titulo": "Antiguas Superestructuras: El Coliseo",
         "descripcion": "· Esta es la verdadera historia de la construcción del Coliseo. Para levantarlo, los romanos utilizaron tecnologías innovadoras.\n· País: Canadá, Estados Unidos y Reino Unido\n· Dirección: Lionel Langlade, Nicolas Brénéol, Marie Perrin.",
         "inicio": 1796753100.0,
-        "fin": 1796755800.0
+        "fin": 1796756220.0
       },
       {
         "titulo": "Trivial Pursuit T1 E47",
         "descripcion": "· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.\n· País: España\n· Presenta: Egoitz Txurruka.\n· Dirección: Álvaro Manzano.\n· Productora: Radio Televisión Española (RTVE), Patricia Flores.",
-        "inicio": 1796755800.0,
+        "inicio": 1796756220.0,
         "fin": 1796758800.0
       },
       {
@@ -2113,7 +2113,7 @@
         "fin": 1796748900.0
       },
       {
-        "titulo": "DIRECTO Jornada 13: Barcelona - Espanyol T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Barcelona - Espanyol",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796748900.0,
         "fin": 1796757000.0
@@ -3210,72 +3210,72 @@
         "titulo": "Viure amb els volcans - Els guardians dels volcans",
         "descripcion": "· Els volcans són una força de la natura. El seu poder indomable es desferma al nostre planeta des de fa milions d'anys, i amenaça cinc-cents milions de persones a tot el món. Davant d'aquest perill, un grup d'homes i dones apassionats s'han proposat la missió de comprendre i protegir. Són els guardians dels volcans, persones que, en col·laboració amb els científics, miren d'entendre aquests gegants de foc i preveure'n el comportament.",
         "inicio": 1796837045.0,
-        "fin": 1796846543.0
+        "fin": 1796846523.0
       },
       {
         "titulo": "L'ascens dels Nazis - Política",
         "descripcion": "· Ens endinsarem als passadissos del poder, on el principal cervell polític alemany veu l'oportunitat d'utilitzar la popularitat dels nazis per als seus propis fins.",
-        "inicio": 1796846543.0,
-        "fin": 1796848411.0
+        "inicio": 1796846523.0,
+        "fin": 1796848372.0
       },
       {
         "titulo": "Jet lag - Una millor vida",
         "descripcion": "· La Carla té un malson en el que somia que es mor. Primer no li dóna gaire importància, però entre totes la convencen de que el somni és una premonició i s'aterroritza davant una possible mort imminent. La Diana decideix donar un tomb a la seva vida i ajudar als altres col·laborant amb diverses ONG's.",
-        "inicio": 1796848411.0,
-        "fin": 1796866922.0
+        "inicio": 1796848372.0,
+        "fin": 1796866883.0
       },
       {
         "titulo": "La Renaixença - El casc de moto",
         "descripcion": "· Els cascos (o cascs) de moto, va ser un invent necessari perquè els quillos de la classe es trenquessin el braç per dues parts. A la bona època, els 2000, els nanos que portaven les Derbi Variant se'l posaven com una bossa de mà per no despentinar-se. També ens acompanyen les Fades, un grup de música format per dos mallorquins i un català, tots tres llicenciats en filologia! Llàstima que acabem el programa ben malament, passejant una gosseta per, oficialment, el pitjor any per estar viu.",
-        "inicio": 1796866922.0,
-        "fin": 1796868303.0
+        "inicio": 1796866883.0,
+        "fin": 1796868264.0
       },
       {
         "titulo": "Roni - El quadern secret de Picasso",
         "descripcion": "· Després d'un accident provocat pel Plensa que li deixa tot el material de pintura inservible, el Roni visita la seva botiga d'art de referència on per casualitat descobreix amagat un misteriós quadern escrit pel mateix Pablo Picasso amb indicacions per pintar una gran obra mestra. Gràcies al quadern, el Roni aconsegueix fer un quadre que deixa a tothom bocabadat. El problema és que pensant-se que era un trasto antic la seva mare li tira el quadern a les escombraries. El Roni i els seus amics viuran una gran aventura per trobar l'apreciat quadern al lloc més perillós i misteriós que existeix: L'abocador de Barcelona.",
-        "inicio": 1796868303.0,
-        "fin": 1796869667.0
+        "inicio": 1796868264.0,
+        "fin": 1796869628.0
       },
       {
         "titulo": "Roni - L'infern dels artistes",
         "descripcion": "· És estiu i mentre tothom gaudeix la vida al màxim, el Roni està tancat al seu taller capficat a fer una gran obra mestra. És tal la seva obsessió per triomfar que acaba patint un greu accident pictòric i acaba a l'infern dels artistes. Un lloc on van a parar tots aquells artistes que han mort sense haver triomfat en vida. Però això el Roni no ho pot permetre i amb l'ajuda dels habitants d'aquell lloc viurà una gran aventura per intentar sortir d'aquell infern i complir el seu somni.",
-        "inicio": 1796869667.0,
-        "fin": 1796871031.0
+        "inicio": 1796869628.0,
+        "fin": 1796870992.0
       },
       {
         "titulo": "This Is Art - Alegria",
         "descripcion": "· En aquesta nova entrega de \"This is Art\" tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, \"This is Art\" vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.",
-        "inicio": 1796871031.0,
-        "fin": 1796876835.0
+        "inicio": 1796870992.0,
+        "fin": 1796876796.0
       },
       {
         "titulo": "La Renaixença - La caravana",
         "descripcion": "· La caravana ha passat per molts moments: fa anys era vista com una cosa de pobres, o de hippies; ara, si no surts a passar un cap de setmana amb la caravana, no segueixes la moda. Nosaltres ens hi unim, i dediquem el capítol a la caravana. Parlem amb en Lluís Bassaganya, responsable de l'exposició permanent \"La retirada\" de Camprodon. Segurament és la persona que millor coneix els boscos de la zona, on passa gairebé tot el dia. A \"Històries per passejar el gos\" anem amb l'Hera fins a la guerra del whisky del 1984.",
-        "inicio": 1796876835.0,
-        "fin": 1796877167.0
+        "inicio": 1796876796.0,
+        "fin": 1796877128.0
       },
       {
         "titulo": "Gran! - \"Bola de Drac\"",
         "descripcion": "· A partir de la recerca de set boles màgiques que permeten invocar un drac que concedeix desitjos, el dibuixant i guionista Akira Toriyama va concebre l'any 1984 \"Bola de drac.",
-        "inicio": 1796877167.0,
-        "fin": 1796877783.0
+        "inicio": 1796877128.0,
+        "fin": 1796877744.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1796877783.0,
-        "fin": 1796878109.0
+        "inicio": 1796877744.0,
+        "fin": 1796878070.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1796878109.0,
-        "fin": 1796878430.0
+        "inicio": 1796878070.0,
+        "fin": 1796878391.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1796878430.0,
+        "inicio": 1796878391.0,
         "fin": 1796879160.0
       },
       {
@@ -4526,42 +4526,42 @@
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
         "inicio": 1796738340.0,
-        "fin": 1796741100.0
+        "fin": 1796740560.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1796741100.0,
-        "fin": 1796741400.0
+        "inicio": 1796740560.0,
+        "fin": 1796741040.0
       },
       {
         "titulo": "Al detalle T1 E344",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1796741400.0,
-        "fin": 1796741700.0
+        "inicio": 1796741040.0,
+        "fin": 1796741160.0
       },
       {
         "titulo": "Tu tiempo con Roberto Brasero",
         "descripcion": "· Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Roberto Brasero.",
-        "inicio": 1796741700.0,
-        "fin": 1796742000.0
+        "inicio": 1796741160.0,
+        "fin": 1796741940.0
       },
       {
         "titulo": "La hora de la araña",
         "descripcion": "· El detective Alex Cross se enfrenta a un astuto psicópata, cuya precisión en sus crímenes recuerda a la habilidad de una araña.\n· País: Alemania, Canadá y Estados Unidos\n· Dirección: Lee Tamahori.\n· Reparto: Morgan Freeman, Monica Potter, Michael Wincott, Dylan Baker, Michael Moriarty, Billy Burke, Anna Maria Horsford, Jay O. Sanders, Mika Boorem, Penelope Ann Miller.\n· Guion: Marc Moss.\n· Música: Jerry Goldsmith.\n· Productora: Paramount Pictures, David Brown Productions.",
-        "inicio": 1796742000.0,
-        "fin": 1796748900.0
+        "inicio": 1796741940.0,
+        "fin": 1796748840.0
       },
       {
         "titulo": "Mamá te quiere",
         "descripcion": "· Una joven con problemas de salud vive con su madre, quien, además de cuidarla, la educa en casa. Cuando llega el momento de irse a la universidad, una serie de acontecimientos hacen que la chica sospeche de las intenciones de su propia progenitora.\n· País: Canadá y Estados Unidos\n· Dirección: Aneesh Chaganty.\n· Reparto: Sarah Paulson, Kiera Allen, Sara Sohn, Pat Healy, Erik Athavale.\n· Guion: Aneesh Chaganty, Sev Ohanian.\n· Música: Torin Borrowdale.\n· Producción: Sev Ohanian, Natalie Qasabian.\n· Productora: Lionsgate.",
-        "inicio": 1796748900.0,
-        "fin": 1796754300.0
+        "inicio": 1796748840.0,
+        "fin": 1796754360.0
       },
       {
         "titulo": "Todo es relativo",
         "descripcion": "· Harry deja la una relación física con una mujer mayor que él cuando empieza a salir con Grace. Cuando llega el momento de conocer a sus padres, Harry no está preparado para reencontrarse con Maren.\n· País: Estados Unidos\n· Dirección: J.C Khoury.\n· Reparto: Stefan Cangea, Rob Yang, Erin Wilhelmi, Sarah Steele, Audrey Jessup, Liz Fye, Connie Nielsen, Al Thompson, Sara Paxton, Jonathan Sadowski.\n· Guion: J.C Khoury.\n· Productora: Trevor Herrick, Shoot First Entertainment.",
-        "inicio": 1796754300.0,
+        "inicio": 1796754360.0,
         "fin": 1796760000.0
       },
       {
@@ -5548,12 +5548,12 @@
         "titulo": "Cine",
         "descripcion": "· Programa por determinar...",
         "inicio": 1796740500.0,
-        "fin": 1796749800.0
+        "fin": 1796749920.0
       },
       {
         "titulo": "Cine",
         "descripcion": "· Programa por determinar...",
-        "inicio": 1796749800.0,
+        "inicio": 1796749920.0,
         "fin": 1796756400.0
       },
       {
@@ -6366,12 +6366,12 @@
         "titulo": "Zapeando",
         "descripcion": "· Espacio que comenta con humor la actualidad televisiva.\n· País: España\n· Presenta: Dani Mateo.\n· Productora: Globomedia.",
         "inicio": 1796739840.0,
-        "fin": 1796745600.0
+        "fin": 1796745180.0
       },
       {
         "titulo": "Salvar al soldado Ryan",
         "descripcion": "· En la Francia de 1944, poco después de la invasión de Normandía, un escuadrón de soldados del ejército de Estados Unidos se aventura en una peligrosa misión arriesgando sus vidas para salvar a un hombre, el paracaidista James Ryan.\n· País: Estados Unidos\n· Dirección: Steven Spielberg.\n· Reparto: Tom Hanks, Edward Burns, Matt Damon, Tom Sizemore, Jeremy Davies, Vin Diesel, Adam Goldberg, Barry Pepper, Giovanni Ribisi, Dennis Farina, Ted Danson.\n· Guion: Robert Rodat.\n· Música: John Williams.\n· Producción: Steven Spielberg, Ian Bryce, Mark Gordon, Gary Levinsohn.\n· Productora: Amblin Entertainment, Mutual Film Company, Paramount Pictures, Dreamworks Pictures, DreamWorks SKG.",
-        "inicio": 1796745600.0,
+        "inicio": 1796745180.0,
         "fin": 1796756400.0
       },
       {
@@ -25723,13 +25723,13 @@
         "fin": 1796748900.0
       },
       {
-        "titulo": "Jornada 13: Barcelona - Espanyol T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Barcelona - Espanyol",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796748900.0,
         "fin": 1796756100.0
       },
       {
-        "titulo": "DIRECTO Peristeri - UCAM Murcia T26/27 · Basketball Champions League",
+        "titulo": "Basketball Champions League T26/27 · Peristeri - UCAM Murcia",
         "descripcion": "· Undécima edición del torneo europeo de clubes de la FIBA.\n· País: Grecia",
         "inicio": 1796756100.0,
         "fin": 1796758200.0
@@ -25825,7 +25825,7 @@
         "fin": 1796774400.0
       },
       {
-        "titulo": "Peristeri - UCAM Murcia T26/27 · Basketball Champions League",
+        "titulo": "Basketball Champions League T26/27 · Peristeri - UCAM Murcia",
         "descripcion": "· Undécima edición del torneo europeo de clubes de la FIBA.\n· País: Grecia",
         "inicio": 1796774400.0,
         "fin": 1796780400.0
@@ -25873,7 +25873,7 @@
         "fin": 1796809500.0
       },
       {
-        "titulo": "Peristeri - UCAM Murcia T26/27 · Basketball Champions League",
+        "titulo": "Basketball Champions League T26/27 · Peristeri - UCAM Murcia",
         "descripcion": "· Undécima edición del torneo europeo de clubes de la FIBA.\n· País: Grecia",
         "inicio": 1796809500.0,
         "fin": 1796815200.0
@@ -26029,7 +26029,7 @@
         "fin": 1796833500.0
       },
       {
-        "titulo": "Jornada 13: Barcelona - Espanyol T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Barcelona - Espanyol",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796833500.0,
         "fin": 1796835300.0
@@ -26089,7 +26089,7 @@
         "fin": 1796878200.0
       },
       {
-        "titulo": "Jornada 13: Barcelona - Espanyol T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Barcelona - Espanyol",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796878200.0,
         "fin": 1796879700.0
@@ -26385,7 +26385,7 @@
         "fin": 1796766900.0
       },
       {
-        "titulo": "DIRECTO Jornada 13: Barcelona - Espanyol T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Barcelona - Espanyol",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796766900.0,
         "fin": 1796772900.0
@@ -26415,7 +26415,7 @@
         "fin": 1796786400.0
       },
       {
-        "titulo": "DIRECTO Jornada 13: Barcelona - Espanyol T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Barcelona - Espanyol",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796786400.0,
         "fin": 1796792400.0
@@ -26445,7 +26445,7 @@
         "fin": 1796801100.0
       },
       {
-        "titulo": "DIRECTO Jornada 13: Barcelona - Espanyol T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 13: Barcelona - Espanyol",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1796801100.0,
         "fin": 1796807100.0
@@ -27936,18 +27936,18 @@
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1796738340.0,
-        "fin": 1796740500.0
+        "fin": 1796740560.0
       },
       {
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
-        "inicio": 1796740500.0,
-        "fin": 1796741100.0
+        "inicio": 1796740560.0,
+        "fin": 1796741340.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1796741100.0,
+        "inicio": 1796741340.0,
         "fin": 1796742000.0
       },
       {
