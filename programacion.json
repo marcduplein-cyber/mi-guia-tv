@@ -1,17 +1,17 @@
 {
-  "actualizado": 1797079918.83165,
+  "actualizado": 1797101443.91894,
   "canales": {
     "21 · La 1": [
       {
         "titulo": "Noticias 24H",
         "descripcion": "· Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.\n· País: España",
         "inicio": 1797055140.0,
-        "fin": 1797077100.0
+        "fin": 1797077640.0
       },
       {
         "titulo": "D Corazón T4 E297",
         "descripcion": "· Anne Igartiburu y Jordi González hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.\n· País: España\n· Dirección: Eric Trenkamp.",
-        "inicio": 1797077100.0,
+        "inicio": 1797077640.0,
         "fin": 1797083700.0
       },
       {
@@ -812,12 +812,12 @@
         "titulo": "¡Qué animal!",
         "descripcion": "· El programa se adentra en las particularidades de la fauna de nuestro planeta con una nueva perspectiva. ¿En qué nos parecemos? ¿Cómo nos relacionamos?\n· País: España\n· Dirección: Sergi Castelar.",
         "inicio": 1797072900.0,
-        "fin": 1797074700.0
+        "fin": 1797074760.0
       },
       {
         "titulo": "De seda y hierro: A otra velocidad",
         "descripcion": "· De seda y hierro nos acerca a historias reales de personas que se enfrentan a retos diarios, acompañadas por quienes caminan a su lado: sus familiares, profesionales o cuidadores.\n· País: España\n· Productora: Lorena Barrio.",
-        "inicio": 1797074700.0,
+        "inicio": 1797074760.0,
         "fin": 1797078300.0
       },
       {
@@ -830,18 +830,18 @@
         "titulo": "Jara y sedal T35 · Regateando la crisis de la liebre",
         "descripcion": "· La liebre está pasando por un momento muy delicado y con ella todos los aficionados a la caza con galgo. Una alternativa muy interesante a las carreras de campo son los encuentros galgueros de regates.\n· País: España",
         "inicio": 1797081300.0,
-        "fin": 1797083100.0
+        "fin": 1797083040.0
       },
       {
         "titulo": "Saber y ganar fin de semana T15 E46",
         "descripcion": "· Edición de fin de semana del concurso más longevo de Televisión Española.\n· País: España\n· Presenta: Rodrigo Vázquez, Núria Ramírez.",
-        "inicio": 1797083100.0,
-        "fin": 1797086100.0
+        "inicio": 1797083040.0,
+        "fin": 1797085920.0
       },
       {
         "titulo": "Saber y ganar fin de semana T16 E575",
         "descripcion": "· Programa concurso en el que seis participantes demuestran sus conocimientos y su agilidad mental. Concursantes: XAVIER MASSÓ, BELINDA NAVARRO, SANTIAGO JIMÉNEZ, JAIRO FERNÁNDEZ, MAITE VERGARA, BIEL COPONS.\n· Presenta: Rodrigo Vázquez.",
-        "inicio": 1797086100.0,
+        "inicio": 1797085920.0,
         "fin": 1797088800.0
       },
       {
@@ -4580,30 +4580,30 @@
         "titulo": "La Voz T8 · Semifinal",
         "descripcion": "· Diez talents se suben al escenario, pero solo cinco de ellos pasarán a la Gran Final del programa. Álex Ubago y Álvaro de Luna son los invitados especiales de esta última semifinal.\n· País: España",
         "inicio": 1797063060.0,
-        "fin": 1797076500.0
+        "fin": 1797076200.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16",
         "descripcion": "· Disfruta de los programas al completo de Karlos Arguiñano en ATRESplayer. Menús diarios, trucos de cocina, postres con Eva Arguiñano y la innovación de Joseba Arguiñano.\n· País: España\n· Presenta: Karlos Arguiñano.\n· Productora: Bainet TV.",
-        "inicio": 1797076500.0,
-        "fin": 1797078300.0
+        "inicio": 1797076200.0,
+        "fin": 1797078180.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16",
         "descripcion": "· Disfruta de los programas al completo de Karlos Arguiñano en ATRESplayer. Menús diarios, trucos de cocina, postres con Eva Arguiñano y la innovación de Joseba Arguiñano.\n· País: España\n· Presenta: Karlos Arguiñano.\n· Productora: Bainet TV.",
-        "inicio": 1797078300.0,
-        "fin": 1797080100.0
+        "inicio": 1797078180.0,
+        "fin": 1797079980.0
       },
       {
         "titulo": "La ruleta de la suerte T2026 E4601",
         "descripcion": "· Concurso en el que los participantes hacen girar una ruleta para obtener premios.\n· País: España",
-        "inicio": 1797080100.0,
-        "fin": 1797084000.0
+        "inicio": 1797079980.0,
+        "fin": 1797083940.0
       },
       {
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
-        "inicio": 1797084000.0,
+        "inicio": 1797083940.0,
         "fin": 1797086700.0
       },
       {
@@ -5572,30 +5572,30 @@
         "titulo": "Viajeros Cuatro: Costa del Sol",
         "descripcion": "· El programa recorre la Costa del Sol, 160 kilómetros de litoral bañados por el Mediterráneo. La Costa del Sol ofrece una completa oferta de ocio, lujo y cultura.\n· País: España",
         "inicio": 1797075600.0,
-        "fin": 1797080400.0
+        "fin": 1797080220.0
       },
       {
         "titulo": "Noticias Cuatro fin de semana",
         "descripcion": "· Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.\n· País: España\n· Presenta: Roberto Arce, Diego Arce, Marta Reyero.",
-        "inicio": 1797080400.0,
-        "fin": 1797083700.0
+        "inicio": 1797080220.0,
+        "fin": 1797083940.0
       },
       {
         "titulo": "ElDesmarque de Cuatro mediodía fin de semana",
         "descripcion": "· Espacio que repasa la actualidad futbolística.\n· País: España",
-        "inicio": 1797083700.0,
-        "fin": 1797085500.0
+        "inicio": 1797083940.0,
+        "fin": 1797085680.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797085500.0,
-        "fin": 1797086100.0
+        "inicio": 1797085680.0,
+        "fin": 1797086280.0
       },
       {
         "titulo": "El corredor del laberinto",
         "descripcion": "· Año 2024. Thomas se despierta en un ascensor, moviéndose lentamente hacia arriba. Cuando se detiene y las puertas se abren se encuentra entre una colonia de chicos que le dan la bienvenida a El Claro, un gran espacio abierto rodeado por enormes muros.\n· País: Estados Unidos y Reino Unido\n· Dirección: Wes Ball.\n· Reparto: Dylan O'Brien, Aml Ameen, Ki Hong Lee, Blake Cooper, Thomas Brodie-Sangster, Will Poulter, Dexter Darden, Kaya Scodelario.\n· Guion: Noah Oppenheim, Grant Pierce Myers, T.S Nowlin.\n· Música: John Paesano.\n· Producción: Marty Bowen, Wyck Godfrey, Ellen Goldsmith-Vein, Lee Stollman.\n· Productora: Twentieth Century Fox, Gotham Group.",
-        "inicio": 1797086100.0,
+        "inicio": 1797086280.0,
         "fin": 1797093900.0
       },
       {
@@ -6366,36 +6366,36 @@
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1797072900.0,
-        "fin": 1797076500.0
+        "fin": 1797076440.0
       },
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1797076500.0,
-        "fin": 1797080400.0
+        "inicio": 1797076440.0,
+        "fin": 1797080100.0
       },
       {
         "titulo": "laSexta Noticias Fin de Semana",
         "descripcion": "· Informativo que resume lo más destacado del día de la mano de Ana Cuesta.\n· País: España\n· Dirección: César G. Antón.",
-        "inicio": 1797080400.0,
-        "fin": 1797084300.0
+        "inicio": 1797080100.0,
+        "fin": 1797084240.0
       },
       {
         "titulo": "laSexta Deportes Fin de Semana",
         "descripcion": "· Un espacio que recoge toda la actualidad deportiva de cada jornada. El programa, presentado porÓscar Rincón, ofrece la más completa información del fútbol, el mejor baloncesto nacional e internacional y la Fórmula 1.\n· País: España\n· Presenta: María Martínez, Óscar Rincón.",
-        "inicio": 1797084300.0,
+        "inicio": 1797084240.0,
         "fin": 1797084900.0
       },
       {
         "titulo": "laSexta Meteo",
         "descripcion": "· Tras el informativo, \"laSexta Meteo\" ofrecerá al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente de nuestro planeta.\n· País: España\n· Presenta: Isabel Zubiaurre, Francisco Cacho, Joanna Ivars.",
         "inicio": 1797084900.0,
-        "fin": 1797085800.0
+        "fin": 1797085740.0
       },
       {
         "titulo": "La Roca T6 E263",
         "descripcion": "· Espacio en el que Nuria Roca y un sinfín de colaboradores analizarán la actualidad política y social, realizarán entrevistas y nos darán una dosis de entretenimiento.\n· País: España",
-        "inicio": 1797085800.0,
+        "inicio": 1797085740.0,
         "fin": 1797102000.0
       },
       {
@@ -23583,8 +23583,8 @@
         "fin": 1797324360.0
       },
       {
-        "titulo": "Vera y el Reino Arcoíris T1 E30",
-        "descripcion": "· Descubre un mundo de diversión y aprendizaje en Movistar Plus. ¡Suscríbete hoy y haz felices a tus pequeños!",
+        "titulo": "Vera y el Reino Arcoíris T1 E30 · Rasca y comparte",
+        "descripcion": "· Vera y su mejor amigo, el gato Bartleby, están siempre a punto para solucionar los problemas que tienen los ciudadanos del Reino del Arcoíris.\n· País: Canadá\n· Productora: Home Plate Entertainment, Guru Animation Studio, Friends With You.",
         "inicio": 1797324360.0,
         "fin": 1797325680.0
       },
@@ -26329,13 +26329,13 @@
         "fin": 1797076500.0
       },
       {
-        "titulo": "DIRECTO Jornada 12: Palma Futsal - Barcelona T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 12: Palma Futsal - Barcelona",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final que cor.\n· País: España",
         "inicio": 1797076500.0,
         "fin": 1797083400.0
       },
       {
-        "titulo": "DIRECTO Main Round: Montenegro - España T2026 · Europeo de balonmano F",
+        "titulo": "Europeo de balonmano F T2026 · Main Round: Montenegro - España",
         "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.\n· País: Montenegro",
         "inicio": 1797083400.0,
         "fin": 1797089700.0
@@ -26371,7 +26371,7 @@
         "fin": 1797102600.0
       },
       {
-        "titulo": "Main Round: Montenegro - España T2026 · Europeo de balonmano F",
+        "titulo": "Europeo de balonmano F T2026 · Main Round: Montenegro - España",
         "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.\n· País: Montenegro",
         "inicio": 1797102600.0,
         "fin": 1797103500.0
@@ -26425,13 +26425,13 @@
         "fin": 1797124500.0
       },
       {
-        "titulo": "Main Round: Montenegro - España T2026 · Europeo de balonmano F",
+        "titulo": "Europeo de balonmano F T2026 · Main Round: Montenegro - España",
         "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.\n· País: Montenegro",
         "inicio": 1797124500.0,
         "fin": 1797129000.0
       },
       {
-        "titulo": "Jornada 12: Palma Futsal - Barcelona T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 12: Palma Futsal - Barcelona",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final que cor.\n· País: España",
         "inicio": 1797129000.0,
         "fin": 1797134100.0
@@ -26817,7 +26817,7 @@
         "fin": 1797076500.0
       },
       {
-        "titulo": "DIRECTO Jornada 12: Palma Futsal - Barcelona T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 12: Palma Futsal - Barcelona",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final que cor.\n· País: España",
         "inicio": 1797076500.0,
         "fin": 1797082800.0
@@ -26907,7 +26907,7 @@
         "fin": 1797126000.0
       },
       {
-        "titulo": "DIRECTO Jornada 12: Palma Futsal - Barcelona T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 12: Palma Futsal - Barcelona",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final que cor.\n· País: España",
         "inicio": 1797126000.0,
         "fin": 1797131700.0
@@ -26955,7 +26955,7 @@
         "fin": 1797147600.0
       },
       {
-        "titulo": "DIRECTO Jornada 12: Palma Futsal - Barcelona T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 12: Palma Futsal - Barcelona",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final que cor.\n· País: España",
         "inicio": 1797147600.0,
         "fin": 1797153300.0
@@ -28554,24 +28554,24 @@
         "titulo": "Más Que Coches T31 E50",
         "descripcion": "· Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.\n· País: España",
         "inicio": 1797070500.0,
-        "fin": 1797074100.0
+        "fin": 1797074340.0
       },
       {
         "titulo": "El precio justo (diario) T3 E47",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1797074100.0,
-        "fin": 1797079200.0
+        "inicio": 1797074340.0,
+        "fin": 1797079380.0
       },
       {
         "titulo": "El precio justo (diario) T3 E61",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1797079200.0,
-        "fin": 1797084000.0
+        "inicio": 1797079380.0,
+        "fin": 1797083940.0
       },
       {
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
-        "inicio": 1797084000.0,
+        "inicio": 1797083940.0,
         "fin": 1797086100.0
       },
       {
