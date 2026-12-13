@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797166443.375785,
+  "actualizado": 1797187974.394155,
   "canales": {
     "21 · La 1": [
       {
@@ -872,54 +872,54 @@
         "titulo": "La 2 express",
         "descripcion": "· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.\n· País: España",
         "inicio": 1797159300.0,
-        "fin": 1797159900.0
+        "fin": 1797159600.0
       },
       {
         "titulo": "Castillos de leyenda: Maldiciones",
         "descripcion": "· Heidelberg, en Alemania, y Montemor-o-Velho, en Portugal, son dos castillos con unos antecedentes fantásticos a la altura de sus leyendas. Brujas, enanos, tesoros y maldiciones campan a sus anchas dentro y fuera de sus murallas.\n· País: España y Reino Unido\n· Productora: Radio Televisión Española (RTVE), Zona Mixta.",
-        "inicio": 1797159900.0,
-        "fin": 1797161400.0
+        "inicio": 1797159600.0,
+        "fin": 1797161280.0
       },
       {
         "titulo": "Castillos de leyenda: Amores desgraciados",
         "descripcion": "· El castillo de Caerphilly es la fortaleza más grande de Gales y una de las más grandes del Reino Unido. Ocupa 12 hectáreas, la mitad de ellas de foso de agua. Manzanares el Real es todo un símbolo visual de Madrid.\n· País: España y Reino Unido\n· Productora: Radio Televisión Española (RTVE), Zona Mixta.",
-        "inicio": 1797161400.0,
-        "fin": 1797163200.0
+        "inicio": 1797161280.0,
+        "fin": 1797162960.0
       },
       {
         "titulo": "Flash Moda",
         "descripcion": "· Un repaso a toda la actualidad del mundo de las pasarelas de la mano de Nieves Álvarez.\n· País: España\n· Dirección: Jesús María Montes-Fernández.",
-        "inicio": 1797163200.0,
-        "fin": 1797165000.0
+        "inicio": 1797162960.0,
+        "fin": 1797164700.0
       },
       {
         "titulo": "El escarabajo verde: Detrás de la postal",
         "descripcion": "· Un viaje a Túnez para descubrir, de la mano de activistas, agricultores, pescadores y profesionales del turismo, los desafíos ambientales del país.\n· País: España",
-        "inicio": 1797165000.0,
-        "fin": 1797166800.0
+        "inicio": 1797164700.0,
+        "fin": 1797166380.0
       },
       {
         "titulo": "¡Qué animal! T5 · Vida extrema",
         "descripcion": "· Espacio en el que se descubren los secretos de la fauna y la flora de nuestro país.\n· País: España\n· Dirección: Elisabeth Anglarill, Sergi Castelar.",
-        "inicio": 1797166800.0,
-        "fin": 1797167700.0
+        "inicio": 1797166380.0,
+        "fin": 1797167640.0
       },
       {
         "titulo": "Pipper en ruta T1 · Donostia",
         "descripcion": "· Pipper, el perro viajero, nos muestra su ciudad, San Sebastián, donde recibirá un homenaje muy especial, al tiempo que ayuda a los perros que esperan una familia en la Sociedad Protectora de Gipuzkoa.\n· País: España\n· Presenta: Pablo Muñoz Gabilondo.\n· Dirección: Pablo Muñoz, Daniel Roman.\n· Guion: Julia Montejo, Laura Molpeceres.\n· Productora: Radio Televisión Española (RTVE), Interpool Media.",
-        "inicio": 1797167700.0,
-        "fin": 1797169500.0
+        "inicio": 1797167640.0,
+        "fin": 1797169200.0
       },
       {
         "titulo": "Saber y ganar fin de semana T15 E47",
         "descripcion": "· Edición de fin de semana del concurso más longevo de Televisión Española.\n· País: España\n· Presenta: Rodrigo Vázquez, Núria Ramírez.",
-        "inicio": 1797169500.0,
-        "fin": 1797172500.0
+        "inicio": 1797169200.0,
+        "fin": 1797172320.0
       },
       {
         "titulo": "Saber y ganar fin de semana T16 E576",
         "descripcion": "· Programa concurso en el que seis participantes demuestran sus conocimientos y su agilidad mental. Concursantes: XAVIER MASSÓ, BELINDA NAVARRO, SANTIAGO JIMÉNEZ, JAIRO FERNÁNDEZ, MAITE VERGARA, BIEL COPONS.\n· Presenta: Rodrigo Vázquez.",
-        "inicio": 1797172500.0,
+        "inicio": 1797172320.0,
         "fin": 1797175500.0
       },
       {
@@ -4694,30 +4694,30 @@
         "titulo": "La Voz Kids: Grandes momentos T6",
         "descripcion": "· Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.\n· País: España",
         "inicio": 1797158340.0,
-        "fin": 1797162900.0
+        "fin": 1797162660.0
       },
       {
         "titulo": "Cocina abierta de Joseba Arguiñano T1",
         "descripcion": "· Joseba Arguiñano abre las puertas de su cocina. Junto a diferentes invitados, el cocinero comparte recetas y conversaciones entre fogones.\n· País: España\n· Presenta: Joseba Arguiñano.",
-        "inicio": 1797162900.0,
-        "fin": 1797164700.0
+        "inicio": 1797162660.0,
+        "fin": 1797164520.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16",
         "descripcion": "· Disfruta de los programas al completo de Karlos Arguiñano en ATRESplayer. Menús diarios, trucos de cocina, postres con Eva Arguiñano y la innovación de Joseba Arguiñano.\n· País: España\n· Presenta: Karlos Arguiñano.\n· Productora: Bainet TV.",
-        "inicio": 1797164700.0,
-        "fin": 1797166500.0
+        "inicio": 1797164520.0,
+        "fin": 1797166380.0
       },
       {
         "titulo": "La ruleta de la suerte T2026 E4602",
         "descripcion": "· Concurso en el que los participantes hacen girar una ruleta para obtener premios.\n· País: España",
-        "inicio": 1797166500.0,
-        "fin": 1797170400.0
+        "inicio": 1797166380.0,
+        "fin": 1797170340.0
       },
       {
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
-        "inicio": 1797170400.0,
+        "inicio": 1797170340.0,
         "fin": 1797173100.0
       },
       {
@@ -5680,18 +5680,18 @@
         "titulo": "Viajeros Cuatro: Gran Canaria",
         "descripcion": "· El espacio recorre los lugares más emblemáticos de Gran Canaria.\n· País: España\n· Presenta: Eva Rojas, Mónica Domínguez, Lucas Goikoetxea, Marina Romero.\n· Productora: Cuatro, Producciones Mandarina.",
         "inicio": 1797157140.0,
-        "fin": 1797162000.0
+        "fin": 1797162120.0
       },
       {
         "titulo": "Viajeros Cuatro: Cáceres",
         "descripcion": "· El actor Daniel Holguín, el cantante Huecco y la influencer Invitada Perfecta guian al equipo encabezado por Estefanía Masó en su recorrido por la provincia extremeña.\n· País: España",
-        "inicio": 1797162000.0,
-        "fin": 1797166800.0
+        "inicio": 1797162120.0,
+        "fin": 1797166620.0
       },
       {
         "titulo": "Noticias Cuatro fin de semana",
         "descripcion": "· Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.\n· País: España\n· Presenta: Roberto Arce, Diego Arce, Marta Reyero.",
-        "inicio": 1797166800.0,
+        "inicio": 1797166620.0,
         "fin": 1797170100.0
       },
       {
@@ -5704,12 +5704,12 @@
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
         "inicio": 1797171900.0,
-        "fin": 1797172500.0
+        "fin": 1797172680.0
       },
       {
         "titulo": "El corredor del laberinto: La cura mortal",
         "descripcion": "· Thomas, decidido a encontrar la cura para la enfermedad que está acabando con la población mundial, se adentra con sus amigos en el bastión de CRUEL: la Última Ciudad.\n· País: Estados Unidos\n· Dirección: Wes Ball.\n· Reparto: Dylan O'Brien, Kaya Scodelario, Thomas Brodie-Sangster, Nathalie Emmanuel, Katherine McNamara, Walton Goggins.\n· Guion: T.S Nowlin.\n· Música: John Paesano.\n· Productora: Gotham Group, Temple Hill Entertainment, Twentieth Century Fox.",
-        "inicio": 1797172500.0,
+        "inicio": 1797172680.0,
         "fin": 1797181800.0
       },
       {
@@ -6480,24 +6480,24 @@
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1797154560.0,
-        "fin": 1797162300.0
+        "fin": 1797162240.0
       },
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1797162300.0,
-        "fin": 1797166800.0
+        "inicio": 1797162240.0,
+        "fin": 1797166500.0
       },
       {
         "titulo": "laSexta Noticias Fin de Semana",
         "descripcion": "· Informativo que resume lo más destacado del día de la mano de Ana Cuesta.\n· País: España\n· Dirección: César G. Antón.",
-        "inicio": 1797166800.0,
-        "fin": 1797170700.0
+        "inicio": 1797166500.0,
+        "fin": 1797170580.0
       },
       {
         "titulo": "laSexta Deportes Fin de Semana",
         "descripcion": "· Un espacio que recoge toda la actualidad deportiva de cada jornada. El programa, presentado porÓscar Rincón, ofrece la más completa información del fútbol, el mejor baloncesto nacional e internacional y la Fórmula 1.\n· País: España\n· Presenta: María Martínez, Óscar Rincón.",
-        "inicio": 1797170700.0,
+        "inicio": 1797170580.0,
         "fin": 1797171300.0
       },
       {
@@ -26035,25 +26035,25 @@
         "fin": 1797161400.0
       },
       {
-        "titulo": "DIRECTO Carrera F T2026 · Europeo de atletismo campo a través",
+        "titulo": "Europeo de atletismo campo a través T2026 · Carrera F",
         "descripcion": "· El Parque de la Amistad de Belgrado, en Serbia, acoge la 32ª edición del Campeonato Europeo de campo a través. La delegación española parte como una de las grandes potencias del continente (en equipos masculinos busca el tercer oro consecutivo).\n· País: Serbia",
         "inicio": 1797161400.0,
         "fin": 1797163800.0
       },
       {
-        "titulo": "DIRECTO Carrera M T2026 · Europeo de atletismo campo a través",
+        "titulo": "Europeo de atletismo campo a través T2026 · Carrera M",
         "descripcion": "· El Parque de la Amistad de Belgrado, en Serbia, acoge la 32ª edición del Campeonato Europeo de campo a través. La delegación española parte como una de las grandes potencias del continente (en equipos masculinos busca el tercer oro consecutivo).\n· País: Serbia",
         "inicio": 1797163800.0,
         "fin": 1797166800.0
       },
       {
-        "titulo": "DIRECTO Glasgow T26/27 · Copa del mundo de ciclocrós F",
+        "titulo": "Copa del mundo de ciclocrós F T26/27 · Glasgow",
         "descripcion": "· Glasgow acoge la tercera parada de la temporada 2026/2027 en la Copa del mundo de ciclocrós. La cita significa el regreso del certamen al Reino Unido tras 12 años de ausencia. El parque urbano de Kelvingrove contará con un ambiente inigualable.\n· País: Reino Unido",
         "inicio": 1797166800.0,
         "fin": 1797170400.0
       },
       {
-        "titulo": "Glasgow T26/27 · Copa del mundo de ciclocrós M",
+        "titulo": "Copa del mundo de ciclocrós M T26/27 · Glasgow",
         "descripcion": "· Glasgow acoge la tercera parada de la temporada 2026/2027 en la Copa del mundo de ciclocrós. La cita significa el regreso del certamen al Reino Unido tras 12 años de ausencia. El parque urbano de Kelvingrove contará con un ambiente inigualable.\n· País: Reino Unido",
         "inicio": 1797170400.0,
         "fin": 1797175200.0
@@ -26119,7 +26119,7 @@
         "fin": 1797218700.0
       },
       {
-        "titulo": "Carrera F T2026 · Europeo de atletismo campo a través",
+        "titulo": "Europeo de atletismo campo a través T2026 · Carrera F",
         "descripcion": "· El Parque de la Amistad de Belgrado, en Serbia, acoge la 32ª edición del Campeonato Europeo de campo a través. La delegación española parte como una de las grandes potencias del continente (en equipos masculinos busca el tercer oro consecutivo).\n· País: Serbia",
         "inicio": 1797218700.0,
         "fin": 1797223500.0
@@ -26341,7 +26341,7 @@
         "fin": 1797307200.0
       },
       {
-        "titulo": "Jornada 14: RCD Espanyol - Sevilla FC T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 14: RCD Espanyol - Sevilla FC",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1797307200.0,
         "fin": 1797310800.0
@@ -26637,7 +26637,7 @@
         "fin": 1797218400.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: RCD Espanyol - Sevilla FC T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 14: RCD Espanyol - Sevilla FC",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1797218400.0,
         "fin": 1797224400.0
@@ -28170,24 +28170,24 @@
         "titulo": "Got Talent España T10 E2",
         "descripcion": "· Concurso que busca nuevas promesas en distintas disciplinas artísticas. Los aspirantes mostrarán sus habilidades frente a un jurado compuesto por Florentino Fernández, Paula Echevarría, Tamara Falcó y Risto Mejide.\n· País: España\n· Presenta: Santi Millán.",
         "inicio": 1797151800.0,
-        "fin": 1797161100.0
+        "fin": 1797161340.0
       },
       {
         "titulo": "El precio justo (diario) T3 E48",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1797161100.0,
-        "fin": 1797165900.0
+        "inicio": 1797161340.0,
+        "fin": 1797165960.0
       },
       {
         "titulo": "El precio justo (diario) T3 E62",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1797165900.0,
-        "fin": 1797170400.0
+        "inicio": 1797165960.0,
+        "fin": 1797170340.0
       },
       {
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
-        "inicio": 1797170400.0,
+        "inicio": 1797170340.0,
         "fin": 1797172500.0
       },
       {
