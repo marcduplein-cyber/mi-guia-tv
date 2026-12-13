@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797101443.91894,
+  "actualizado": 1797124256.155032,
   "canales": {
     "21 · La 1": [
       {
@@ -18,36 +18,36 @@
         "titulo": "Telediario 1 Fin de Semana",
         "descripcion": "· Noticiario del fin de semana, que pone especial énfasis en los acontecimientos deportivos.\n· País: España\n· Presenta: Marc Sala, Lourdes Maldonado.\n· Productora: Televisión Española (TVE).",
         "inicio": 1797083700.0,
-        "fin": 1797086700.0
+        "fin": 1797086460.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1797086700.0,
-        "fin": 1797087000.0
+        "inicio": 1797086460.0,
+        "fin": 1797087060.0
       },
       {
         "titulo": "La suerte en tus manos",
         "descripcion": "· Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.\n· País: España\n· Presenta: Silvia Salgado.\n· Productora: Televisión Española (TVE).",
-        "inicio": 1797087000.0,
-        "fin": 1797087300.0
+        "inicio": 1797087060.0,
+        "fin": 1797087360.0
       },
       {
         "titulo": "Un reino unido",
         "descripcion": "· En 1947, el príncipe Seretse Khama de Botsuana conoce a Ruth, una oficinista londinense blanca. La atracción es inmediata.\n· País: Estados Unidos, Francia, Reino Unido y República Checa\n· Dirección: Amma Asante.\n· Reparto: David Oyelowo, Nicholas Rowe, Rosamund Pike, Jack Davenport, Wesley Lloyd, Tom Felton.\n· Guion: Guy Hibbert.\n· Música: Patrick Doyle.\n· Producción: David Oyelowo, Brunson Green, Charlie Mason, Peter Heslop, Rick McCallum, Justin Moore-Lewy.\n· Productora: Pathé, BBC Films, Ingenious Media, British Film Institute (BFI), Yoruba Saxon Productions, Harbinger Pictures.",
-        "inicio": 1797087300.0,
+        "inicio": 1797087360.0,
         "fin": 1797093600.0
       },
       {
         "titulo": "Solo la verdad (Saint Judy)",
         "descripcion": "· La historia real de la abogada de inmigración Judy Wood (Michelle Monaghan), que se dedicó en cuerpo y alma a cambiar la ley de derecho de asilo que permitió salvar la vida de muchas mujeres.\n· País: Estados Unidos\n· Dirección: Sean Hanish.\n· Reparto: Michelle Monaghan, Leem Lubany, Common, Peter Krause, Alfred Molina, Alfre Woodward.\n· Guion: Dmitry Portnoy.\n· Música: James T. Sale.\n· Producción: Sean Hanish, Paul Jaconi-Biery.\n· Productora: Cannonball Productions.",
         "inicio": 1797093600.0,
-        "fin": 1797099600.0
+        "fin": 1797099720.0
       },
       {
         "titulo": "Cosas nuestras T1 E21",
         "descripcion": "· Programa de entretenimiento para los fines de semana.\n· País: España",
-        "inicio": 1797099600.0,
+        "inicio": 1797099720.0,
         "fin": 1797105300.0
       },
       {
@@ -806,12 +806,12 @@
         "titulo": "Agrosfera T26 E820",
         "descripcion": "· \"Agrosfera\" lleva la actualidad del campo y el mar a agricultores, ganaderos, pescadores y habitantes del medio rural.\n· País: España",
         "inicio": 1797067260.0,
-        "fin": 1797072900.0
+        "fin": 1797073260.0
       },
       {
         "titulo": "¡Qué animal!",
         "descripcion": "· El programa se adentra en las particularidades de la fauna de nuestro planeta con una nueva perspectiva. ¿En qué nos parecemos? ¿Cómo nos relacionamos?\n· País: España\n· Dirección: Sergi Castelar.",
-        "inicio": 1797072900.0,
+        "inicio": 1797073260.0,
         "fin": 1797074760.0
       },
       {
@@ -842,24 +842,24 @@
         "titulo": "Saber y ganar fin de semana T16 E575",
         "descripcion": "· Programa concurso en el que seis participantes demuestran sus conocimientos y su agilidad mental. Concursantes: XAVIER MASSÓ, BELINDA NAVARRO, SANTIAGO JIMÉNEZ, JAIRO FERNÁNDEZ, MAITE VERGARA, BIEL COPONS.\n· Presenta: Rodrigo Vázquez.",
         "inicio": 1797085920.0,
-        "fin": 1797088800.0
+        "fin": 1797088860.0
       },
       {
         "titulo": "Lobos blancos: Fantasmas del Ártico",
         "descripcion": "· En el extremo norte de Canadá se encuentra un desierto remoto y árido: la isla de Ellesmere. El documental sigue a una familia de lobos mientras luchan por criar a sus cachorros en este ambiente implacable.\n· País: Alemania y Canadá\n· Dirección: Oliver Goetzl, Ivo Nörenberg.\n· Guion: Barbara Doran.\n· Productora: Gulo Film Productions, Morag Loves Company.",
-        "inicio": 1797088800.0,
-        "fin": 1797092400.0
+        "inicio": 1797088860.0,
+        "fin": 1797092340.0
       },
       {
         "titulo": "La carrera por la vida: Reptiles",
         "descripcion": "· Los cocodrilos descienden de animales que poblaron la Tierra.\n· País: Estados Unidos y República Checa\n· Dirección: Max Serio, Bettina Dalton.\n· Reparto: Lee Perry.\n· Productora: Max Serio.",
-        "inicio": 1797092400.0,
-        "fin": 1797093900.0
+        "inicio": 1797092340.0,
+        "fin": 1797094680.0
       },
       {
         "titulo": "El alegre divorciado",
         "descripcion": "· Joven se casa con heredera y presencia en México los intentos de su padre por divorciarse de su madre.\n· País: España y México\n· Dirección: Pedro Lazaga.\n· Reparto: Paco Martínez Soria, Florinda Chico, Norma Lazareno, José Ángel Espinosa 'Ferrusquilla', Fernando Luján.\n· Guion: Vicente Coello, Alfonso Paso, Mariano Ozores.\n· Música: Antón García Abril.\n· Productora: Estudios Roma S.A..",
-        "inicio": 1797093900.0,
+        "inicio": 1797094680.0,
         "fin": 1797101700.0
       },
       {
@@ -4586,12 +4586,12 @@
         "titulo": "Cocina abierta de Karlos Arguiñano T16",
         "descripcion": "· Disfruta de los programas al completo de Karlos Arguiñano en ATRESplayer. Menús diarios, trucos de cocina, postres con Eva Arguiñano y la innovación de Joseba Arguiñano.\n· País: España\n· Presenta: Karlos Arguiñano.\n· Productora: Bainet TV.",
         "inicio": 1797076200.0,
-        "fin": 1797078180.0
+        "fin": 1797078120.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16",
         "descripcion": "· Disfruta de los programas al completo de Karlos Arguiñano en ATRESplayer. Menús diarios, trucos de cocina, postres con Eva Arguiñano y la innovación de Joseba Arguiñano.\n· País: España\n· Presenta: Karlos Arguiñano.\n· Productora: Bainet TV.",
-        "inicio": 1797078180.0,
+        "inicio": 1797078120.0,
         "fin": 1797079980.0
       },
       {
@@ -4604,24 +4604,24 @@
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
         "inicio": 1797083940.0,
-        "fin": 1797086700.0
+        "fin": 1797085980.0
       },
       {
         "titulo": "Deportes fin de semana",
         "descripcion": "· Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1797086700.0,
-        "fin": 1797087000.0
+        "inicio": 1797085980.0,
+        "fin": 1797086340.0
       },
       {
         "titulo": "Al detalle T1 E349",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1797087000.0,
-        "fin": 1797087300.0
+        "inicio": 1797086340.0,
+        "fin": 1797086520.0
       },
       {
         "titulo": "Tu tiempo fin de semana",
         "descripcion": "· Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Himar González.",
-        "inicio": 1797087300.0,
+        "inicio": 1797086520.0,
         "fin": 1797087600.0
       },
       {
@@ -5791,26 +5791,26 @@
         "fin": 1797229800.0
       },
       {
-        "titulo": "¡Toma Salami! T1",
+        "titulo": "¡Toma Salami!: La tv que nos parió T3 E120",
         "descripcion": "· Espacio vespertino que ofrece en tira diaria los momentos más destacados de los 30 años de historia de Mediaset España. Se recuperan momentos míticos y estará narrado por Javier Capitán.\n· País: España\n· Presenta: Javier Capitán.\n· Productora: Mediaset, Mandarina Producciones.",
         "inicio": 1797229800.0,
-        "fin": 1797230400.0
+        "fin": 1797230700.0
       },
       {
-        "titulo": "¡Toma Salami! T1",
+        "titulo": "¡Toma Salami!: La tv que nos parió T3 E122",
         "descripcion": "· Espacio vespertino que ofrece en tira diaria los momentos más destacados de los 30 años de historia de Mediaset España. Se recuperan momentos míticos y estará narrado por Javier Capitán.\n· País: España\n· Presenta: Javier Capitán.\n· Productora: Mediaset, Mandarina Producciones.",
-        "inicio": 1797230400.0,
+        "inicio": 1797230700.0,
         "fin": 1797232500.0
       },
       {
-        "titulo": "Alerta Cobra T25",
-        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Christian Paschmann, Nico Zavelberg, Franco Tozza, Darius Simaifar, Leo Zahn, Daniel Illigens.\n· Reparto: Erdoğan Atalay, Barbara Prakopenka, Lion Wasczyk, Gizem Emre, Niels Kurvin, Marc Ben Puch.\n· Guion: Andreas Brune, Gerry Streberg, Stefan Barth, Frank Koopmann, Sven Frauenhoff, Andreas Heckmann.\n· Productora: Polyphon Film GmbH, Hermann Joha, Heiko Schmidt, RTL, Action Concept GmbH.",
+        "titulo": "Alerta Cobra T25 E15 · Abismos",
+        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.",
         "inicio": 1797232500.0,
         "fin": 1797235200.0
       },
       {
-        "titulo": "Alerta Cobra T25",
-        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Christian Paschmann, Nico Zavelberg, Franco Tozza, Darius Simaifar, Leo Zahn, Daniel Illigens.\n· Reparto: Erdoğan Atalay, Barbara Prakopenka, Lion Wasczyk, Gizem Emre, Niels Kurvin, Marc Ben Puch.\n· Guion: Andreas Brune, Gerry Streberg, Stefan Barth, Frank Koopmann, Sven Frauenhoff, Andreas Heckmann.\n· Productora: Polyphon Film GmbH, Hermann Joha, Heiko Schmidt, RTL, Action Concept GmbH.",
+        "titulo": "Alerta Cobra T25 E16 · Un largo camino",
+        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Reparto: René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer, Tom Beck.\n· Productora: RTL, Action Concept GmbH.",
         "inicio": 1797235200.0,
         "fin": 1797238800.0
       },
@@ -5858,14 +5858,14 @@
       },
       {
         "titulo": "ElDesmarque de Cuatro noche. Lunes a viernes",
-        "descripcion": "· Espacio analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo. Conducido por Ricardo Reyes.\n· País: España\n· Presenta: Luis Alberto Vaquero, Ricardo Reyes.",
+        "descripcion": "· Espacio analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo.\n· País: España\n· Presenta: Ricardo Reyes, Luis Alberto Vaquero.",
         "inicio": 1797277500.0,
-        "fin": 1797278100.0
+        "fin": 1797278400.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797278100.0,
+        "inicio": 1797278400.0,
         "fin": 1797279000.0
       },
       {
@@ -5881,15 +5881,15 @@
         "fin": 1797298800.0
       },
       {
-        "titulo": "Territorio Pampliega",
-        "descripcion": "· El corresponsal de guerra Antonio Pampliega se pone al frente de este programa que emitirá reportajes de investigación para retratar realidades a veces ocultas.\n· País: España\n· Presenta: Antonio Pampliega.\n· Productora: El Rugido Producciones S.L.",
+        "titulo": "En el punto de mira T8 · Nuevos desastres estéticos",
+        "descripcion": "· La pandemia ha disparado la demanda de tratamientos y cirugías estéticas, dando pie a la proliferación de intrusos y falsos profesionales que ofrecen estos servicios a precios reducidos poniendo en riesgo la salud de sus clientes.\n· País: España",
         "inicio": 1797298800.0,
-        "fin": 1797302400.0
+        "fin": 1797303000.0
       },
       {
         "titulo": "Puro Cuatro",
         "descripcion": "· Espacio que actúa a modo de escaparate de la música que suena en los programas de Cuatro.\n· País: España",
-        "inicio": 1797302400.0,
+        "inicio": 1797303000.0,
         "fin": 1797314400.0
       },
       {
@@ -26377,7 +26377,7 @@
         "fin": 1797103500.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Alavés - Real Madrid T26/27 · Liga F",
+        "titulo": "Liga F T26/27 · Jornada 14: Alavés - Real Madrid",
         "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
         "inicio": 1797103500.0,
         "fin": 1797111000.0
@@ -26587,39 +26587,219 @@
         "fin": 1797229800.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "Extremadura - Joventut. Superliga BSR T26/27 - J.7 · Jornada 7: Extremadura - Joventut",
+        "descripcion": "· Es la liga de élite del BSR en España y está considerada por muchos expertos como la mejor liga del mundo en cuanto a nivel y competitividad.",
         "inicio": 1797229800.0,
-        "fin": 1797238800.0
+        "fin": 1797235500.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797238800.0,
-        "fin": 1797253200.0
+        "titulo": "Informativo Deportes 24H",
+        "descripcion": "· Informativo Deportes 24H.\n· País: España",
+        "inicio": 1797235500.0,
+        "fin": 1797235800.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797253200.0,
-        "fin": 1797267600.0
+        "titulo": "Cto. de España de tenis M T2026 - · Final",
+        "descripcion": "· La Ferrero Tennis Academy de Villena (Alicante) acoge este campeonato.",
+        "inicio": 1797235800.0,
+        "fin": 1797244200.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797267600.0,
-        "fin": 1797282000.0
+        "titulo": "Europeo de balonmano F T2026 · Main Round: Alemania - Francia",
+        "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.\n· País: Alemania",
+        "inicio": 1797244200.0,
+        "fin": 1797249000.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797282000.0,
-        "fin": 1797296400.0
+        "titulo": "Domingo 13 diciembre T26/27 · Estudio estadio",
+        "descripcion": "· El programa de referencia para los aficionados del fútbol ofrecerá todos los goles de la jornada, las mejores jugadas y las polémicas, así como el análisis más plural con periodistas y profesionales del mundo del fútbol.\n· País: España",
+        "inicio": 1797249000.0,
+        "fin": 1797252600.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797296400.0,
+        "titulo": "Domingo 13 diciembre T26/27 · Estudio Estadio Tiempo Extra",
+        "descripcion": "· Tras las jornadas de LaLiga, el espacio ofrece toda la información que deparen los partidos.\n· País: España",
+        "inicio": 1797252600.0,
+        "fin": 1797254400.0
+      },
+      {
+        "titulo": "DIRECTO Lunes 14 diciembre · Estadio 2.0 T2026 Ep. 88 -",
+        "descripcion": "· TDP reinventa uno de los clásicos de TVE. Este contenedor incluye resúmenes de los acontecimientos deportivos más relevantes de la semana, retransmisiones en directo o grabadas, y entrevistas. En este espacio tienen cabida todos los deportes.",
+        "inicio": 1797254400.0,
+        "fin": 1797256800.0
+      },
+      {
+        "titulo": "Final: España - Italia T2026 · Mundial Sub-17 M",
+        "descripcion": "· 48 selecciones compiten en Catar del 19 de noviembre al 13 de diciembre.\n· País: España",
+        "inicio": 1797256800.0,
+        "fin": 1797258900.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Real Madrid - CA Osasuna",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797258900.0,
+        "fin": 1797259740.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Atlético de Madrid - Valencia CF",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797259740.0,
+        "fin": 1797260580.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: RC Deportivo - Athletic Club",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797260580.0,
+        "fin": 1797261360.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Real Sociedad - Getafe CF",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797261360.0,
+        "fin": 1797262200.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Málaga CF - FC Barcelona",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797262200.0,
+        "fin": 1797263040.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Elche CF - Sevilla FC",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797263040.0,
+        "fin": 1797263880.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Levante UD - Deportivo Alavés",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797263880.0,
+        "fin": 1797264660.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797264660.0,
+        "fin": 1797265500.0
+      },
+      {
+        "titulo": "DIRECTO Main Round: Noruega - España · Noruega - España - Europeo de balonmano F T2026",
+        "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.",
+        "inicio": 1797265500.0,
+        "fin": 1797271500.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Granada - Girona",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797271500.0,
+        "fin": 1797272100.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Mallorca - Burgos",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797272100.0,
+        "fin": 1797272700.0
+      },
+      {
+        "titulo": "DIRECTO España - Alemania · España - Alemania - FIH Pro League M T26/27",
+        "descripcion": "· La FIH League enfrenta a las mejores selecciones de hockey hierba del mundo.",
+        "inicio": 1797272700.0,
+        "fin": 1797279300.0
+      },
+      {
+        "titulo": "Final: España - Italia T2026 · Mundial Sub-17 M",
+        "descripcion": "· 48 selecciones compiten en Catar del 19 de noviembre al 13 de diciembre.\n· País: España",
+        "inicio": 1797279300.0,
+        "fin": 1797285600.0
+      },
+      {
+        "titulo": "Lunes 14 diciembre · Estudio Estadio El Debate T26/27 Ep. 61 -",
+        "descripcion": "· El emblemático espacio futbolístico de Televisión Española debate sobre la actualidad deportiva.",
+        "inicio": 1797285600.0,
+        "fin": 1797291000.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Eibar - Sporting",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797291000.0,
+        "fin": 1797291720.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Granada - Girona",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797291720.0,
+        "fin": 1797292440.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Córdoba - Castellón",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797292440.0,
+        "fin": 1797293160.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Mallorca - Burgos",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797293160.0,
+        "fin": 1797293940.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Valladolid - Tenerife",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797293940.0,
+        "fin": 1797294660.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Oviedo - Real Sociedad B",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797294660.0,
+        "fin": 1797295380.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Las Palmas - Celta Fortuna",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.\n· País: España",
+        "inicio": 1797295380.0,
+        "fin": 1797296100.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Real Madrid - CA Osasuna",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797296100.0,
+        "fin": 1797296820.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Málaga CF - FC Barcelona",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797296820.0,
+        "fin": 1797297540.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Atlético de Madrid - Valencia CF",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797297540.0,
+        "fin": 1797298260.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: Real Betis - R. Racing Club",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797298260.0,
+        "fin": 1797298980.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 16: RC Deportivo - Athletic Club",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797298980.0,
+        "fin": 1797299700.0
+      },
+      {
+        "titulo": "Mundial de hockey hierba T2026 · España - Alemania",
+        "descripcion": "· Bélgica y Países Bajos albergan la disputa del Mundial de hockey hierba.\n· País: Bélgica",
+        "inicio": 1797299700.0,
+        "fin": 1797307200.0
+      },
+      {
+        "titulo": "Jornada 14: RCD Espanyol - Sevilla FC T26/27 · Liga F",
+        "descripcion": "· La Liga F es la máxima categoría femenina de este deporte.\n· País: España",
+        "inicio": 1797307200.0,
         "fin": 1797310800.0
       },
       {
@@ -28572,18 +28752,18 @@
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1797083940.0,
-        "fin": 1797086100.0
+        "fin": 1797086160.0
       },
       {
         "titulo": "ElDesmarque Telecinco fin de semana",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Luis García (Presentador).",
-        "inicio": 1797086100.0,
-        "fin": 1797086700.0
+        "inicio": 1797086160.0,
+        "fin": 1797086880.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797086700.0,
+        "inicio": 1797086880.0,
         "fin": 1797087600.0
       },
       {
@@ -28806,30 +28986,30 @@
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1797256800.0,
-        "fin": 1797258600.0
+        "fin": 1797258900.0
       },
       {
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
-        "inicio": 1797258600.0,
+        "inicio": 1797258900.0,
         "fin": 1797259500.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
         "inicio": 1797259500.0,
-        "fin": 1797259800.0
+        "fin": 1797260100.0
       },
       {
-        "titulo": "La tarde se mueve T1",
-        "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España\n· Presenta: Ion Aramendi.",
-        "inicio": 1797259800.0,
-        "fin": 1797267300.0
+        "titulo": "La tarde se mueve T1 E48",
+        "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.",
+        "inicio": 1797260100.0,
+        "fin": 1797267600.0
       },
       {
-        "titulo": "El Diario de Jorge",
-        "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.\n· País: España\n· Presenta: Jorge Javier Vázquez.",
-        "inicio": 1797267300.0,
+        "titulo": "El Diario de Jorge T7 E47",
+        "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.",
+        "inicio": 1797267600.0,
         "fin": 1797271200.0
       },
       {
@@ -28860,48 +29040,54 @@
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
         "inicio": 1797280800.0,
-        "fin": 1797281400.0
+        "fin": 1797281100.0
       },
       {
-        "titulo": "First dates",
-        "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.\n· País: España\n· Presenta: Carlos Sobera.\n· Productora: Cuatro, Warner Bros ITVP.",
-        "inicio": 1797281400.0,
+        "titulo": "First dates T15 E194",
+        "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.",
+        "inicio": 1797281100.0,
         "fin": 1797285600.0
       },
       {
-        "titulo": "La isla de las tentaciones",
-        "descripcion": "· Varias parejas con una relación estable inician una gran experiencia en una isla para poner a prueba su amor. Sandra Barneda se pone al frente de este programa en el que las parejas se separan durante semanas para convivir con 10 solteros y solteras.\n· País: España\n· Presenta: Sandra Barneda.",
+        "titulo": "La que se avecina T15 E4 · Un Chorrillo Muy Triste, Un Heredero Putero y Un Drenaje de Salami",
+        "descripcion": "· Logi media entre Victoria Rafaela y Noelia, que intentan matarse mutuamente. Los interiores celebran que Agustín paga el ascensor. Lola disfruta de las ventajas de su \"no relación\" con Agustín. Greta disfruta de su aventura amorosa con Amador.",
         "inicio": 1797285600.0,
-        "fin": 1797296400.0
+        "fin": 1797292200.0
+      },
+      {
+        "titulo": "La que se avecina T14 E4 · Un mayorista entretenido, un descerebrado arrepentido y una proteína de primera calidad",
+        "descripcion": "· Berta contrata a una atractiva becaria para mantener a Antonio distraído en su rol de CEO. Fermín crea un negocio lucrativo con la leche materna de Cristina. Agustín encuentra una novia, teniendo pareja por primera vez.\n· País: España\n· Dirección: Miguel Albaladejo, Mario Montero, Roberto Monge.\n· Reparto: Beatriz Carvajal, Isabel Ordaz, José Luis Gil, Gemma Cuervo, Mariví Bilbao, Emma Penella.\n· Guion: Alberto Caballero, Daniel Deorador, Carla Nigra.\n· Productora: Miramón Mendi S.A.",
+        "inicio": 1797292200.0,
+        "fin": 1797297900.0
       },
       {
         "titulo": "Gran Madrid Show",
         "descripcion": "· Programa nocturno para que los espectadores puedan conectarse al Casino Gran Madrid desde casa.\n· País: España",
-        "inicio": 1797296400.0,
-        "fin": 1797297900.0
+        "inicio": 1797297900.0,
+        "fin": 1797299700.0
       },
       {
         "titulo": "El rey del mando",
         "descripcion": "· Programa de zapping.\n· País: España",
-        "inicio": 1797297900.0,
-        "fin": 1797299100.0
+        "inicio": 1797299700.0,
+        "fin": 1797300600.0
       },
       {
         "titulo": "Love Shopping TV",
         "descripcion": "· Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.\n· País: España",
-        "inicio": 1797299100.0,
-        "fin": 1797300900.0
+        "inicio": 1797300600.0,
+        "fin": 1797302400.0
       },
       {
         "titulo": "Love Shopping TV",
         "descripcion": "· Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.\n· País: España",
-        "inicio": 1797300900.0,
-        "fin": 1797302700.0
+        "inicio": 1797302400.0,
+        "fin": 1797304200.0
       },
       {
         "titulo": "Miramimúsica",
         "descripcion": "· Programa musical que se emite de madrugada.\n· País: España",
-        "inicio": 1797302700.0,
+        "inicio": 1797304200.0,
         "fin": 1797309900.0
       },
       {
