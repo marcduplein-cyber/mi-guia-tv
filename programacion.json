@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797187974.394155,
+  "actualizado": 1797210049.913178,
   "canales": {
     "21 · La 1": [
       {
@@ -42,12 +42,12 @@
         "titulo": "Telediario 1 Fin de Semana",
         "descripcion": "· Noticiario del fin de semana, que pone especial énfasis en los acontecimientos deportivos.\n· País: España\n· Presenta: Marc Sala, Lourdes Maldonado.\n· Productora: Televisión Española (TVE).",
         "inicio": 1797170100.0,
-        "fin": 1797173100.0
+        "fin": 1797172860.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1797173100.0,
+        "inicio": 1797172860.0,
         "fin": 1797173400.0
       },
       {
@@ -66,12 +66,12 @@
         "titulo": "Indiana Jones y el templo maldito",
         "descripcion": "· Indiana Jones debe recuperar una piedra sagrada robada para salvar un pueblo indio.\n· País: Estados Unidos\n· Dirección: Steven Spielberg.\n· Reparto: Harrison Ford, Kate Capshaw, Ke Huy Quan, Amrish Puri, Philip Stone, Roy Chiao.\n· Guion: Gloria Katz, Williard Huyck.\n· Música: John Williams.\n· Producción: Robert Watts.\n· Productora: Paramount Pictures, Lucasfilm Ltd.",
         "inicio": 1797180300.0,
-        "fin": 1797186900.0
+        "fin": 1797187080.0
       },
       {
         "titulo": "Cosas nuestras T1 E22",
         "descripcion": "· Programa de entretenimiento para los fines de semana.\n· País: España",
-        "inicio": 1797186900.0,
+        "inicio": 1797187080.0,
         "fin": 1797190500.0
       },
       {
@@ -920,42 +920,42 @@
         "titulo": "Saber y ganar fin de semana T16 E576",
         "descripcion": "· Programa concurso en el que seis participantes demuestran sus conocimientos y su agilidad mental. Concursantes: XAVIER MASSÓ, BELINDA NAVARRO, SANTIAGO JIMÉNEZ, JAIRO FERNÁNDEZ, MAITE VERGARA, BIEL COPONS.\n· Presenta: Rodrigo Vázquez.",
         "inicio": 1797172320.0,
-        "fin": 1797175500.0
+        "fin": 1797175440.0
       },
       {
         "titulo": "Los habitantes ocultos de Sierra Morena",
         "descripcion": "· Sierra Morena es uno de los puntos calientes de biodiversidad del planeta. Cientos de especies, tanto animales como vegetales, se han adaptado a este clima mediterráneo semiárido. La lucha por la supervivencia es constante.\n· País: España\n· Dirección: José Vallejo, Jose Antonio Vallejo.",
-        "inicio": 1797175500.0,
-        "fin": 1797178800.0
+        "inicio": 1797175440.0,
+        "fin": 1797178620.0
       },
       {
         "titulo": "La carrera por la vida: Más rápidos que el viento · La carrera por la vida: Corre como el viento",
         "descripcion": "· Los depredadores están casi siempre buscando comida, así que las presas tienen que evitar continuamente que las coman. Todas las adaptaciones defensivas que las presas puedan utilizar suponen más probabilidades de supervivencia para la especie.\n· País: Estados Unidos y República Checa\n· Dirección: Max Serio, Bettina Dalton.\n· Reparto: Lee Perry.",
-        "inicio": 1797178800.0,
-        "fin": 1797180300.0
+        "inicio": 1797178620.0,
+        "fin": 1797180360.0
       },
       {
         "titulo": "De tapas por España T3 · Burgos. Cuna del primer europeo y derechos humanos",
         "descripcion": "· 'De Tapas por España' llega a Burgos para conocer los orígenes de la humanidad en el Museo de la Evolución Humana y maravillarse con la Catedral de Santa María y el Real Monasterio de las Huelgas.\n· País: España\n· Dirección: José Velázquez.",
-        "inicio": 1797180300.0,
-        "fin": 1797183900.0
+        "inicio": 1797180360.0,
+        "fin": 1797183780.0
       },
       {
         "titulo": "Beatus Ille T3 · Arseguel",
         "descripcion": "· Un espacio para conocer cómo es la vida en las pequeñas comunidades rurales y cuáles son sus principales tradiciones.\n· País: España",
-        "inicio": 1797183900.0,
-        "fin": 1797185400.0
+        "inicio": 1797183780.0,
+        "fin": 1797185460.0
       },
       {
         "titulo": "Arqueomanía: Los elegidos de Atón. Parte I",
         "descripcion": "· La geografía española alberga preciados tesoros arqueológicos e históricos.\n· País: España\n· Dirección: Manuel Navarro Espinosa.",
-        "inicio": 1797185400.0,
-        "fin": 1797187200.0
+        "inicio": 1797185460.0,
+        "fin": 1797187140.0
       },
       {
         "titulo": "Los seis continentes al descubierto · Norteamerica",
         "descripcion": "· Norteamérica es un continente con muchos rostros. Desde la naturaleza casi invencible de Canadá, los peligrosos volcanes de México o las fértiles llanuras de Estados Unidos.\n· País: Alemania\n· Presenta: Mai Thi Nguyen-Kim.\n· Dirección: Susanne Rostosky, Friederike Schmidt-Vogt, Sigrun Laste.\n· Reparto: Eva Nappaaluk, Jeronimo Aviles, Karsonya Whitehead, Minnie Nappaaluk, Al Arseneault, Francisco Mendoza, Vicky Cruz, Mojib Latif.\n· Productora: Jens Afflerbach, Leo Apitz, Jared Floyd.",
-        "inicio": 1797187200.0,
+        "inicio": 1797187140.0,
         "fin": 1797190500.0
       },
       {
@@ -4688,12 +4688,12 @@
         "titulo": "La Voz Kids: Grandes momentos T6 E12",
         "descripcion": "· Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.\n· País: España",
         "inicio": 1797153960.0,
-        "fin": 1797158340.0
+        "fin": 1797160020.0
       },
       {
         "titulo": "La Voz Kids: Grandes momentos T6",
         "descripcion": "· Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.\n· País: España",
-        "inicio": 1797158340.0,
+        "inicio": 1797160020.0,
         "fin": 1797162660.0
       },
       {
@@ -4718,18 +4718,18 @@
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
         "inicio": 1797170340.0,
-        "fin": 1797173100.0
+        "fin": 1797172380.0
       },
       {
         "titulo": "Deportes fin de semana",
         "descripcion": "· Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1797173100.0,
-        "fin": 1797173400.0
+        "inicio": 1797172380.0,
+        "fin": 1797172740.0
       },
       {
         "titulo": "Al detalle T1 E351",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1797173400.0,
+        "inicio": 1797172740.0,
         "fin": 1797173700.0
       },
       {
@@ -4742,18 +4742,18 @@
         "titulo": "El secreto de Emy",
         "descripcion": "· Emy, una detective, se despierta en el maletero de su coche a 30 kilómetros de su casa. Matisse, su colega y futuro cuñado acude en su ayuda pero Emy no es capaz de recordar nada de lo sucedido.\n· País: Francia\n· Dirección: Christian Bonnet.\n· Reparto: Flore Bonaventura, Camille Damour, Raphaël Lenglet, Olivier Bizeau, Elodie Varlet, Paul Passagot, Blandine Papillon, Lou Gouimbault, Anne Loiret, Chloé Peillex, Lilou Siauvaud, Théo Lichelangeli.\n· Guion: Vincent Lambert.\n· Productora: La fabrique, ID Fictions, France Télévisions, !Dfictions.",
         "inicio": 1797174000.0,
-        "fin": 1797181200.0
+        "fin": 1797181020.0
       },
       {
         "titulo": "Sentimientos equivocados",
         "descripcion": "· Lauren, profesora de secundaria, ve como su seguridad, su trabajo e incluso la custodia adoptiva de su hija corren peligro cuando un estudiante afirma falsamente haber tenido una aventura con ella.\n· País: Canadá y Estados Unidos\n· Dirección: Jason James.\n· Reparto: Rhonda Dent, Leah Hennessey, Carlo Marks, Poppy Darch, Kristina Matisic, Tegan Moss, Kaden Connors, Sasha Monica.\n· Guion: Kelly Peters, Amy Katherine Taylor.\n· Productora: CMW Autumn Productions, Reel One Entertainment, Gilles LaPlante.",
-        "inicio": 1797181200.0,
-        "fin": 1797186600.0
+        "inicio": 1797181020.0,
+        "fin": 1797186780.0
       },
       {
         "titulo": "Oscuro deseo",
         "descripcion": "· Shane, un joven universitario, deja caer por un precipicio a su compañero de habitación. La familia del fallecido confía completamente en la inocencia de Shane y despierta en la madre un oscuro deseo.\n· País: Estados Unidos\n· Dirección: Armand Mastroianni.\n· Reparto: Kelly Lynch, Nic Robuck, Michael Nouri, Brian Borello, Mika Boorem.\n· Guion: Julie Lynch.\n· Productora: Shore Road Entertainment, Everest Entertainment Group.",
-        "inicio": 1797186600.0,
+        "inicio": 1797186780.0,
         "fin": 1797192000.0
       },
       {
@@ -5710,12 +5710,12 @@
         "titulo": "El corredor del laberinto: La cura mortal",
         "descripcion": "· Thomas, decidido a encontrar la cura para la enfermedad que está acabando con la población mundial, se adentra con sus amigos en el bastión de CRUEL: la Última Ciudad.\n· País: Estados Unidos\n· Dirección: Wes Ball.\n· Reparto: Dylan O'Brien, Kaya Scodelario, Thomas Brodie-Sangster, Nathalie Emmanuel, Katherine McNamara, Walton Goggins.\n· Guion: T.S Nowlin.\n· Música: John Paesano.\n· Productora: Gotham Group, Temple Hill Entertainment, Twentieth Century Fox.",
         "inicio": 1797172680.0,
-        "fin": 1797181800.0
+        "fin": 1797182040.0
       },
       {
         "titulo": "Los sustitutos",
         "descripcion": "· En el futuro, los humanos viven aislados y sólo interactúan entre sí mediante robots que son réplicas de ellos mismos. Dos agentes del FBI deberán investigar ciertos crímenes, pero utilizando a sus \"replicantes\" para resolverlos.\n· País: Estados Unidos\n· Dirección: Jonathan Mostow.\n· Reparto: Bruce Willis, Radha Mitchell, Boris Kodjoe, Rosamund Pike, James Francis Ginty, James Cromwell, Michael Cudlitz, Ving Rhames, Jordan Belfi, Bruce-Robert Serafin, David Conley.\n· Guion: Michael Ferris, John D. Brancato.\n· Música: Richard Marvin.\n· Producción: Max Handelman, David Hoberman, Todd Lieberman.\n· Productora: Touchstone Pictures, Mandeville Films, Top Shelf Productions, Wintergreen Productions.",
-        "inicio": 1797181800.0,
+        "inicio": 1797182040.0,
         "fin": 1797188400.0
       },
       {
@@ -6461,7 +6461,7 @@
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1797139800.0,
+        "inicio": 1797139560.0,
         "fin": 1797143040.0
       },
       {
@@ -26065,7 +26065,7 @@
         "fin": 1797177000.0
       },
       {
-        "titulo": "DIRECTO Final: España - Italia T2026 · Mundial Sub-17 M",
+        "titulo": "Mundial Sub-17 M T2026 · Final: España - Italia",
         "descripcion": "· 48 selecciones compiten en Catar del 19 de noviembre al 13 de diciembre.\n· País: España",
         "inicio": 1797177000.0,
         "fin": 1797186300.0
@@ -26083,7 +26083,7 @@
         "fin": 1797188100.0
       },
       {
-        "titulo": "DIRECTO Jornada 12: Baxi Ferrol - Durán Maquinaria Ensino T26/27 · LF Endesa",
+        "titulo": "LF Endesa T26/27 · Jornada 12: Baxi Ferrol - Durán Maquinaria Ensino",
         "descripcion": "· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.\n· País: España",
         "inicio": 1797188100.0,
         "fin": 1797195600.0
@@ -26107,7 +26107,7 @@
         "fin": 1797207900.0
       },
       {
-        "titulo": "Final: España - Italia T2026 · Mundial Sub-17 M",
+        "titulo": "Mundial Sub-17 M T2026 · Final: España - Italia",
         "descripcion": "· 48 selecciones compiten en Catar del 19 de noviembre al 13 de diciembre.\n· País: España",
         "inicio": 1797207900.0,
         "fin": 1797214200.0
@@ -26173,7 +26173,7 @@
         "fin": 1797256800.0
       },
       {
-        "titulo": "Final: España - Italia T2026 · Mundial Sub-17 M",
+        "titulo": "Mundial Sub-17 M T2026 · Final: España - Italia",
         "descripcion": "· 48 selecciones compiten en Catar del 19 de noviembre al 13 de diciembre.\n· País: España",
         "inicio": 1797256800.0,
         "fin": 1797258900.0
@@ -26251,7 +26251,7 @@
         "fin": 1797279300.0
       },
       {
-        "titulo": "Final: España - Italia T2026 · Mundial Sub-17 M",
+        "titulo": "Mundial Sub-17 M T2026 · Final: España - Italia",
         "descripcion": "· 48 selecciones compiten en Catar del 19 de noviembre al 13 de diciembre.\n· País: España",
         "inicio": 1797279300.0,
         "fin": 1797285600.0
@@ -26571,13 +26571,13 @@
         "fin": 1797174060.0
       },
       {
-        "titulo": "DIRECTO Final Femenina: Josemaría/González - Calvo/Fernández T2026 · Premier Padel Finals. Barcelona",
+        "titulo": "Premier Padel Finals. Barcelona T2026 · Final Femenina: Josemaría/González - Calvo/Fernández",
         "descripcion": "· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.\n· País: España",
         "inicio": 1797174060.0,
         "fin": 1797180300.0
       },
       {
-        "titulo": "DIRECTO Final: Tapia/Coello - Lebron/Augsburger T2026 · Premier Padel Finals. Barcelona",
+        "titulo": "Premier Padel Finals. Barcelona T2026 · Final: Tapia/Coello - Lebron/Augsburger",
         "descripcion": "· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.\n· País: España",
         "inicio": 1797180300.0,
         "fin": 1797186600.0
@@ -26661,7 +26661,7 @@
         "fin": 1797232200.0
       },
       {
-        "titulo": "DIRECTO Final: Tapia/Coello - Lebron/Augsburger T2026 · Premier Padel Finals. Barcelona",
+        "titulo": "Premier Padel Finals. Barcelona T2026 · Final: Tapia/Coello - Lebron/Augsburger",
         "descripcion": "· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.\n· País: España",
         "inicio": 1797232200.0,
         "fin": 1797238500.0
@@ -28188,18 +28188,18 @@
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1797170340.0,
-        "fin": 1797172500.0
+        "fin": 1797172680.0
       },
       {
         "titulo": "ElDesmarque Telecinco fin de semana",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Luis García (Presentador).",
-        "inicio": 1797172500.0,
-        "fin": 1797173100.0
+        "inicio": 1797172680.0,
+        "fin": 1797173280.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797173100.0,
+        "inicio": 1797173280.0,
         "fin": 1797174000.0
       },
       {
