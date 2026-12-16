@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797361315.196257,
+  "actualizado": 1797382220.449354,
   "canales": {
     "21 · La 1": [
       {
@@ -18,18 +18,18 @@
         "titulo": "Telediario 1",
         "descripcion": "· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.\n· País: España\n· Presenta: Alejandra Herranz.\n· Productora: Televisión Española (TVE).",
         "inicio": 1797342900.0,
-        "fin": 1797345000.0
+        "fin": 1797345120.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1797345000.0,
-        "fin": 1797345300.0
+        "inicio": 1797345120.0,
+        "fin": 1797345420.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Información sobre la previsión meteorológica de TVE.\n· País: España\n· Productora: Televisión Española (TVE).",
-        "inicio": 1797345300.0,
+        "inicio": 1797345420.0,
         "fin": 1797345600.0
       },
       {
@@ -42,18 +42,18 @@
         "titulo": "Directo al grano T3 E247",
         "descripcion": "· Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.\n· País: España",
         "inicio": 1797346200.0,
-        "fin": 1797353400.0
+        "fin": 1797353880.0
       },
       {
         "titulo": "Valle Salvaje T4 E125",
         "descripcion": "· Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.\n· País: España\n· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.\n· Productora: Bambú Producciones.",
-        "inicio": 1797353400.0,
-        "fin": 1797356400.0
+        "inicio": 1797353880.0,
+        "fin": 1797356760.0
       },
       {
         "titulo": "La Promesa T1 E969",
         "descripcion": "· En 1913, una mujer, una venganza y una gran historia de amor.\n· País: España",
-        "inicio": 1797356400.0,
+        "inicio": 1797356760.0,
         "fin": 1797360300.0
       },
       {
@@ -836,30 +836,30 @@
         "titulo": "Saber y ganar T30 E683",
         "descripcion": "· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: SILVIA PASCUAL, JESÚS LABORDA, RAÚL MOYA.\n· País: España\n· Dirección: Abigail Schaaff.",
         "inicio": 1797345360.0,
-        "fin": 1797348300.0
+        "fin": 1797348480.0
       },
       {
         "titulo": "Eslovenia salvaje",
         "descripcion": "· Eslovenia es una pequeña nación verde situada en el corazón de Europa, cuya diversidad geográfica ha dado lugar a una gran abundancia de fauna y flora.\n· País: Eslovenia\n· Dirección: Matej Vranic.\n· Reparto: Jure Longyka, Michael Manske.\n· Productora: Windrose Pictures, Fotokom.",
-        "inicio": 1797348300.0,
-        "fin": 1797351900.0
+        "inicio": 1797348480.0,
+        "fin": 1797351960.0
       },
       {
         "titulo": "La carrera por la vida: La carrera a ras de suelo: La mantis",
         "descripcion": "· En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire.\n· País: Estados Unidos y República Checa\n· Dirección: Max Serio, Bettina Dalton.",
-        "inicio": 1797351900.0,
-        "fin": 1797353400.0
+        "inicio": 1797351960.0,
+        "fin": 1797353520.0
       },
       {
         "titulo": "Malas lenguas T3 E521",
         "descripcion": "· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.\n· País: España",
-        "inicio": 1797353400.0,
-        "fin": 1797360300.0
+        "inicio": 1797353520.0,
+        "fin": 1797360600.0
       },
       {
         "titulo": "Sukha T2 E167",
         "descripcion": "· Programa cultural y divulgativo SUKHA.\n· País: España\n· Dirección: Miguel Alarte, Carmen Bergado.\n· Productora: Miguel Prieto.",
-        "inicio": 1797360300.0,
+        "inicio": 1797360600.0,
         "fin": 1797362700.0
       },
       {
@@ -2263,7 +2263,7 @@
         "fin": 1797450600.0
       },
       {
-        "titulo": "DIRECTO Jornada 6: Bayern Múnich - Barcelona T26/27 · Liga de Campeones F",
+        "titulo": "DIRECTO Jornada 6: Bayern - Barcelona T26/27 · Liga de Campeones F",
         "descripcion": "· Les transmissions en directe dels partits i els resums més destacats de la gran competició femenina del futbol europeu.\n· País: Alemania",
         "inicio": 1797450600.0,
         "fin": 1797458400.0
@@ -3201,207 +3201,225 @@
         "fin": 1797397200.0
       },
       {
-        "titulo": "Xarxa Natura",
+        "titulo": "Videoclips - Cronopios - La sèptima creació",
         "descripcion": "· Sense detalls...",
         "inicio": 1797397200.0,
-        "fin": 1797397920.0
+        "fin": 1797397409.0
       },
       {
-        "titulo": "Gran! - \"Bola de Drac\"",
-        "descripcion": "· A partir de la recerca de set boles màgiques que permeten invocar un drac que concedeix desitjos, el dibuixant i guionista Akira Toriyama va concebre l'any 1984 \"Bola de drac.",
-        "inicio": 1797397920.0,
-        "fin": 1797398520.0
+        "titulo": "Videoclips - Setembre - Sota la cendra",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1797397409.0,
+        "fin": 1797397642.0
       },
       {
-        "titulo": "Quèquicom - Agricultura ecològica",
-        "descripcion": "· L'agricultura ecològica capgira el funcionament de l'agricultura convencional. Se serveix d'invertebrats per lluitar contra les plagues, fa servir les males herbes de manera profitosa i té cura de tot l'ecosistema subterrani.",
-        "inicio": 1797398520.0,
-        "fin": 1797400239.0
-      },
-      {
-        "titulo": "Quèquicom - Ossos a contrallum",
-        "descripcion": "· \"Quèquicom\" fa una explicació de les mesures de prevenció que les persones han de prendre per evitar les malalties dels ossos. Amb el títol genèric \"Ossos a contrallum.",
-        "inicio": 1797400239.0,
-        "fin": 1797401917.0
-      },
-      {
-        "titulo": "Quèquicom - El suro, un plàstic natural",
-        "descripcion": "· Hi ha pocs materials naturals tan extraordinaris com el suro. És un gran aïllant tèrmic i acústic, flota, resisteix el fregament i és, a més, un dels secrets per fer un bon vi. Vist al microscopi és una escuma de polièster, un plàstic. Samantha Vall participa en la pela de l'alzina surera en un bosc del Baix Empordà i recorre la indústria del suro.",
-        "inicio": 1797401917.0,
-        "fin": 1797403560.0
-      },
-      {
-        "titulo": "El Foraster - Alfés",
-        "descripcion": "· El Foraster avança cap a ponent per passar 48 hores a Alfés (319 habitants), a la comarca del Segrià, terra de secà on les primeres paraules que pronuncien els nens són noms de tractors. Aquí, a Alfés, viurà la tradició més antiga del poble, la processó dels armats de Setmana Santa, i descobrirà una planta que serveix absolutament per a tot, una mena de poció màgica que fa dels aufesins una gent especial: juguen a golf sense camp de golf, ballen on no s'hauria de ballar i trien el sexe dels nadons. Alfés, un poble on les eugues et segueixen allà on vas.",
-        "inicio": 1797403560.0,
-        "fin": 1797406320.0
-      },
-      {
-        "titulo": "Katalonski - Roma",
-        "descripcion": "· El Halldor visita Roma, una ciutat de pel·lícula, per conèixer gent com Alessandra Febo: a la seva classe de primària el nens no canten \"Sol solet.",
-        "inicio": 1797406320.0,
-        "fin": 1797409560.0
-      },
-      {
-        "titulo": "Viure als Pirineus - Un arqueòleg dels Pirineus (Primavera - Estiu)",
-        "descripcion": "· Pèir Cóts és un arqueòleg historiador que s'ha passat al món de la hostaleria. És un canvi d'activitat radical i s'adona que és molt més absorbent del que es pensava.",
-        "inicio": 1797409560.0,
-        "fin": 1797411106.0
-      },
-      {
-        "titulo": "Viure als Pirineus - Un pilot dels Pirineus (Primavera - Estiu)",
-        "descripcion": "· Zigzaguejar a 200 quilòmetres per hora entre els pics de la serralada dels Pirineus, esmunyir-se entre els núvols i la boira, portar càrregues de centenars de quilos fins a més de 2.000 metres d'altitud, fer viure l'economia de la muntanya... Heus aquí algunes de les activitats que porta a terme diàriament aquest home excepcional. Jean Brosset és tota una figura a la seva feina. Té 55 anys, és pilot professional d'helicòpter i treballa en una de les millors empreses de la regió de Pau. En Jean és el pilot a qui sempre es recorre quan cal fer alguna intervenció complicada. Les missions no s'assemblen mai les unes amb les altres, de vegades cal fer pujar algú a l'helicòpter hissant-lo o transportar des de passatgers fins a una rulot, o barrils de quitrà. En Jean no sap mai de quina mena acabaran sent les operacions que li encarreguen. A més, als Pirineus, la meteorologia i les estacions fan la seva feina tan apassionant com perillosa.",
-        "inicio": 1797411106.0,
-        "fin": 1797412800.0
-      },
-      {
-        "titulo": "This Is Art - Enamorament",
-        "descripcion": "· Per què ens enamorem? L'amor és un dels sentiments més complexos que hi ha, un enigma indesxifrable per a molts. En el programa d'avui, el nostre protagonista serà l'amor a primera vista, aquell amor intens que arriba de sobte i que encara resulta més difícil d'explicar. Per mirar d'entendre'l una mica millor, ens centrarem en l'enamorament sobtat més famós de la literatura popular, el de Romeu i Julieta. Amb Ramon Gener viatjarem a Verona, bressol de l'eterna parella shakesperiana, per descobrir que l'amor és un dels grans motors de l'art. Una emoció present en la vida i obra de Sandro Botticelli o Marc Chagall, però també la protagonista d'obres icòniques com \"El bes.",
-        "inicio": 1797412800.0,
-        "fin": 1797415800.0
-      },
-      {
-        "titulo": "Òpera en texans - La Traviata",
-        "descripcion": "· \"Pretty Woman\" i \"La Traviata\" són la mateixa història. Per això la pel·lícula és un èxit. \"La Traviata\" és una de les millors òperes que s'han escrit mai. Una òpera que demostra que segurament el més important a la vida és estimar i ser estimat. Un programa gravat íntegrament a Sant Sadurní d'Anoia i la comarca del Penedès en plena verema. Alfredo i Violeta robaran el cor de l'audiència com ho fan Richard Gere i Julia Roberts. I finalment, el brindis més famós actualitzat pels Jolly Jumper.",
-        "inicio": 1797415800.0,
-        "fin": 1797417480.0
-      },
-      {
-        "titulo": "Boscos - Boscos de Pi Negre (Pallars)",
-        "descripcion": "· A l'Alt Àneu i el Pallars Sobirà hi ha els boscos més representatius del Pirineu: els boscos de pi negre. El Lluís i la Sandra Pallé parlaran de la sortida que té avui en dia la fusta d'aquest tipus de pi. L'escorça d'un bedoll pot servir per beure l'aigua de la font, tal i com ha fet en Josep Orteu, durant els 20 anys que ha estat pastor. I l'equip del programa acompanyarà l'educadora ambiental Montse Ballbé i un grup de nens a la seva classe de natura per veure on els animals es crien, creixen i pasturen en llibertat.",
-        "inicio": 1797417480.0,
-        "fin": 1797418980.0
-      },
-      {
-        "titulo": "QuèQui - La fisíca de la Copa Amèrica",
-        "descripcion": "· La Copa Amèrica és la fórmula 1 de la vela. Entendrem la física d'unes embarcacions més ràpides que el vent. la aerodinàmica i la hidrodinàmica, dels vaixells de vela més ràpids del món.",
-        "inicio": 1797418980.0,
-        "fin": 1797420900.0
-      },
-      {
-        "titulo": "Quan arribin els marcians - Luxe i cultura i Sara Blanch · Un espai setmanal on reflexionar i fer-se preguntes per tal d'entendre i explicar la condició humana a través de la cultura",
-        "descripcion": "· La relació entre les marques de luxe i la cultura, i la soprano Sara Blanch, protagonistes d'un nou capítol marcià.",
-        "inicio": 1797420900.0,
-        "fin": 1797422640.0
-      },
-      {
-        "titulo": "Il·luminats - Una nit al cementiri amb Tortell Poltrona · Un programa cultural de llibertat creativa que convida l'espectador a un viatge singular",
-        "descripcion": "· Tortell Poltrona passa una nit sencera al cementiri de Montjuïc, amb la idea de repensar la mort. \"Riure és un moment de petita immortalitat.",
-        "inicio": 1797422640.0,
-        "fin": 1797424560.0
-      },
-      {
-        "titulo": "Patrimonis - La paraula (Rodoreda, Pla, Espriu i Moncada)",
-        "descripcion": "· A \"Patrimonis\" ens endinsem en el monestir de Poblet, un espai on el silenci es pot sentir. Vivim en una societat en permanent crisi de silenci: envoltats de sorolls, transitem per la vida sense parar atenció al seu valor reparador. En parlem amb fra Octavi Vilà, abat de Poblet; el doctor en humanitats de la UPF Ignasi Moreta; fra Salvador Batet; fra Josep Aliaga; fra Edwin Oblitas; l'organista Joan Seguí; Antoni i Miquel Vendrell, picapedrers de Pedra Vendrell, i Lídia Pujol, que ens hi interpreta les cançons.",
-        "inicio": 1797424560.0,
-        "fin": 1797426347.0
-      },
-      {
-        "titulo": "Patrimonis - La genialitat (univers Dalí)",
-        "descripcion": "· A \"Patrimonis\" ens endinsem en l'emprenedoria i la modernització de la indústria, que són trets característics de la societat catalana. La capacitat de treball, l'esforç, la innovació... formen part del relat patrimonial d'un país on el treball ha esdevingut un gran motor social. En parlem amb la sociòloga i activista Iolanda Fresnillo; Albert Cañigueral, consultor i divulgador; el director del Museu Colònia Vidal, Jordi Vidal Pujol-Xicoy; Josep Maria Recasens, director d'Estratègia i Relacions Institucionals de SEAT; el CEO de l'startup Copernic, Xavier Creus, i Balago, que ens hi posa el videoart.",
-        "inicio": 1797426347.0,
-        "fin": 1797433380.0
-      },
-      {
-        "titulo": "La Renaixença - L'agulla de cosir",
-        "descripcion": "· Quant temps podeu estar entretinguts intentant enfilar una agulla? Sabeu que de mitjana una persona (una persona a qui li agradi cosir) pot perdre unes 20 agulles per casa? Llavors seus al sofà i qui sap si seuràs en un lloc tou o en un lloc punxant! Dediquem el capítol a les agulles de cosir. Ens visita en Joel Díaz, humorista i presentador de televisió (quan el deixen i mentre el deixen). Parlar amb ell és garantia de passar una estona entretinguda, creieu-nos. A \"Històries per passejar el gos.",
-        "inicio": 1797433380.0,
-        "fin": 1797435163.0
-      },
-      {
-        "titulo": "Quèquicom - Urgències, quan el temps importa",
-        "descripcion": "· En un servei d'urgències, com en l'hospital Moisès Broggi, el temps de reacció i les decisions molt ràpides poden salvar vides o atenuar les conseqüències d'una patologia. Els experts sanitaris han de saber classificar amb màxima rapidesa.",
-        "inicio": 1797435163.0,
-        "fin": 1797437100.0
-      },
-      {
-        "titulo": "Volcans i homes - Xile. Els tresors del desert d'Atacama",
-        "descripcion": "· El desert d'Atacama és una de les regions més àrides del planeta, però la combinació d'aigua i volcans ha proporcionat a la gent els recursos necessaris per viure i prosperar en aquest territori inhòspit des de fa milers d'anys. Els habitants de la regió viuen en harmonia amb aquesta terra viva i demostren un respecte profund per l'entorn. D'altra banda, també exploten els tresors que s'amaguen al subsol d'aquest desert volcànic. Página 1 de 1.",
-        "inicio": 1797437100.0,
-        "fin": 1797438668.0
-      },
-      {
-        "titulo": "Volcans i homes - Mèxic. Els secrets del Popocatépetl",
-        "descripcion": "· A setanta quilòmetres de la Ciutat de Mèxic, el misteriós Popocatépetl, \"la muntanya que fumeja\" en nàhuatl, ha afaiçonat la història de les persones i encara en forja el destí. Avui, el perill d'erupció és alt i l'amenaça plana sobre els habitants de la gran conurbació. Tant si es recolzen en la ciència com en les tradicions ancestrals, els mexicans no tenen més remei que interpretar-ne els missatges, siguin més bons o més dolents.",
-        "inicio": 1797438668.0,
-        "fin": 1797440236.0
-      },
-      {
-        "titulo": "Volcans i homes - Martinica. A l'ombra del mont Pelée",
-        "descripcion": "· Al cor del Carib, a Martinica, els homes conviuen amb un dels nombrosos volcans actius de les Petites Antilles. El 1902, una erupció del mont Pelée va provocar el desastre volcànic més mortífer del segle XX. En pocs minuts, l'erupció va causar prop de 30.000 morts. Els habitants dels pobles que hi ha al peu del volcà tenen molt present el que va passar i són conscients dels perills que els amenacen, per això fan tot el possible perquè les noves generacions no hagin de viure el trauma que va marcar el passat recent de l'illa. Página 1 de 1.",
-        "inicio": 1797440236.0,
-        "fin": 1797441804.0
-      },
-      {
-        "titulo": "Volcans i homes - L'illa de Montserrat. Una ciutat fantasma al Carib",
-        "descripcion": "· A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.",
-        "inicio": 1797441804.0,
-        "fin": 1797443372.0
-      },
-      {
-        "titulo": "Volcans i homes - Mayotte. El naixement d'un gegant submarí",
-        "descripcion": "· Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat. Página 1 de 1.",
-        "inicio": 1797443372.0,
-        "fin": 1797444900.0
-      },
-      {
-        "titulo": "Volcans i homes - L'illa de Montserrat. Una ciutat fantasma al Carib",
-        "descripcion": "· A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.",
-        "inicio": 1797444900.0,
-        "fin": 1797446468.0
-      },
-      {
-        "titulo": "Volcans i homes - Mayotte. El naixement d'un gegant submarí",
-        "descripcion": "· Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat. Página 1 de 1.",
-        "inicio": 1797446468.0,
-        "fin": 1797448036.0
-      },
-      {
-        "titulo": "Volcans i homes - El Perú. La ciutat blanca amenaçada",
-        "descripcion": "· La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.",
-        "inicio": 1797448036.0,
-        "fin": 1797449607.0
-      },
-      {
-        "titulo": "Volcans i homes - Islàndia. La màgia de la lava de Reykjanes",
-        "descripcion": "· Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura. Página 1 de 1.",
-        "inicio": 1797449607.0,
-        "fin": 1797451200.0
-      },
-      {
-        "titulo": "Jet lag - Tot per la tele",
-        "descripcion": "· La tele del pis s'espatlla però no hi ha prou diners per comprar-ne una de nova. Les noies, el Mario i l'Andreu decideixen simular un robatori al pis i així cobrar l'assegurança i comprar teles planes per a tots. Per la seva banda, la Diana té un nòvio mag que curiosament només sembla que vegi ella. Serà imaginari?",
-        "inicio": 1797451200.0,
-        "fin": 1797453013.0
-      },
-      {
-        "titulo": "Jet lag - Absències",
-        "descripcion": "· La Mariona és tot el dia a fora per la feina i el Mario i la Carla decideixen sortir una nit junts. La nit que surten es produeix una estranya química entre els dos que els farà ballar el cap de mala manera. La Sílvia, farta de viure al camp, decideix tornar a Barcelona i fa padrina l'Esther, que s'obsessiona volent trobar un palmó per a la seva fillola fora d'època.",
-        "inicio": 1797453013.0,
-        "fin": 1797475440.0
-      },
-      {
-        "titulo": "La Renaixença - La dentadura postissa",
-        "descripcion": "· Fi forféssim una fentafura foftifa farlafíem aifí, (o sigui, que si portéssim dentadura postissa parlaríem així). Afortunadament, som joves i moderadament atractius, de manera que no és el cas. Ara bé, ho sabem tot d'aquest objecte. Li dediquem el programa. De convidat tenim al músic Lluki Valverde, el saxofonista de la Ludwig Band, que ens presenta el seu projecte en solitari. I el gos per la mort de l'Adolf Frederic I, un rei de Suècia que va morir ben empatxat.",
-        "inicio": 1797475440.0,
-        "fin": 1797480960.0
-      },
-      {
-        "titulo": "La Renaixença - El ratolí d'ordinador",
-        "descripcion": "· Aquest capítol de \"La Renaixença\" el dediquem al ratolí d'ordinador. És dels objectes més joves que segurament hem fet, perquè va néixer el 1963. L'Arnau i la Laia ho han aprofitat per parlar de música electrònica catalana, no us ho podeu perdre. Parlem amb la Violant Bonet, restauradora i conservadora d'art. Ha treballat restaurant llocs tan emblemàtics i importants com la Portalada del monestir de Santa Maria de Ripoll o el Pantocràtor de Sant Climent de Taüll. I sortim a passejar el gos per l'engany del capità Köpenick, el 1906.",
-        "inicio": 1797480960.0,
-        "fin": 1797482163.0
-      },
-      {
-        "titulo": "Les Feres - Maria Hein",
-        "descripcion": "· Concert de la cantant i compositora Maria Hein, enregistrat en directe al Casino del Masnou, el 22 de gener del 2024\\t\\t\\t\\t\\t \\t\\t\\t\\t.",
-        "inicio": 1797482163.0,
-        "fin": 1797483000.0
+        "titulo": "Videoclips - Xicu - Runes i glòria",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1797397642.0,
+        "fin": 1797397742.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1797483000.0,
+        "inicio": 1797397742.0,
+        "fin": 1797398064.0
+      },
+      {
+        "titulo": "Gran! - \"Bola de Drac\"",
+        "descripcion": "· A partir de la recerca de set boles màgiques que permeten invocar un drac que concedeix desitjos, el dibuixant i guionista Akira Toriyama va concebre l'any 1984 \"Bola de drac.",
+        "inicio": 1797398064.0,
+        "fin": 1797398681.0
+      },
+      {
+        "titulo": "Quèquicom - Agricultura ecològica",
+        "descripcion": "· L'agricultura ecològica capgira el funcionament de l'agricultura convencional. Se serveix d'invertebrats per lluitar contra les plagues, fa servir les males herbes de manera profitosa i té cura de tot l'ecosistema subterrani.",
+        "inicio": 1797398681.0,
+        "fin": 1797400401.0
+      },
+      {
+        "titulo": "Quèquicom - Ossos a contrallum",
+        "descripcion": "· \"Quèquicom\" fa una explicació de les mesures de prevenció que les persones han de prendre per evitar les malalties dels ossos. Amb el títol genèric \"Ossos a contrallum.",
+        "inicio": 1797400401.0,
+        "fin": 1797402079.0
+      },
+      {
+        "titulo": "Quèquicom - El suro, un plàstic natural",
+        "descripcion": "· Hi ha pocs materials naturals tan extraordinaris com el suro. És un gran aïllant tèrmic i acústic, flota, resisteix el fregament i és, a més, un dels secrets per fer un bon vi. Vist al microscopi és una escuma de polièster, un plàstic. Samantha Vall participa en la pela de l'alzina surera en un bosc del Baix Empordà i recorre la indústria del suro.",
+        "inicio": 1797402079.0,
+        "fin": 1797403669.0
+      },
+      {
+        "titulo": "El Foraster - Alfés",
+        "descripcion": "· El Foraster avança cap a ponent per passar 48 hores a Alfés (319 habitants), a la comarca del Segrià, terra de secà on les primeres paraules que pronuncien els nens són noms de tractors. Aquí, a Alfés, viurà la tradició més antiga del poble, la processó dels armats de Setmana Santa, i descobrirà una planta que serveix absolutament per a tot, una mena de poció màgica que fa dels aufesins una gent especial: juguen a golf sense camp de golf, ballen on no s'hauria de ballar i trien el sexe dels nadons. Alfés, un poble on les eugues et segueixen allà on vas.",
+        "inicio": 1797403669.0,
+        "fin": 1797406397.0
+      },
+      {
+        "titulo": "Katalonski - Roma",
+        "descripcion": "· El Halldor visita Roma, una ciutat de pel·lícula, per conèixer gent com Alessandra Febo: a la seva classe de primària el nens no canten \"Sol solet.",
+        "inicio": 1797406397.0,
+        "fin": 1797409601.0
+      },
+      {
+        "titulo": "Viure als Pirineus - Un arqueòleg dels Pirineus (Primavera - Estiu)",
+        "descripcion": "· Pèir Cóts és un arqueòleg historiador que s'ha passat al món de la hostaleria. És un canvi d'activitat radical i s'adona que és molt més absorbent del que es pensava.",
+        "inicio": 1797409601.0,
+        "fin": 1797411147.0
+      },
+      {
+        "titulo": "Viure als Pirineus - Un pilot dels Pirineus (Primavera - Estiu)",
+        "descripcion": "· Zigzaguejar a 200 quilòmetres per hora entre els pics de la serralada dels Pirineus, esmunyir-se entre els núvols i la boira, portar càrregues de centenars de quilos fins a més de 2.000 metres d'altitud, fer viure l'economia de la muntanya... Heus aquí algunes de les activitats que porta a terme diàriament aquest home excepcional. Jean Brosset és tota una figura a la seva feina. Té 55 anys, és pilot professional d'helicòpter i treballa en una de les millors empreses de la regió de Pau. En Jean és el pilot a qui sempre es recorre quan cal fer alguna intervenció complicada. Les missions no s'assemblen mai les unes amb les altres, de vegades cal fer pujar algú a l'helicòpter hissant-lo o transportar des de passatgers fins a una rulot, o barrils de quitrà. En Jean no sap mai de quina mena acabaran sent les operacions que li encarreguen. A més, als Pirineus, la meteorologia i les estacions fan la seva feina tan apassionant com perillosa.",
+        "inicio": 1797411147.0,
+        "fin": 1797412862.0
+      },
+      {
+        "titulo": "This Is Art - Enamorament",
+        "descripcion": "· Per què ens enamorem? L'amor és un dels sentiments més complexos que hi ha, un enigma indesxifrable per a molts. En el programa d'avui, el nostre protagonista serà l'amor a primera vista, aquell amor intens que arriba de sobte i que encara resulta més difícil d'explicar. Per mirar d'entendre'l una mica millor, ens centrarem en l'enamorament sobtat més famós de la literatura popular, el de Romeu i Julieta. Amb Ramon Gener viatjarem a Verona, bressol de l'eterna parella shakesperiana, per descobrir que l'amor és un dels grans motors de l'art. Una emoció present en la vida i obra de Sandro Botticelli o Marc Chagall, però també la protagonista d'obres icòniques com \"El bes.",
+        "inicio": 1797412862.0,
+        "fin": 1797415853.0
+      },
+      {
+        "titulo": "Òpera en texans - La Traviata",
+        "descripcion": "· \"Pretty Woman\" i \"La Traviata\" són la mateixa història. Per això la pel·lícula és un èxit. \"La Traviata\" és una de les millors òperes que s'han escrit mai. Una òpera que demostra que segurament el més important a la vida és estimar i ser estimat. Un programa gravat íntegrament a Sant Sadurní d'Anoia i la comarca del Penedès en plena verema. Alfredo i Violeta robaran el cor de l'audiència com ho fan Richard Gere i Julia Roberts. I finalment, el brindis més famós actualitzat pels Jolly Jumper.",
+        "inicio": 1797415853.0,
+        "fin": 1797417528.0
+      },
+      {
+        "titulo": "Boscos - Boscos de Pi Negre (Pallars)",
+        "descripcion": "· A l'Alt Àneu i el Pallars Sobirà hi ha els boscos més representatius del Pirineu: els boscos de pi negre. El Lluís i la Sandra Pallé parlaran de la sortida que té avui en dia la fusta d'aquest tipus de pi. L'escorça d'un bedoll pot servir per beure l'aigua de la font, tal i com ha fet en Josep Orteu, durant els 20 anys que ha estat pastor. I l'equip del programa acompanyarà l'educadora ambiental Montse Ballbé i un grup de nens a la seva classe de natura per veure on els animals es crien, creixen i pasturen en llibertat.",
+        "inicio": 1797417528.0,
+        "fin": 1797419009.0
+      },
+      {
+        "titulo": "QuèQui - La fisíca de la Copa Amèrica",
+        "descripcion": "· La Copa Amèrica és la fórmula 1 de la vela. Entendrem la física d'unes embarcacions més ràpides que el vent. la aerodinàmica i la hidrodinàmica, dels vaixells de vela més ràpids del món.",
+        "inicio": 1797419009.0,
+        "fin": 1797420887.0
+      },
+      {
+        "titulo": "Quan arribin els marcians - Luxe i cultura i Sara Blanch · Un espai setmanal on reflexionar i fer-se preguntes per tal d'entendre i explicar la condició humana a través de la cultura",
+        "descripcion": "· La relació entre les marques de luxe i la cultura, i la soprano Sara Blanch, protagonistes d'un nou capítol marcià.",
+        "inicio": 1797420887.0,
+        "fin": 1797422650.0
+      },
+      {
+        "titulo": "Il·luminats - Una nit al cementiri amb Tortell Poltrona · Un programa cultural de llibertat creativa que convida l'espectador a un viatge singular",
+        "descripcion": "· Tortell Poltrona passa una nit sencera al cementiri de Montjuïc, amb la idea de repensar la mort. \"Riure és un moment de petita immortalitat.",
+        "inicio": 1797422650.0,
+        "fin": 1797424585.0
+      },
+      {
+        "titulo": "Patrimonis - La paraula (Rodoreda, Pla, Espriu i Moncada)",
+        "descripcion": "· A \"Patrimonis\" ens endinsem en el monestir de Poblet, un espai on el silenci es pot sentir. Vivim en una societat en permanent crisi de silenci: envoltats de sorolls, transitem per la vida sense parar atenció al seu valor reparador. En parlem amb fra Octavi Vilà, abat de Poblet; el doctor en humanitats de la UPF Ignasi Moreta; fra Salvador Batet; fra Josep Aliaga; fra Edwin Oblitas; l'organista Joan Seguí; Antoni i Miquel Vendrell, picapedrers de Pedra Vendrell, i Lídia Pujol, que ens hi interpreta les cançons.",
+        "inicio": 1797424585.0,
+        "fin": 1797426373.0
+      },
+      {
+        "titulo": "Patrimonis - La genialitat (univers Dalí)",
+        "descripcion": "· A \"Patrimonis\" ens endinsem en l'emprenedoria i la modernització de la indústria, que són trets característics de la societat catalana. La capacitat de treball, l'esforç, la innovació... formen part del relat patrimonial d'un país on el treball ha esdevingut un gran motor social. En parlem amb la sociòloga i activista Iolanda Fresnillo; Albert Cañigueral, consultor i divulgador; el director del Museu Colònia Vidal, Jordi Vidal Pujol-Xicoy; Josep Maria Recasens, director d'Estratègia i Relacions Institucionals de SEAT; el CEO de l'startup Copernic, Xavier Creus, i Balago, que ens hi posa el videoart.",
+        "inicio": 1797426373.0,
+        "fin": 1797433426.0
+      },
+      {
+        "titulo": "La Renaixença - L'agulla de cosir",
+        "descripcion": "· Quant temps podeu estar entretinguts intentant enfilar una agulla? Sabeu que de mitjana una persona (una persona a qui li agradi cosir) pot perdre unes 20 agulles per casa? Llavors seus al sofà i qui sap si seuràs en un lloc tou o en un lloc punxant! Dediquem el capítol a les agulles de cosir. Ens visita en Joel Díaz, humorista i presentador de televisió (quan el deixen i mentre el deixen). Parlar amb ell és garantia de passar una estona entretinguda, creieu-nos. A \"Històries per passejar el gos.",
+        "inicio": 1797433426.0,
+        "fin": 1797435209.0
+      },
+      {
+        "titulo": "Quèquicom - Urgències, quan el temps importa",
+        "descripcion": "· En un servei d'urgències, com en l'hospital Moisès Broggi, el temps de reacció i les decisions molt ràpides poden salvar vides o atenuar les conseqüències d'una patologia. Els experts sanitaris han de saber classificar amb màxima rapidesa.",
+        "inicio": 1797435209.0,
+        "fin": 1797437175.0
+      },
+      {
+        "titulo": "Volcans i homes - Xile. Els tresors del desert d'Atacama",
+        "descripcion": "· El desert d'Atacama és una de les regions més àrides del planeta, però la combinació d'aigua i volcans ha proporcionat a la gent els recursos necessaris per viure i prosperar en aquest territori inhòspit des de fa milers d'anys. Els habitants de la regió viuen en harmonia amb aquesta terra viva i demostren un respecte profund per l'entorn. D'altra banda, també exploten els tresors que s'amaguen al subsol d'aquest desert volcànic. Página 1 de 1.",
+        "inicio": 1797437175.0,
+        "fin": 1797438734.0
+      },
+      {
+        "titulo": "Volcans i homes - Mèxic. Els secrets del Popocatépetl",
+        "descripcion": "· A setanta quilòmetres de la Ciutat de Mèxic, el misteriós Popocatépetl, \"la muntanya que fumeja\" en nàhuatl, ha afaiçonat la història de les persones i encara en forja el destí. Avui, el perill d'erupció és alt i l'amenaça plana sobre els habitants de la gran conurbació. Tant si es recolzen en la ciència com en les tradicions ancestrals, els mexicans no tenen més remei que interpretar-ne els missatges, siguin més bons o més dolents.",
+        "inicio": 1797438734.0,
+        "fin": 1797440282.0
+      },
+      {
+        "titulo": "Volcans i homes - Martinica. A l'ombra del mont Pelée",
+        "descripcion": "· Al cor del Carib, a Martinica, els homes conviuen amb un dels nombrosos volcans actius de les Petites Antilles. El 1902, una erupció del mont Pelée va provocar el desastre volcànic més mortífer del segle XX. En pocs minuts, l'erupció va causar prop de 30.000 morts. Els habitants dels pobles que hi ha al peu del volcà tenen molt present el que va passar i són conscients dels perills que els amenacen, per això fan tot el possible perquè les noves generacions no hagin de viure el trauma que va marcar el passat recent de l'illa. Página 1 de 1.",
+        "inicio": 1797440282.0,
+        "fin": 1797441843.0
+      },
+      {
+        "titulo": "Volcans i homes - L'illa de Montserrat. Una ciutat fantasma al Carib",
+        "descripcion": "· A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.",
+        "inicio": 1797441843.0,
+        "fin": 1797443397.0
+      },
+      {
+        "titulo": "Volcans i homes - Mayotte. El naixement d'un gegant submarí",
+        "descripcion": "· Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat. Página 1 de 1.",
+        "inicio": 1797443397.0,
+        "fin": 1797444947.0
+      },
+      {
+        "titulo": "Volcans i homes - L'illa de Montserrat. Una ciutat fantasma al Carib",
+        "descripcion": "· A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.",
+        "inicio": 1797444947.0,
+        "fin": 1797446501.0
+      },
+      {
+        "titulo": "Volcans i homes - Mayotte. El naixement d'un gegant submarí",
+        "descripcion": "· Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat. Página 1 de 1.",
+        "inicio": 1797446501.0,
+        "fin": 1797448051.0
+      },
+      {
+        "titulo": "Volcans i homes - El Perú. La ciutat blanca amenaçada",
+        "descripcion": "· La ciutat d'Arequipa, al sud del Perú, en deu la prosperitat al Misti, el volcà que la presideix. Les aigües que s'hi escolen pels vessants fan d'aquesta regió un illot de verdor enmig del desert: tot i l'aridesa del clima, és la primera zona agrícola del país. La població s'ha duplicat en tot just deu anys. Però establir-se als peus d'un volcà actiu té el seu perill.",
+        "inicio": 1797448051.0,
+        "fin": 1797449623.0
+      },
+      {
+        "titulo": "Volcans i homes - Islàndia. La màgia de la lava de Reykjanes",
+        "descripcion": "· Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura. Página 1 de 1.",
+        "inicio": 1797449623.0,
+        "fin": 1797451337.0
+      },
+      {
+        "titulo": "Jet lag - Tot per la tele",
+        "descripcion": "· La tele del pis s'espatlla però no hi ha prou diners per comprar-ne una de nova. Les noies, el Mario i l'Andreu decideixen simular un robatori al pis i així cobrar l'assegurança i comprar teles planes per a tots. Per la seva banda, la Diana té un nòvio mag que curiosament només sembla que vegi ella. Serà imaginari?",
+        "inicio": 1797451337.0,
+        "fin": 1797453238.0
+      },
+      {
+        "titulo": "Jet lag - Absències",
+        "descripcion": "· La Mariona és tot el dia a fora per la feina i el Mario i la Carla decideixen sortir una nit junts. La nit que surten es produeix una estranya química entre els dos que els farà ballar el cap de mala manera. La Sílvia, farta de viure al camp, decideix tornar a Barcelona i fa padrina l'Esther, que s'obsessiona volent trobar un palmó per a la seva fillola fora d'època.",
+        "inicio": 1797453238.0,
+        "fin": 1797475325.0
+      },
+      {
+        "titulo": "La Renaixença - La dentadura postissa",
+        "descripcion": "· Fi forféssim una fentafura foftifa farlafíem aifí, (o sigui, que si portéssim dentadura postissa parlaríem així). Afortunadament, som joves i moderadament atractius, de manera que no és el cas. Ara bé, ho sabem tot d'aquest objecte. Li dediquem el programa. De convidat tenim al músic Lluki Valverde, el saxofonista de la Ludwig Band, que ens presenta el seu projecte en solitari. I el gos per la mort de l'Adolf Frederic I, un rei de Suècia que va morir ben empatxat.",
+        "inicio": 1797475325.0,
+        "fin": 1797480805.0
+      },
+      {
+        "titulo": "La Renaixença - El ratolí d'ordinador",
+        "descripcion": "· Aquest capítol de \"La Renaixença\" el dediquem al ratolí d'ordinador. És dels objectes més joves que segurament hem fet, perquè va néixer el 1963. L'Arnau i la Laia ho han aprofitat per parlar de música electrònica catalana, no us ho podeu perdre. Parlem amb la Violant Bonet, restauradora i conservadora d'art. Ha treballat restaurant llocs tan emblemàtics i importants com la Portalada del monestir de Santa Maria de Ripoll o el Pantocràtor de Sant Climent de Taüll. I sortim a passejar el gos per l'engany del capità Köpenick, el 1906.",
+        "inicio": 1797480805.0,
+        "fin": 1797482008.0
+      },
+      {
+        "titulo": "Les Feres - Maria Hein",
+        "descripcion": "· Concert de la cantant i compositora Maria Hein, enregistrat en directe al Casino del Masnou, el 22 de gener del 2024\\t\\t\\t\\t\\t \\t\\t\\t\\t.",
+        "inicio": 1797482008.0,
+        "fin": 1797482737.0
+      },
+      {
+        "titulo": "Xarxa Natura",
+        "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
+        "inicio": 1797482737.0,
         "fin": 1797483960.0
       },
       {
@@ -4640,30 +4658,30 @@
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
         "inicio": 1797343080.0,
-        "fin": 1797345000.0
+        "fin": 1797344880.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1797345000.0,
+        "inicio": 1797344880.0,
         "fin": 1797345300.0
       },
       {
         "titulo": "Al detalle T1 E355",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
         "inicio": 1797345300.0,
-        "fin": 1797345600.0
+        "fin": 1797346140.0
       },
       {
         "titulo": "Tu tiempo con Roberto Brasero",
         "descripcion": "· Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Roberto Brasero.",
-        "inicio": 1797345600.0,
-        "fin": 1797345900.0
+        "inicio": 1797346140.0,
+        "fin": 1797346440.0
       },
       {
         "titulo": "Sueños de libertad T1 E710",
         "descripcion": "· Begoña Montes es una mujer atrapada en un matrimonio abusivo que busca la libertad para ella y su hijastra. Pero la España de 1958 no promete grandes oportunidades para una mujer sola.\n· País: España",
-        "inicio": 1797345900.0,
+        "inicio": 1797346440.0,
         "fin": 1797350400.0
       },
       {
@@ -4829,7 +4847,7 @@
         "fin": 1797453900.0
       },
       {
-        "titulo": "El hormiguero: Pablo Alborán T21 E2421",
+        "titulo": "El hormiguero T21 · Pablo Alborán",
         "descripcion": "· Programa que mezcla la ciencia, la música y la política con el humor.\n· País: España",
         "inicio": 1797453900.0,
         "fin": 1797458400.0
@@ -5638,24 +5656,24 @@
         "titulo": "ElDesmarque de Cuatro mediodía. Lunes a viernes",
         "descripcion": "· Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo.\n· País: España\n· Presenta: Manu Carreño.",
         "inicio": 1797342840.0,
-        "fin": 1797344100.0
+        "fin": 1797344220.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797344100.0,
-        "fin": 1797345000.0
+        "inicio": 1797344220.0,
+        "fin": 1797344880.0
       },
       {
         "titulo": "Todo es mentira T11 E95",
         "descripcion": "· Espacio que analiza las noticias falsas y los bulos que inundan las páginas de los diarios y las redes sociales. Risto Mejide y su equipo ponen humor a este ácido análisis de la actualidad.\n· País: España",
-        "inicio": 1797345000.0,
-        "fin": 1797357600.0
+        "inicio": 1797344880.0,
+        "fin": 1797357540.0
       },
       {
         "titulo": "Lo sabe, no lo sabe T8 E13",
         "descripcion": "· Xuso Jones recorre la geografía española para hacer participar a la ciudadanía en un concurso de preguntas, en el que pueden ganar hasta 50.000 euros.\n· País: España",
-        "inicio": 1797357600.0,
+        "inicio": 1797357540.0,
         "fin": 1797361200.0
       },
       {
@@ -6468,12 +6486,12 @@
         "titulo": "Zapeando T14 E3250",
         "descripcion": "· Espacio que comenta con humor la actualidad televisiva.\n· País: España",
         "inicio": 1797344940.0,
-        "fin": 1797350400.0
+        "fin": 1797350340.0
       },
       {
         "titulo": "Más vale tarde T15 E3561",
         "descripcion": "· Espacio diario de actualidad presentado por los periodistas Cristina Pardo e Iñaki López, que busca poner orden al alud informativo actual. Honestidad, rigor y pluralidad son las máximas de este espacio de debate en directo.\n· País: España",
-        "inicio": 1797350400.0,
+        "inicio": 1797350340.0,
         "fin": 1797361200.0
       },
       {
@@ -6639,8 +6657,8 @@
         "fin": 1797458400.0
       },
       {
-        "titulo": "Cara al Show con Marc Giró T2 E25",
-        "descripcion": "· Programa de entretenimiento y humor en el que Marc Giró combina monólogo, entrevistas y colaboradores para abordar la actualidad con ironía y un tono desenfadado y crítico.\n· País: España",
+        "titulo": "Cara al Show con Marc Giró T2 · El Gran Wyoming, Borja Sanjuán y Álvaro Morte",
+        "descripcion": "· Marc Giró recibe a El Gran Wyoming, uno de los grandes comunicadores de este país, que cierra una etapa de 20 años al frente de \"El Intermedio\". También pisan el plató del programa el político Borja Sanjuán y a Álvaro Morte.\n· País: España",
         "inicio": 1797458400.0,
         "fin": 1797465120.0
       },
@@ -17634,42 +17652,108 @@
         "titulo": "Dalí",
         "descripcion": "· En 1940, Dalí y Gala llegan a Nueva York por primera vez. Los estadounidenses no conocen todavía al genial artista, pero Dalí no está dispuesto a permanecer en el anonimato por mucho tiempo. Con la ayuda de un periodista empieza a forjarse su fama.\n· País: Bulgaria y España\n· Dirección: Antoni Ribas.\n· Reparto: Roumiania Parvanova, Valentín Fernández-Tubau, Dimitrina Savova, Rosa Novell, Yasen Peyankov, Lyubomir Bachvarov.\n· Guion: Enric Gomà, Temistocles Lopez, Miquel Sanz.\n· Música: Antonio Sechi.\n· Productora: Euro-Spanish Investment, General Investment, Lynn Suzanne Gold, Boyana Film, Boyana Film Studios, Proceder.",
         "inicio": 1797393000.0,
-        "fin": 1797397200.0
+        "fin": 1797399240.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1797397200.0,
-        "fin": 1797411600.0
+        "titulo": "Esperando a Mister Bojangles",
+        "descripcion": "· Camile y Georges son un excéntrico matrimonio que viven junto a su hijo Gary en un lujoso apartamento, en su vida solo hay fiestas, diversión y despreocupación. Sin embargo, un día, la realidad llama a la puerta y la eterna felicidad se desvanece.\n· País: Bélgica y Francia\n· Dirección: Régis Roinsard.\n· Reparto: Virginie Efira, Romain Duris, Solan Machado Graner, Grégory Gadebois.\n· Guion: Romain Compingt, Régis Roinsard.\n· Música: Clare Manchon, Olivier Manchon.\n· Producción: Olivier Delbosc, Jean-Pierre Guérin.\n· Productora: Curiosa Films, JPG Films.",
+        "inicio": 1797399240.0,
+        "fin": 1797406140.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1797411600.0,
-        "fin": 1797426000.0
+        "titulo": "Cuéntame cómo pasó T22 E18 · Despedidas",
+        "descripcion": "· Mercedes organiza una comida con toda la familia para despedir a Cecilia.\n· País: España\n· Dirección: Tito Fernández.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Irene Visedo, Pablo Rivero, Carmen Climent, Paloma Bloyd.\n· Productora: Grupo Ganga Producciones.",
+        "inicio": 1797406140.0,
+        "fin": 1797410100.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1797426000.0,
-        "fin": 1797440400.0
+        "titulo": "Cuéntame cómo pasó T22 E19 · Una buena persona",
+        "descripcion": "· La tranquilidad de la noche de San Genaro se ve alterada de repente. Un suceso deja a los vecinos conmocionados, sobre todo a Antonio y a Mercedes cuando descubren que la policía se lleva a Oriol detenido.\n· País: España\n· Dirección: Tito Fernández.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Irene Visedo, Pablo Rivero, Carmen Climent, Paloma Bloyd.\n· Productora: Grupo Ganga Producciones.",
+        "inicio": 1797410100.0,
+        "fin": 1797414000.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1797440400.0,
-        "fin": 1797454800.0
+        "titulo": "Cuéntame cómo pasó T23 E1 · Mercedes. La fuerza",
+        "descripcion": "· Año 2001. Los Alcántara asisten a un funeral pero la relación entre ellos está rota. ¿Cómo hemos llegado hasta ahí? Unos años antes, Mercedes tiene una revisión médica que le hace replantearse muchas cosas.\n· País: España\n· Dirección: Tito Fernández.\n· Reparto: Imanol Arias, Ana Duato, Ricardo Gómez, Pablo Rivero, María Galiana, Irene Visedo.\n· Productora: Grupo Ganga Producciones.",
+        "inicio": 1797414000.0,
+        "fin": 1797418440.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1797454800.0,
-        "fin": 1797469200.0
+        "titulo": "Colombo T2 E8 · Doble shock",
+        "descripcion": "· Unos gemelos matan a su tío rico justo antes de que se case con una mujer más joven.\n· País: Estados Unidos\n· Reparto: Peter Falk.\n· Productora: NBC Universal Television.",
+        "inicio": 1797418440.0,
+        "fin": 1797423060.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1797469200.0,
+        "titulo": "Colombo T1 E16 · Belleza mortal",
+        "descripcion": "· El peculiar detective Colombo resuelve los casos de asesinato más complicados.\n· País: Estados Unidos",
+        "inicio": 1797423060.0,
+        "fin": 1797427740.0
+      },
+      {
+        "titulo": "Colombo T3 E5 · Publicar o morir",
+        "descripcion": "· Un editor contrata a un sicario para asesinar a un autor que planea colaborar con un competidor.\n· País: Estados Unidos\n· Dirección: Robert Butler.\n· Reparto: Peter Falk, Lew Palter, James Sikking, Rocky Frier, Davis Roberts, Maryesther Denver.\n· Guion: Peter S Fischer.\n· Productora: Dean Hargrove, Edward K Dodds, Roland Kibbee, Universal Television, NBC Universal Television.",
+        "inicio": 1797427740.0,
+        "fin": 1797433020.0
+      },
+      {
+        "titulo": "Atrapados sin salida",
+        "descripcion": "· Para poder vengar la muerte de su compañero tiene que llegar hasta la novia del asesino, pero no contaba con enamorarse de ella.\n· País: Estados Unidos\n· Dirección: Richard Pearce.\n· Reparto: Bill Hart, Mike Bacarella, Charles S. Dutton, Harold Evans, Dave Petitjean, Stephen Payne, Richard Gere, George Dzundza, Kim Basinger, Gary Basaraba, Jeroen Krabbé.\n· Guion: James Carabatsos.\n· Música: Alan Silvestri.\n· Producción: D. Constantine Conte.\n· Productora: Delphi V Productions, Delphi IV Productions, TriStar Pictures, Sony Pictures Television.",
+        "inicio": 1797433020.0,
+        "fin": 1797438540.0
+      },
+      {
+        "titulo": "Tres flechas",
+        "descripcion": "· Jody Deaks acaba de reunirse con su padre cuando descubre que éste forma parte de una banda de proscritos. Al poco tiempo, un cazarecompensas llamado Santee acaba con la vida de toda la banda. Jody decide vengar este acto, pero su plan se resquebraja...\n· País: Estados Unidos\n· Dirección: Gary Nelson.\n· Reparto: Ben Zeller, Boyd 'Red' Morgan, Brad Merhege, Robert Mellard, Russ McCubbin:, John Hart.\n· Guion: Thomas Blackburne, Brandon Bell, Thomas W Blackburn, Brand Bell.\n· Música: Don Randi.\n· Producción: Edward Platt, Deno Paoli, Caruth C Byrd.\n· Productora: American Video Cinema, Eaves Movie Ranch, Deno Paoli, Edward Platt, Cal Habern, Rosalee Berman.",
+        "inicio": 1797438540.0,
+        "fin": 1797444120.0
+      },
+      {
+        "titulo": "El arreo más largo",
+        "descripcion": "· Los hermanos Beaudine rechazan una atractiva oferta para conducir ganado atravensando el estado. Pero pronto cambian de opinión cuando el ranchero que les propuso la idea es atacado.\n· País: Estados Unidos\n· Dirección: Bernard McEveety.\n· Reparto: Tim Matheson, Kurt Russell, Dan O'Herlihy, Keenan Wynn, Erik Estrada.\n· Guion: Tracy Keenan Wynn, Michael Michaelian, Katharyn Powers.\n· Productora: Columbia Pictures Television, David Gerber Productions.",
+        "inicio": 1797444120.0,
+        "fin": 1797450480.0
+      },
+      {
+        "titulo": "Beckett, la última misión",
+        "descripcion": "· Beckett, francotirador del ejército de EE.UU., comienza una misión en los Balcanes sin saber que sus superiores lo han engañado.\n· País: Estados Unidos y Hungría\n· Dirección: Michael Vejar, Craig R. Baxley.\n· Reparto: Ben O'Brien, Péter Behan, Gabriella Suki, Erzsébet Szloboda, László Szili, Gőz István, Matt Devere, Ray Valentine, Bokeem Woodbine, Tom Berenger, Dan Butler, Erika Marozsán, Tamás Puskás.\n· Guion: Ron Mita, Jim McClain.\n· Música: Gary Chang.\n· Producción: Scott Einbinder, Carol Kottenbrook.\n· Productora: Columbia Pictures, Columbia Pictures Corporation, Screen Gems, Sandstorm Films.",
+        "inicio": 1797450480.0,
+        "fin": 1797456000.0
+      },
+      {
+        "titulo": "El Padre: La venganza tiene un precio",
+        "descripcion": "· El Padre es un pequeño estafador que huye de sus perseguidores, el juez Nemes y el oficial de policía local Gaspar. En medio de una estafa, casi es atrapado pero consigue huir en un coche robado, en cuyo asiento trasero se esconde una adolescente.\n· País: Canadá\n· Dirección: Jonathan Sobol.\n· Reparto: Tim Roth, Luis Guzmán, Valeria Henríquez, Nick Nolte.\n· Guion: Stephen Kunc.\n· Música: Robert Melamed, Igor Correia.\n· Producción: Nicholas Tabarrok.\n· Productora: Darius Films.",
+        "inicio": 1797456000.0,
+        "fin": 1797462120.0
+      },
+      {
+        "titulo": "La máquina",
+        "descripcion": "· Las borracheras de Bert lo alcanzan 20 años después, cuando él y su padre son secuestrados por aquellos a quienes Bert agravió hace dos décadas cuando estudiaba un semestre en Rusia.\n· País: Estados Unidos y Serbia\n· Dirección: Peter Atencio.\n· Reparto: Bert Kreischer, Mark Hamill, Jimmy Tatro, Iva Babic, Stephanie Kurtzuba, Jess Gabor.\n· Guion: Kevin Biegel, Scotty Landes.\n· Música: Joseph Trapanese.\n· Producción: Bert Kreischer, LeeAnn Kreischer.\n· Productora: Screen Gems.",
+        "inicio": 1797462120.0,
+        "fin": 1797468480.0
+      },
+      {
+        "titulo": "Decommissioned",
+        "descripcion": "· Johnn Niles, exagente de la CIA descubre que su familia ha sido secuestrada. La condición que le exigen para su liberación es siniestra: ha de asesinar al presidente de los Estados Unidos.\n· País: Estados Unidos\n· Dirección: Timothy Woodward Jr..\n· Reparto: Braxton Davis, Ryan Bartley, Reila Aphrodite, Jose Salvador Sanchez, Millette Pauley, Collin Lee Ellis, Anthony Ray, Owen Szabo, James Remar, Michael Paré, Vinnie Jones, Johnny Messner, Estella Warren.\n· Guion: Sean Ryan.\n· Productora: Michael John Long, Status Media & Entertainment, Puppy Entertainment.",
+        "inicio": 1797468480.0,
+        "fin": 1797472920.0
+      },
+      {
+        "titulo": "Sonny",
+        "descripcion": "· Sonny es un joven que acaba de licenciarse del ejército y ahora no le queda otra opción que volver a casa, a Nueva Orleáns. Todo este tiempo ha intentado alejarse de un pasado, pero cuando regresa con su madre todo vuelve a ser como antes.\n· País: Estados Unidos y España\n· Dirección: Nicolas Cage.\n· Reparto: Delisha Prince, Natasha Mince, Sarah Allison Griggs, Shelby Rachel Griggs, Seymour Cassel, Houston Parker.\n· Guion: John Carlen.\n· Música: Clint Mansell.\n· Producción: Paul Brooks, Norman Golightly.\n· Productora: Gold Circle Films, Saturn Films, Paul Brooks, Norm Waitt, Debra L Gainor.",
+        "inicio": 1797472920.0,
+        "fin": 1797479040.0
+      },
+      {
+        "titulo": "The code",
+        "descripcion": "· The code.\n· País: Estados Unidos\n· Dirección: Johnny Wu.\n· Reparto: Lyle Shelley, Jason Cekanski, Dorjan Scott, Dominic Cancelliere, Jerrod Primm, Billy Jr.\n· Guion: Andras Zold.\n· Productora: Keith Collins II, Media Design Imaging, Jason L Wang, Ron George, Aryavarta Kumar, Todd Metzendorf.",
+        "inicio": 1797479040.0,
+        "fin": 1797483420.0
+      },
+      {
+        "titulo": "Gaudí",
+        "descripcion": "· Ficción documental en blanco y negro (35-16mm & vídeo) para televisión sobre la vida y obra del arquitecto Antoni Gaudí que inauguró las emisiones regulares del Canal 33 (Televisió de Catalunya) el 11 de septiembre de 1989.\n· País: España\n· Dirección: Manuel Huerga, Manuel Esteba.\n· Reparto: Aharon Ipalé, Carles Sabater, Elisabeth Escayola, Santi Claramunt, Luis Padrós.\n· Guion: Carles Hac Mor, Dolors Payàs.\n· Productora: La Sept, Virginia Films.",
+        "inicio": 1797483420.0,
         "fin": 1797483600.0
       },
       {
@@ -17963,8 +18047,8 @@
         "fin": 1797356460.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T1 E1 · Asesinato en la vicaría",
+        "descripcion": "· Un hombre que no le cae bien a nadie del pueblo aparece muerto en el estudio de la casa del párroco.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy ilson, Edward Hall, Charlie Palmer, John Strickland, Agatha Christie, Andy Wilson, Peter Medak, Nicolas Winding Refn, David Moore.\n· Reparto: Greg Bennett, Geraldine McEwan, Julia McKenzie, Isabella Parriss, Stephen Churchett, Joanna Lumley, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1797356460.0,
         "fin": 1797362700.0
       },
@@ -18036,7 +18120,7 @@
       },
       {
         "titulo": "Desaparecida T1 E12 · Día 24",
-        "descripcion": "· Patricia Marcos Desaparecida - Día 24.\n· País: España, México\n· Dirección: Manuel Palacios, Carlos Sedes, Jorge Sánchez-Cabezudo.\n· Reparto: Carlos Hipólito, Miguel Ángel Solá, Luisa Martín, Carlos Kaniowsky, Francesc Tormos, Esther Ortega, Marina Salas, Bárbara Meier, Santi Marín, Beatriz Ayuso, Patricia Delgado, Alejandro Cano, Miguel Uribe, Héctor Claramunt, Carlos Urrutia, Aníbal Soto, David Lorente, Julio Cabañas, María Ballesteros, Celia Rivas, María Álvarez, Pepe González, Miguel Campos, Esmeralda Moya, Inma Cuevas, Luisa Martínez, Sergio Murillo, Ricardo Moya, Chema de Miguel, Dritan.",
+        "descripcion": "· Sierra y Laura de nuevo en la actualidad, vuelven a blancaro para investigar el caso del secuestro de cris.\n· País: España, México\n· Dirección: Manuel Palacios, Carlos Sedes, Jorge Sánchez-Cabezudo.\n· Reparto: Carlos Hipólito, Miguel Ángel Solá, Luisa Martín, Carlos Kaniowsky, Francesc Tormos, Esther Ortega, Marina Salas, Bárbara Meier, Santi Marín, Beatriz Ayuso, Patricia Delgado, Alejandro Cano, Miguel Uribe, Héctor Claramunt, Carlos Urrutia, Aníbal Soto, David Lorente, Julio Cabañas, María Ballesteros, Celia Rivas, María Álvarez, Pepe González, Miguel Campos, Esmeralda Moya, Inma Cuevas, Luisa Martínez, Sergio Murillo, Ricardo Moya, Chema de Miguel, Dritan.",
         "inicio": 1797397500.0,
         "fin": 1797403320.0
       },
@@ -18119,8 +18203,8 @@
         "fin": 1797442620.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T1 E3 · El tren de las 4:50 de Paddington",
+        "descripcion": "· La señora McGillicuddy es testigo de cómo una mujer es estrangulada mientras va en tren. Puesto que la policía no la cree, la astuta Miss Marple será la encargada de buscar al culpable del crimen.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy ilson, Edward Hall, Charlie Palmer, John Strickland, Agatha Christie, Andy Wilson, Peter Medak, Nicolas Winding Refn, David Moore.\n· Reparto: Greg Bennett, Geraldine McEwan, Julia McKenzie, Isabella Parriss, Stephen Churchett, Joanna Lumley, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1797442620.0,
         "fin": 1797448980.0
       },
@@ -24662,180 +24746,174 @@
         "titulo": "Rosalinda T1 E30",
         "descripcion": "· Rosalinda es una joven humilde que vive junto a su padre, su hermana y sus tres hermanos. Sin embargo, la vida de Rosalinda no es tán normal como parece, ya que en realidad la que considera su madre es su tía.\n· País: México\n· Dirección: Beatriz Sheridan.\n· Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti, Özgü Namal.\n· Productora: Televisa S.A. de C.V.",
         "inicio": 1797486600.0,
-        "fin": 1797487200.0
+        "fin": 1797488700.0
       },
       {
         "titulo": "Rosalinda T1 E31",
         "descripcion": "· Rosalinda es una joven humilde que vive junto a su padre, su hermana y sus tres hermanos. Sin embargo, la vida de Rosalinda no es tán normal como parece, ya que en realidad la que considera su madre es su tía.\n· País: México\n· Dirección: Beatriz Sheridan.\n· Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti, Özgü Namal.\n· Productora: Televisa S.A. de C.V.",
-        "inicio": 1797487200.0,
-        "fin": 1797489900.0
+        "inicio": 1797488700.0,
+        "fin": 1797492000.0
       },
       {
-        "titulo": "Rosalinda T1 E32",
+        "titulo": "Rosalinda T1 E31",
         "descripcion": "· Rosalinda es una joven humilde que vive junto a su padre, su hermana y sus tres hermanos. Sin embargo, la vida de Rosalinda no es tán normal como parece, ya que en realidad la que considera su madre es su tía.\n· País: México\n· Dirección: Beatriz Sheridan.\n· Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti, Özgü Namal.\n· Productora: Televisa S.A. de C.V.",
-        "inicio": 1797489900.0,
-        "fin": 1797494400.0
+        "inicio": 1797492000.0,
+        "fin": 1797494100.0
       },
       {
         "titulo": "Bones T10 E5 · El cadáver en la convención",
         "descripcion": "· El equipo del Jeffersonian haya los restos de un cuerpo en una convención de forenses.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
-        "inicio": 1797494400.0,
+        "inicio": 1797494100.0,
         "fin": 1797497100.0
       },
       {
         "titulo": "Bones T10 E6 · El amor perdido en el extranjero",
         "descripcion": "· El Jeffersonian investiga los restos de una mujer que aparecieron en una carretera.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
         "inicio": 1797497100.0,
-        "fin": 1797499800.0
+        "fin": 1797500400.0
       },
       {
         "titulo": "Bones T10 E7 · El bróker en el tiovivo",
         "descripcion": "· Aubrey siente una conexión emocional en la investigación de la muerte de un comercial.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
-        "inicio": 1797499800.0,
-        "fin": 1797503400.0
+        "inicio": 1797500400.0,
+        "fin": 1797504000.0
       },
       {
         "titulo": "Bones T10 E8 · El crucigrama en el pozo",
         "descripcion": "· El equipo investiga la muerte de un genio de los cucigramas encontrados en un pozo. Daisy toma consejo de su \"doula\".\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
-        "inicio": 1797503400.0,
+        "inicio": 1797504000.0,
         "fin": 1797507900.0
       },
       {
         "titulo": "9-1-1 T5 E3 · Medidas desesperadas",
         "descripcion": "· Mientras el apagón en toda la ciudad continúa causando el caos en Los Ángeles, Athena corre para salvar a su familia de una tragedia.\n· País: Estados Unidos\n· Dirección: Ben Hernandez Bray.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Claudia Christian, Oliver Stark Angela Bassett, Anirudh Pisharody, Aisha Hinds, Keenan Crosland, Rockmond Dunbar, Declan Pratt, Demetris Hartman, Curtis Nelson II, Algerita Wynn, Carly Nykanen, Cassandra Ballard.\n· Guion: Kristen Reidel, Ryan Murphy, Brad Falchuk.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Bradley Buecker, Juan Carlos Coto.",
         "inicio": 1797507900.0,
-        "fin": 1797510600.0
+        "fin": 1797511500.0
       },
       {
         "titulo": "9-1-1 T5 E4 · Tan cerca y tan lejos",
         "descripcion": "· Los miembros del 118 llegan a la escena después de que un camión se estrella contra un desfile de regreso a casa de la escuela secundaria.\n· País: Estados Unidos\n· Dirección: Brenna Malloy.\n· Reparto: Angela Bassett, Oliver Stark, Peter Krause, John Harlan Kim, Lauryn Kennedy Hardy, Vanessa Williams.\n· Guion: Brad Falchuk, Bob Goodman, Tim Minear, Ryan Murphy.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Juan Carlos Coto, Kristen Reidel, Lou Eyrich, Brad Falchuk Teley-Vision.",
-        "inicio": 1797510600.0,
-        "fin": 1797514200.0
+        "inicio": 1797511500.0,
+        "fin": 1797515100.0
       },
       {
         "titulo": "9-1-1 T5 E5 · Presión social",
         "descripcion": "· Los 118 se enfrentan a una incómoda llamada de rescate cuando un hombre se esfuerza demasiado y corre hacia una explosión en una comunidad de jubilados. Hen y Eddie, así como Buck y Ravi, tienen un comienzo difícil para sus nuevas asociaciones.\n· País: Estados Unidos\n· Dirección: Ben Hernandez Bray, Marita Grabiak, Brenna Malloy, Joaquin Sedillo, Marcus Stokes.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark Angela Bassett, Aisha Hinds, Jennifer Say Gan, James Handy, Rockmond Dunbar, Michael Ocampo, Kevin Sifuentes, Anne Gee Byrd, Catherine Bruhier, Jared Wernick, Grace Narducci, Greta Sesheta, Dennis Neal, Vanessa Williams, Ashwin Gore.\n· Guion: Nadia Abass-Madden.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Ryan Murphy, Brad Falchuk Teley-Vision, Andrew Meyers, Peter Krause.",
-        "inicio": 1797514200.0,
-        "fin": 1797517800.0
+        "inicio": 1797515100.0,
+        "fin": 1797518700.0
       },
       {
         "titulo": "Chicago Fire T3 E7 · Que nadie toque nada",
         "descripcion": "· Los miembros de la estación de bomberos 51 se ven obligados a lidiar con el incendio.\n· País: Estados Unidos\n· Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.\n· Productora: Universal Television, Wolf Films.",
-        "inicio": 1797517800.0,
-        "fin": 1797521400.0
+        "inicio": 1797518700.0,
+        "fin": 1797522300.0
       },
       {
         "titulo": "Chicago Fire T3 E8 · Helicóptero",
         "descripcion": "· Los miembros de la estación de bomberos 51 entran en acción tras la explosión de un helicóptero que ha dejado escombros por la ciudad. El escuadrón 3 se encuentra en una posición precaria.\n· País: Estados Unidos\n· Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.\n· Productora: Universal Television, Wolf Films.",
-        "inicio": 1797521400.0,
-        "fin": 1797524100.0
+        "inicio": 1797522300.0,
+        "fin": 1797525600.0
       },
       {
         "titulo": "Chicago Fire T3 E9 · Parada en trayecto",
         "descripcion": "· Severide aprende más acerca del pasado de Brittany.\n· País: Estados Unidos\n· Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.\n· Productora: Universal Television, Wolf Films.",
-        "inicio": 1797524100.0,
-        "fin": 1797527700.0
+        "inicio": 1797525600.0,
+        "fin": 1797528600.0
       },
       {
         "titulo": "Gran hermano VIP: resumen diario T9 E18",
         "descripcion": "· Resumen diario de los mejores momentos vividos por los habitantes del concurso. El desarrollo de las pruebas semanales, las discusiones, las sorpresas y todo cuanto acontezca en la casa.\n· País: España",
-        "inicio": 1797527700.0,
-        "fin": 1797528600.0
+        "inicio": 1797528600.0,
+        "fin": 1797528900.0
       },
       {
-        "titulo": "Gran hermano VIP: resumen diario T9 Ep. 19 T9 E19",
-        "descripcion": "· Resumen diario de los mejores momentos vividos por los habitantes del concurso. El desarrollo de las pruebas semanales, las discusiones, las sorpresas y todo cuanto acontezca en la casa.",
-        "inicio": 1797528600.0,
-        "fin": 1797530400.0
+        "titulo": "Gran hermano VIP: resumen diario T9 E19",
+        "descripcion": "· Resumen diario de los mejores momentos vividos por los habitantes del concurso. El desarrollo de las pruebas semanales, las discusiones, las sorpresas y todo cuanto acontezca en la casa.\n· País: España",
+        "inicio": 1797528900.0,
+        "fin": 1797530700.0
       },
       {
         "titulo": "First dates T15 E29",
         "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.\n· País: España",
-        "inicio": 1797530400.0,
-        "fin": 1797534900.0
+        "inicio": 1797530700.0,
+        "fin": 1797535200.0
       },
       {
         "titulo": "First dates T15 E30",
         "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.\n· País: España",
-        "inicio": 1797534900.0,
+        "inicio": 1797535200.0,
         "fin": 1797540300.0
       },
       {
         "titulo": "9-1-1 T9 E4 · Reingreso",
         "descripcion": "· Mientras Athena y Hen buscan el camino a casa, Athena deberá enfrentar lo que significa vivir sin Bobby.\n· País: Estados Unidos\n· Dirección: Bradley Buecker.\n· Reparto: Angela Bassett, June Diane Raphael, Oliver Stark, Aisha Hinds, Farah Merani, Kenneth Choi.\n· Guion: James Leffler, Molly Green, Tim Minear.\n· Productora: 20th Century Fox Television, Ryan Murphy Television, Ryan Murphy, Ryan Murphy Productions, Brad Falchuk Teley-Vision, 20th Television.",
         "inicio": 1797540300.0,
-        "fin": 1797543000.0
+        "fin": 1797543900.0
       },
       {
         "titulo": "9-1-1 T9 E5 · Día de los Muertos",
         "descripcion": "· Las creencias del 118 se ponen a prueba al responder a emergencias en Halloween que incluyen una calabaza y más sobresaltos de los que esperaban.\n· País: Estados Unidos\n· Dirección: Keith Tripler.\n· Reparto: Angela Bassett, Rebecca Berman, Oliver Stark, Justin Dray, Michelle Bernard, Aisha Hinds.\n· Guion: Molly Savard, Christopher Monfette.\n· Productora: 20th Century Fox Television, Ryan Murphy Television, Brad Falchuk Teley-Vision, Reamworks, Ryan Murphy, Bradley Buecker.",
-        "inicio": 1797543000.0,
-        "fin": 1797545700.0
+        "inicio": 1797543900.0,
+        "fin": 1797546900.0
       },
       {
         "titulo": "9-1-1 T9 E6 · Historial familiar",
         "descripcion": "· Una llamada de auxilio obliga a Athena a enfrentarse a su doloroso pasado; el 118 da un paso de gigante.\n· País: Estados Unidos\n· Dirección: Maggie Kiley.\n· Reparto: Philip Cass, Angela Bassett, Oliver Stark, Aisha Hinds, Kelvin Han Yee, Kenneth Choi.\n· Guion: Taylor Wong.\n· Productora: 20th Century Fox Television, Ryan Murphy Television, 20th Television, Oliver Stark, Brad Falchuk Teley-Vision, Ryan Murphy.",
-        "inicio": 1797545700.0,
-        "fin": 1797548400.0
+        "inicio": 1797546900.0,
+        "fin": 1797550200.0
       },
       {
         "titulo": "9-1-1 T4 E9 · Pillados por sorpresa",
         "descripcion": "· HEN y Karen se preparan para que Nia se reúna con su madre natal.\n· País: Estados Unidos\n· Dirección: Marcus Stokes.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Elena Campbell-Martinez, Debra Christofferson, Aisha Hinds, Amy Kersten, Rockmond Dunbar, Margot Catherine Terry, Susan Song, Ashwin Gore, Chiquita Fuller, Juliana Dever, Antonio Raul Corbo.\n· Guion: Stacey R Rose, Taylor Wong, Nadia Abass-Madden.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, Ethan Wellin, Sara Stelwagen, Kristen Reidel, Oliver Stark, Alexis Martin Woodall, Peter Krause.",
-        "inicio": 1797548400.0,
-        "fin": 1797551100.0
+        "inicio": 1797550200.0,
+        "fin": 1797552900.0
       },
       {
         "titulo": "9-1-1 T4 E10 · La maternidad",
         "descripcion": "· El 118 responde a una serie de llamadas que tratan con los padres y sus hijos. Chimney y Maddie se adaptan a la vida con su recién nacido. Hen y Karen están emocionalmente destrozados mientras Nia se reúne con su madre natal.\n· País: Estados Unidos\n· Dirección: David Grossman.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Jonelle Allen, Hudson West, Aisha Hinds, Gloria Votsis, Marsha Warfield, Rockmond Dunbar, Bryan Safi, Billy Breed, Judy Kain, Debra Christofferson, Freda Foh Shen, Susan Song, Jennifer Love Hewitt, Dalila Ali Rajah, Cullen Douglas.\n· Guion: Tim Minear, Lyndsey Beaulieu, Stacey R Rose, Nadia Abass-Madden, Taylor Wong.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, John J. Gray, Reamworks, Brad Falchuk Teley-Vision, Ethan Wellin, Oliver Stark.",
-        "inicio": 1797551100.0,
-        "fin": 1797553800.0
+        "inicio": 1797552900.0,
+        "fin": 1797556200.0
       },
       {
         "titulo": "9-1-1 T4 E11 · Respuesta inmediata",
         "descripcion": "· Athena investiga el caso de una mujer desaparecida vista por última vez en un casino.\n· País: Estados Unidos\n· Dirección: Tasha Smith.\n· Reparto: Angela Bassett, Peter Krause, Megan Goodman, Tangelia Rouse, Oliver Stark, Christopher Gehrman, Aisha Hinds, Libby Baker, Rockmond Dunbar, Chiquita Fuller, Michelle Bernard, Chris Wu, Ashwin Gore, Rickey Eugene Brown, Brian Thompson.\n· Guion: Stacey R Rose, Nadia Abass-Madden, Kristen Reidel.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, Bradley Buecker, Reamworks, Brad Falchuk Teley-Vision, John J. Gray, Ethan Wellin, Sara Stelwagen.",
-        "inicio": 1797553800.0,
-        "fin": 1797557700.0
+        "inicio": 1797556200.0,
+        "fin": 1797558600.0
+      },
+      {
+        "titulo": "9-1-1 T4 E11 · Respuesta inmediata",
+        "descripcion": "· Athena investiga el caso de una mujer desaparecida vista por última vez en un casino.\n· País: Estados Unidos\n· Dirección: Tasha Smith.\n· Reparto: Angela Bassett, Peter Krause, Megan Goodman, Tangelia Rouse, Oliver Stark, Christopher Gehrman, Aisha Hinds, Libby Baker, Rockmond Dunbar, Chiquita Fuller, Michelle Bernard, Chris Wu, Ashwin Gore, Rickey Eugene Brown, Brian Thompson.\n· Guion: Stacey R Rose, Nadia Abass-Madden, Kristen Reidel.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, Bradley Buecker, Reamworks, Brad Falchuk Teley-Vision, John J. Gray, Ethan Wellin, Sara Stelwagen.",
+        "inicio": 1797558600.0,
+        "fin": 1797560100.0
       },
       {
         "titulo": "9-1-1 T4 E12 · La búsqueda del tesoro",
         "descripcion": "· Cuando un famoso escritor de misterio muere, Atenea, Bobby y el 118 responden al caos causado por una cacería humana en toda la ciudad por el tesoro enterrado que el autor dejó atrás.\n· País: Estados Unidos\n· Dirección: David Grossman.\n· Reparto: Jeremy Steven Walker, Angela Bassett, Spencer Belko, Ericka Kreutz, Peter Krause, Patrick Fischler, Eliana Sua, Oliver Stark, Hunter Smit, Ithamar Enriquez, Kahyun Kim, Aisha Hinds, Steven M Gagnon, Rockmond Dunbar, Amol Shah, Gigi Zumbado, Chelsea Alden, Anirudh Pisharody.\n· Guion: Bob Goodman, Stacey R Rose.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, Bradley Buecker, Reamworks, Brad Falchuk Teley-Vision, Peter Krause.",
-        "inicio": 1797557700.0,
-        "fin": 1797558900.0
-      },
-      {
-        "titulo": "9-1-1 T4 E11 · Respuesta inmediata",
-        "descripcion": "· Athena investiga el caso de una mujer desaparecida vista por última vez en un casino.\n· País: Estados Unidos\n· Dirección: Tasha Smith.\n· Reparto: Angela Bassett, Peter Krause, Megan Goodman, Tangelia Rouse, Oliver Stark, Christopher Gehrman, Aisha Hinds, Libby Baker, Rockmond Dunbar, Chiquita Fuller, Michelle Bernard, Chris Wu, Ashwin Gore, Rickey Eugene Brown, Brian Thompson.\n· Guion: Stacey R Rose, Nadia Abass-Madden, Kristen Reidel.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, Bradley Buecker, Reamworks, Brad Falchuk Teley-Vision, John J. Gray, Ethan Wellin, Sara Stelwagen.",
-        "inicio": 1797558900.0,
-        "fin": 1797560400.0
+        "inicio": 1797560100.0,
+        "fin": 1797562800.0
       },
       {
         "titulo": "9-1-1 T4 E13 · La sospecha",
         "descripcion": "· Los miembros del 118 hacen llamadas para salvar a una novia en una boda desastrosa y a una madre atrapada en su balcón. Hen interpreta a detective médico cuando su madre cae enferma. Athena descubre un secreto que Bobby ha estado escondiendo.\n· País: Estados Unidos\n· Dirección: Brenna Malloy.\n· Reparto: Angela Bassett, Peter Krause, Gia Carides, Sarah Dumont, Oliver Stark, Cocoa Brown, Nicole Gutteriez, Gabrielle Walsh, Aisha Hinds, Juliana Dever, Rockmond Dunbar, Frank Gerrish, La Monde Byrd, Vanessa Marano, Sara Canning, Remy Ortiz, Ronobir Lahiri, Dylan Neal.\n· Guion: Stacey R Rose, Andrew Meyers, Tim Minear, Lyndsey Beaulieu.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, John J. Gray, Sara Stelwagen, Ethan Wellin, Juan Carlos Coto, Peter Krause, Reamworks.",
-        "inicio": 1797560400.0,
-        "fin": 1797563700.0
+        "inicio": 1797562800.0,
+        "fin": 1797565500.0
       },
       {
         "titulo": "Familia T1 E94",
         "descripcion": "· Aslan es un hombre sumamente astuto, hijo de una familia numerosa y que regenta una discoteca. Las cosas se ponen tensas cuando la psicóloga Devin entra en la vida de este hombre difícil.\n· País: Turquía\n· Dirección: Ahmet Katiksiz.\n· Reparto: Nejat Isler, Kivanç Tatlitug, Serenay Sarikaya, Nur Sürer, Canan Erguder.\n· Guion: Hakan Bonomo.\n· Productora: Ay Yapim, Show TV.",
-        "inicio": 1797563700.0,
-        "fin": 1797566700.0
+        "inicio": 1797565500.0,
+        "fin": 1797568200.0
       },
       {
         "titulo": "Familia T1 E95",
         "descripcion": "· Aslan es un hombre sumamente astuto, hijo de una familia numerosa y que regenta una discoteca. Las cosas se ponen tensas cuando la psicóloga Devin entra en la vida de este hombre difícil.\n· País: Turquía\n· Dirección: Ahmet Katiksiz.\n· Reparto: Nejat Isler, Kivanç Tatlitug, Serenay Sarikaya, Nur Sürer, Canan Erguder.\n· Guion: Hakan Bonomo.\n· Productora: Ay Yapim, Show TV.",
-        "inicio": 1797566700.0,
-        "fin": 1797569700.0
+        "inicio": 1797568200.0,
+        "fin": 1797571800.0
       },
       {
         "titulo": "Conectamos empleo T1 E17",
         "descripcion": "· Programa sobre empleo y mercado laboral.\n· País: España",
-        "inicio": 1797569700.0,
-        "fin": 1797570300.0
-      },
-      {
-        "titulo": "Pasión Prohibida",
-        "descripcion": "· Bianca vive con resentimiento hacia su madre al creerla culpable de la muerte de su padre. Bianca se casa con Ariel, un viudo millonario que le gustaba a su madre por el dinero. La joven cree que es amor verdadero, pero todo cambia cuando conoce a Bruno.\n· País: Estados Unidos\n· Dirección: Ricardo Schwarz, Vicente Albarracín.\n· Reparto: Liannet Borrego, Rubén Morales, Carlos Fuentes, Miguel Ángel Tovar, Wdeth Gabriel, Alfonso Amaro.\n· Guion: Juan Camilo Ferrand, Vicente Albarracín, Melek Gençoglu, Ece Yörenç.\n· Productora: Telemundo Studios, Luisa Ibáñez, Mariana Iskandariani, Joshua Mintz.",
-        "inicio": 1797570300.0,
+        "inicio": 1797571800.0,
         "fin": 1797573300.0
       },
       {
@@ -25585,7 +25663,7 @@
         "fin": 1797360900.0
       },
       {
-        "titulo": "DIRECTO Jornada 5: Reggiana - Unicaja T26/27 · Basketball Champions League",
+        "titulo": "Basketball Champions League T26/27 · Jornada 5: Reggiana - Unicaja",
         "descripcion": "· Undécima edición del torneo europeo de clubes de la FIBA.\n· País: Italia",
         "inicio": 1797360900.0,
         "fin": 1797368100.0
@@ -25789,45 +25867,285 @@
         "fin": 1797486600.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "España - Países Bajos T26/27 · Hockey Pro League M",
+        "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.\n· País: España",
         "inicio": 1797486600.0,
-        "fin": 1797498000.0
+        "fin": 1797492300.0
+      },
+      {
+        "titulo": "Main Round: Países Bajos - Alemania T2026 · Europeo de balonmano F",
+        "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.\n· País: Países Bajos",
+        "inicio": 1797492300.0,
+        "fin": 1797496800.0
+      },
+      {
+        "titulo": "Informativo Deportes 24H",
+        "descripcion": "· Informativo Deportes 24H.\n· País: España",
+        "inicio": 1797496800.0,
+        "fin": 1797497100.0
+      },
+      {
+        "titulo": "Liga Nacional de Saltos ecuestres T2026 · Resumen de la temporada",
+        "descripcion": "· La Liga Nacional de Saltos de la Real Federación Hípica Española (RFHE) es el circuito de salto ecuestre más importante a nivel nacional en España, compuesto por concursos de la máxima categoría (CSN5*).",
+        "inicio": 1797497100.0,
+        "fin": 1797500400.0
+      },
+      {
+        "titulo": "Reportajes TDP T2026 · Copa del mundo por equipos mixtos de tenis de mesa",
+        "descripcion": "· Los reportajes de TDP pretenden promocionar el deporte español. Una aproximación a los atletas y a las competiciones de menor seguimiento que sirven para poner en valor el esfuerzo y el sacrificio de los participantes.",
+        "inicio": 1797500400.0,
+        "fin": 1797501000.0
+      },
+      {
+        "titulo": "Reportajes TDP T2026 · Cto. España conjuntos gimnasia rítmica",
+        "descripcion": "· Los reportajes de TDP pretenden promocionar el deporte español. Una aproximación a los atletas y a las competiciones de menor seguimiento que sirven para poner en valor el esfuerzo y el sacrificio de los participantes.",
+        "inicio": 1797501000.0,
+        "fin": 1797501900.0
+      },
+      {
+        "titulo": "Resumen División de Honor de baloncesto en silla de ruedas T26/27 · Miércoles 16 diciembre",
+        "descripcion": "· Los diez mejores clubes de baloncesto en silla de ruedas disputan la División de Honor de este deporte. Este espacio realiza un resumen de los mejores momentos de la competición.",
+        "inicio": 1797501900.0,
+        "fin": 1797502200.0
+      },
+      {
+        "titulo": "#SomosTriatlón T2026 · Miércoles 16 diciembre",
+        "descripcion": "· La Federación Española de Triatlón produce un programa que repasa toda la actualidad de este deporte combinado. Con cada vez más aficionados y practicantes, el organismo federado organiza cientos de eventos y competiciones.",
+        "inicio": 1797502200.0,
+        "fin": 1797503400.0
+      },
+      {
+        "titulo": "Gala Anual del Comité Olímpico Español",
+        "descripcion": "· Homenaje a personas y entidades que contribuyen al deporte olímpico español.\n· País: España",
+        "inicio": 1797503400.0,
+        "fin": 1797508200.0
+      },
+      {
+        "titulo": "Miércoles 16 diciembre T26/27 · Estudio Estadio Copa Del Rey",
+        "descripcion": "· Un repaso a todo lo acontecido durante los encuentros de la Copa del Rey.\n· País: España",
+        "inicio": 1797508200.0,
+        "fin": 1797513600.0
+      },
+      {
+        "titulo": "Estadio 2.0 T2026 · Jueves 17 diciembre",
+        "descripcion": "· TDP reinventa uno de los clásicos de TVE. Este contenedor incluye resúmenes de los acontecimientos deportivos más relevantes de la semana, retransmisiones en directo o grabadas, y entrevistas. En este espacio tienen cabida todos los deportes.",
+        "inicio": 1797513600.0,
+        "fin": 1797516000.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Sant Andreu - Valencia",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797516000.0,
+        "fin": 1797517800.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Arosa - Atlético de Madrid",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797517800.0,
+        "fin": 1797518160.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Reus - Real Sociedad",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797518160.0,
+        "fin": 1797518520.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Girona - Alavés",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797518520.0,
+        "fin": 1797518880.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Mirandés - Deportivo",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797518880.0,
+        "fin": 1797519180.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Rayo Majadahonda - Osasuna",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797519180.0,
+        "fin": 1797519540.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Castellón - Albacete",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797519540.0,
+        "fin": 1797519900.0
+      },
+      {
+        "titulo": "Deportes 1",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1797519900.0,
+        "fin": 1797520200.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Zaragoza - Barcelona",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797520200.0,
+        "fin": 1797522000.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Zamora - Betis",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797522000.0,
+        "fin": 1797522600.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Europa - Málaga",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797522600.0,
+        "fin": 1797523200.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797523200.0,
+        "fin": 1797523800.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Cartagena - Sevilla",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797523800.0,
+        "fin": 1797524400.0
+      },
+      {
+        "titulo": "Objetivo Los Ángeles T2026 · Skate",
+        "descripcion": "· Un espacio de contenido olímpico presentado por Lourdes García Campos.",
+        "inicio": 1797524400.0,
+        "fin": 1797526500.0
+      },
+      {
+        "titulo": "Retransmisión deportiva",
+        "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
+        "inicio": 1797526500.0,
+        "fin": 1797532800.0
+      },
+      {
+        "titulo": "Informativo Deportes 24H",
+        "descripcion": "· Informativo Deportes 24H.\n· País: España",
+        "inicio": 1797532800.0,
+        "fin": 1797533220.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Europa - Málaga",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797533220.0,
+        "fin": 1797533580.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797533580.0,
+        "fin": 1797534000.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Cartagena - Sevilla",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797534000.0,
+        "fin": 1797534360.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Zaragoza - Barcelona",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797534360.0,
+        "fin": 1797534720.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Arosa - Atlético de Madrid",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797534720.0,
+        "fin": 1797535140.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Reus - Real Sociedad",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797535140.0,
+        "fin": 1797535500.0
+      },
+      {
+        "titulo": "Retransmisión deportiva",
+        "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
+        "inicio": 1797535500.0,
+        "fin": 1797541800.0
+      },
+      {
+        "titulo": "Deportes 2",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1797541800.0,
+        "fin": 1797542100.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Europa - Málaga",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797542100.0,
+        "fin": 1797542580.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797542580.0,
+        "fin": 1797543000.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Cartagena - Sevilla",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797543000.0,
+        "fin": 1797543480.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Zaragoza - Barcelona",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797543480.0,
+        "fin": 1797543900.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Arosa - Atlético de Madrid",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797543900.0,
+        "fin": 1797544380.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Dieciseisavos de final: Reus - Real Sociedad",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.",
+        "inicio": 1797544380.0,
+        "fin": 1797544800.0
+      },
+      {
+        "titulo": "Estudio Estadio Copa Del Rey T26/27 · Jueves 17 diciembre",
+        "descripcion": "· Un repaso a todo lo acontecido durante los encuentros de la Copa del Rey.",
+        "inicio": 1797544800.0,
+        "fin": 1797550200.0
+      },
+      {
+        "titulo": "Resumen Copa del Rey T26/27 · Segunda ronda",
+        "descripcion": "· No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.\n· País: España",
+        "inicio": 1797550200.0,
+        "fin": 1797554700.0
+      },
+      {
+        "titulo": "Basketball Champions League T26/27 · Jornada 5: Reggiana - Unicaja",
+        "descripcion": "· Undécima edición del torneo europeo de clubes de la FIBA.\n· País: Italia",
+        "inicio": 1797554700.0,
+        "fin": 1797561000.0
+      },
+      {
+        "titulo": "Retransmisión deportiva",
+        "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
+        "inicio": 1797561000.0,
+        "fin": 1797565500.0
+      },
+      {
+        "titulo": "Retransmisión deportiva",
+        "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
+        "inicio": 1797565500.0,
+        "fin": 1797570600.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Teledeporte.",
-        "inicio": 1797498000.0,
-        "fin": 1797512400.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797512400.0,
-        "fin": 1797526800.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797526800.0,
-        "fin": 1797541200.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797541200.0,
-        "fin": 1797555600.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797555600.0,
-        "fin": 1797570000.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797570000.0,
+        "inicio": 1797570600.0,
         "fin": 1797584400.0
       },
       {
@@ -26301,7 +26619,7 @@
         "fin": 1797471600.0
       },
       {
-        "titulo": "DIRECTO Jornada 6: Bayern Múnich - Barcelona T26/27 · Liga de Campeones F",
+        "titulo": "DIRECTO Jornada 6: Bayern - Barcelona T26/27 · Liga de Campeones F",
         "descripcion": "· Les transmissions en directe dels partits i els resums més destacats de la gran competició femenina del futbol europeu.\n· País: Alemania",
         "inicio": 1797471600.0,
         "fin": 1797477600.0
@@ -26337,7 +26655,7 @@
         "fin": 1797492000.0
       },
       {
-        "titulo": "DIRECTO Jornada 6: Bayern Múnich - Barcelona T26/27 · Liga de Campeones F",
+        "titulo": "DIRECTO Jornada 6: Bayern - Barcelona T26/27 · Liga de Campeones F",
         "descripcion": "· Les transmissions en directe dels partits i els resums més destacats de la gran competició femenina del futbol europeu.\n· País: Alemania",
         "inicio": 1797492000.0,
         "fin": 1797498000.0
@@ -28224,30 +28542,30 @@
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
         "inicio": 1797345600.0,
-        "fin": 1797346200.0
+        "fin": 1797346320.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797346200.0,
-        "fin": 1797346500.0
+        "inicio": 1797346320.0,
+        "fin": 1797346740.0
       },
       {
         "titulo": "La tarde se mueve T1 E49",
         "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España",
-        "inicio": 1797346500.0,
-        "fin": 1797354000.0
+        "inicio": 1797346740.0,
+        "fin": 1797353100.0
       },
       {
         "titulo": "El Diario de Jorge T7 E48",
         "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.\n· País: España",
-        "inicio": 1797354000.0,
-        "fin": 1797357600.0
+        "inicio": 1797353100.0,
+        "fin": 1797357480.0
       },
       {
         "titulo": "Rueda la Letra T1 E85",
         "descripcion": "· Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.\n· País: España",
-        "inicio": 1797357600.0,
+        "inicio": 1797357480.0,
         "fin": 1797361200.0
       },
       {
@@ -28263,8 +28581,8 @@
         "fin": 1797366600.0
       },
       {
-        "titulo": "El Desmarque Telecinco",
-        "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
+        "titulo": "El Desmarque Telecinco Noche",
+        "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Matías Prats (hijo).",
         "inicio": 1797366600.0,
         "fin": 1797367200.0
       },
