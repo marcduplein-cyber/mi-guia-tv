@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797424480.033325,
+  "actualizado": 1797445592.040409,
   "canales": {
     "21 · La 1": [
       {
@@ -842,12 +842,12 @@
         "titulo": "California",
         "descripcion": "· La Guerra de Secesión norteamericana ha acabado y el soldado de la Unión, Michael 'California' Random, viaja con un compañero a Missouri. Son tiempos de caos y desorden.\n· País: España e Italia\n· Dirección: Michele Lupo.\n· Reparto: Giuliano Gemma, Raimund Harmstorf, Miguel Bosé, Virgilio Ponti, Paola Bosé, Tom Felleghy, William Berger, Roberto Dell'Acqua, Raymond Harmstorf, Ottaviano Dell'Acqua, Calogero Caruana, Carlotta Bolognini, Alfio Caltabiano.\n· Guion: Franco Bucceri, Nico Ducci, Roberto Leoni, Mino Roli.\n· Música: Gianni Ferrio.\n· Producción: Manolo Bolognini.\n· Productora: Belma Cinematografica, Uranos Cinematografica, José Frade, Manolo Bolognini.",
         "inicio": 1797418800.0,
-        "fin": 1797424800.0
+        "fin": 1797424680.0
       },
       {
         "titulo": "El cazador T8 E165",
         "descripcion": "· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.\n· País: España\n· Presenta: Rodrigo Vázquez.\n· Productora: Mediacrest, Radio Televisión Española (RTVE).",
-        "inicio": 1797424800.0,
+        "inicio": 1797424680.0,
         "fin": 1797428100.0
       },
       {
@@ -2239,8 +2239,8 @@
         "fin": 1797498000.0
       },
       {
-        "titulo": "Comiat del president Maragall: Cerimònia institucional",
-        "descripcion": "· Emissió de la Cerimònia institucional pel Comiat del president Pasqual Maragall.\n· País: España",
+        "titulo": "Comiat del president Maragall: Comiat institucional",
+        "descripcion": "· Emissió del Comiat institucional del president Pasqual Maragall.\n· País: España",
         "inicio": 1797498000.0,
         "fin": 1797505200.0
       },
@@ -4604,24 +4604,24 @@
         "titulo": "Espejo Público T21 E4920",
         "descripcion": "· Magacín matinal con información de actualidad y reportajes de sociedad.\n· País: España",
         "inicio": 1797407700.0,
-        "fin": 1797423600.0
+        "fin": 1797423840.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16 E3235",
         "descripcion": "· El famoso cocinero Karlos Arguiñano abre las puertas de su cocina. Por el programa pasan conocidos colaboradores como Eva Arguiñano, Martín Berasategui, Ainhoa Sánchez y Joseba Arguiñano, entre otros.\n· País: España",
-        "inicio": 1797423600.0,
-        "fin": 1797425100.0
+        "inicio": 1797423840.0,
+        "fin": 1797425520.0
       },
       {
         "titulo": "La ruleta de la suerte T2026 E4844",
         "descripcion": "· Concurso en el que los participantes hacen girar una ruleta para obtener premios.\n· País: España",
-        "inicio": 1797425100.0,
-        "fin": 1797429600.0
+        "inicio": 1797425520.0,
+        "fin": 1797429420.0
       },
       {
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
-        "inicio": 1797429600.0,
+        "inicio": 1797429420.0,
         "fin": 1797431400.0
       },
       {
@@ -4818,13 +4818,13 @@
       },
       {
         "titulo": "Entre Tierras T2 E8",
-        "descripcion": "· Dos décadas después de perder a Manuel, María lucha por mantener la tierra de los Cervantes mientras enfrenta los desafíos del cambio y la resistencia.\n· País: España\n· Dirección: María Togores.\n· Reparto: Megan Montaner, Sergio María, Eduard Alejandre, Joserra Leza.\n· Guion: Susana López Rubio, Juan Beiro.\n· Productora: Boomerang TV, Atresmedia TV.",
+        "descripcion": "· María reúne los ahorros de los campesinos para recuperar las tierras, pero una traición interna hace peligrar su plan. La violencia de Miguel estalla: arruina la cosecha de Manuela y ejecuta una venganza cruel que enfrenta a los hermanos Varela.\n· País: España\n· Dirección: María Togores.\n· Reparto: Megan Montaner, Sergio María, Eduard Alejandre, Joserra Leza.\n· Guion: Susana López Rubio, Juan Beiro.\n· Productora: Boomerang TV, Atresmedia TV.",
         "inicio": 1797544800.0,
         "fin": 1797549000.0
       },
       {
         "titulo": "Entre Tierras T2 E9",
-        "descripcion": "· Dos décadas después de perder a Manuel, María lucha por mantener la tierra de los Cervantes mientras enfrenta los desafíos del cambio y la resistencia.\n· País: España\n· Dirección: María Togores.\n· Reparto: Megan Montaner, Sergio María, Eduard Alejandre, Joserra Leza.\n· Guion: Susana López Rubio, Juan Beiro.\n· Productora: Boomerang TV, Atresmedia TV.",
+        "descripcion": "· María se separa de Toscano justo cuando la atracción entre ambos parecía inevitable.\n· País: España\n· Dirección: María Togores.\n· Reparto: Megan Montaner, Sergio María, Eduard Alejandre, Joserra Leza.\n· Guion: Susana López Rubio, Juan Beiro.\n· Productora: Boomerang TV, Atresmedia TV.",
         "inicio": 1797549000.0,
         "fin": 1797553200.0
       },
@@ -5608,12 +5608,12 @@
         "titulo": "Noticias Cuatro mediodía",
         "descripcion": "· Alba Lago repasa cada sobremesa las últimas noticias que marcan la actualidad informativa mundial. Un análisis con rigor de toda la realidad política, social y cultural.\n· País: España\n· Presenta: Alba Lago.",
         "inicio": 1797426000.0,
-        "fin": 1797429000.0
+        "fin": 1797429180.0
       },
       {
         "titulo": "ElDesmarque de Cuatro mediodía. Lunes a viernes",
         "descripcion": "· Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo.\n· País: España\n· Presenta: Manu Carreño.",
-        "inicio": 1797429000.0,
+        "inicio": 1797429180.0,
         "fin": 1797430500.0
       },
       {
@@ -5708,13 +5708,13 @@
       },
       {
         "titulo": "Alerta Cobra T26 E5 · Totalmente indoloro",
-        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Christian Paschmann.\n· Reparto: Gizem Emre, Oskar Belton, Patrick Kalupa, Christopher Patten, Alexander Hänisch, Thomas Heuser, Rahel Schaber, Paul Schneider, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Suki M Roessel, Andreas Knop, Sabine Leipert.\n· Productora: Nico Grein, Stefan Weidenbacher, Heiko Schmidt, RTL, Action Concept GmbH.",
+        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Christian Paschmann.\n· Reparto: Gizem Emre, Oskar Belton, Patrick Kalupa, Christopher Patten, Pia Stutzenstein, Alexander Hänisch, Erdoğan Atalay, Thomas Heuser, Rahel Schaber, Nikolay Sidorenko, Paul Schneider, Nicolas Wolf, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Suki M Roessel, Sabrina Roessel, Andreas Knop, Sabine Leipert.\n· Productora: Nico Grein, Stefan Weidenbacher, Hermann Joha, Heiko Schmidt, RTL, Action Concept GmbH.",
         "inicio": 1797491700.0,
         "fin": 1797494400.0
       },
       {
         "titulo": "Alerta Cobra T26 E6 · Enemigo interior",
-        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Christian Paschmann.\n· Reparto: Folker Banik, Christopher Patten, Pia Stutzenstein, Julia Grafflage, Katrin Wolter, Erdoğan Atalay, Brigitte Zeh, Laurenz Laufenberg, Johanna Hens, Yasmina Djaballah, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Suki M Roessel, Sabine Leipert.\n· Productora: Stefan Weidenbacher, Polyphon Film GmbH, Heiko Schmidt, Hermann Joha, RTL, Action Concept GmbH.",
+        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Christian Paschmann.\n· Reparto: Folker Banik, Christopher Patten, Pia Stutzenstein, Julia Grafflage, Katrin Wolter, Erdoğan Atalay, Brigitte Zeh, Laurenz Laufenberg, Johanna Hens, Yasmina Djaballah, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Suki M Roessel, Sabine Leipert, Sabrina Roessel.\n· Productora: Nico Grein, Stefan Weidenbacher, Polyphon Film GmbH, Heiko Schmidt, Hermann Joha, RTL, Action Concept GmbH.",
         "inicio": 1797494400.0,
         "fin": 1797498000.0
       },
@@ -5822,13 +5822,13 @@
       },
       {
         "titulo": "Alerta Cobra T26 E7 · El equipo. Primera parte",
-        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Franco Tozza.\n· Reparto: Samir Fuchs, Bobby Janzer, Juri Rother, Surho Sugaipov, Jan Henrik Stahlberg, Inga Birkenfeld, Patricia Meeden, Yasmina Djaballah, Steffen Münster, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Sven Frauenhoff, Andreas Brune.\n· Productora: Nico Grein, Heiko Schmidt, Hermann Joha, RTL, Action Concept GmbH.",
+        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Franco Tozza.\n· Reparto: Samir Fuchs, Bobby Janzer, Juri Rother, Pia Stutzenstein, Surho Sugaipov, Jan Henrik Stahlberg, Erdoğan Atalay, Inga Birkenfeld, Patricia Meeden, Yasmina Djaballah, Steffen Münster, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Sven Frauenhoff, Andreas Brune.\n· Productora: Polyphon Film GmbH, Nico Grein, Heiko Schmidt, Hermann Joha, RTL, Action Concept GmbH.",
         "inicio": 1797578400.0,
         "fin": 1797581100.0
       },
       {
         "titulo": "Alerta Cobra T26 E8 · El equipo. Parte 2",
-        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Franco Tozza.\n· Reparto: Özay Fecht, Simone Klein, Sandra Maria Fronterré, Pia Stutzenstein, Juri Rother, Surho Sugaipov, Erdoğan Atalay, Yasmina Djaballah, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Marc Hillefeld, Sven Frauenhoff, Andreas Brune.\n· Productora: Hermann Joha, RTL, Action Concept GmbH.",
+        "descripcion": "· Serie que muestra las vivencias de una brigada especial de carreteras.\n· País: Alemania\n· Dirección: Franco Tozza.\n· Reparto: Özay Fecht, Simone Klein, Nyamandi Adrian, Sandra Maria Fronterré, Pia Stutzenstein, Juri Rother, Surho Sugaipov, Erdoğan Atalay, Yasmina Djaballah, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Marc Hillefeld, Sven Frauenhoff, Andreas Brune.\n· Productora: Hermann Joha, RTL, Action Concept GmbH.",
         "inicio": 1797581100.0,
         "fin": 1797584400.0
       },
@@ -6414,12 +6414,12 @@
         "titulo": "Al rojo vivo T17 E3998",
         "descripcion": "· Antonio García Ferreras presenta este espacio de debate sobre la actualidad, fundamentalmente política, y lejos de una línea editorial conservadora. Analistas, periodistas y expertos buscarán las claves de las noticias de cada día.\n· País: España",
         "inicio": 1797415200.0,
-        "fin": 1797427200.0
+        "fin": 1797427500.0
       },
       {
         "titulo": "laSexta Noticias",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.\n· País: España\n· Presenta: Helena Resano.\n· Dirección: César G. Antón.\n· Productora: Globomedia.",
-        "inicio": 1797427200.0,
+        "inicio": 1797427500.0,
         "fin": 1797430200.0
       },
       {
@@ -13160,54 +13160,54 @@
         "titulo": "Paradise city",
         "descripcion": "· Ryan Swan debe abrirse camino a través del mundo del crimen hawaiano para vengarse del capo que asesinó a su padre.\n· País: Estados Unidos\n· Dirección: Chuck Russell.\n· Reparto: Laird Akeo, Praya Lundberg, Ute Finch, Kade Vu, Blake Jenner, Branscombe Richmond.\n· Guion: Chuck Russell, Corey Large, Edward Drake.\n· Productora: Buffalo 8 Productions, LB Entertainment, Jon Keeyes, Stanley Preschutti, Gary Ousdahl, Richard Barner.",
         "inicio": 1797397800.0,
-        "fin": 1797402600.0
+        "fin": 1797402540.0
       },
       {
         "titulo": "Secuestrados",
         "descripcion": "· Mack trabaja en una central hidroeléctrica en una pequeña población de Georgia del Sur. Todo discurre con tranquilidad, hasta que un grupo de mercenarios liderados por Ron asaltan la instalación.\n· País: Estados Unidos\n· Dirección: Jared Cohn.\n· Reparto: Lorenzo Antonucci, Phillip Joe Luke, Kelcey Rose, Buddy Watkins, Timothy Cox, Sam Jordan.\n· Guion: Jared Cohn, Cam Cannon.\n· Productora: Jordan Beckerman, Jordan Yale Levine, David Gendron, Mandi Murro, Yale Productions, Saban Films.",
-        "inicio": 1797402600.0,
-        "fin": 1797408180.0
+        "inicio": 1797402540.0,
+        "fin": 1797408120.0
       },
       {
         "titulo": "Pacto de honor",
         "descripcion": "· Johnny está en buenas relaciones con el jefe indio Nube Roja. Su tribu puede entrar en guerra si los blancos descubren su oro.\n· País: Estados Unidos\n· Dirección: Gary Grubbs, André De Toth.\n· Reparto: Robert 'Buzz' Henry, Lane Chandler, Michael Winkelman, Frank Cady, Ray Teal, Hank Worden, Kirk Douglas, Walter Matthau, Eduard Franz, Elsa Martinelli, Walter Abel, Lon Chaney Jr., Diana Douglas.\n· Guion: Robert L Richards, Ben Hecht, Frank Davis.\n· Música: Franz Waxman.\n· Producción: William Schorr.\n· Productora: William Schorr, United Artists, Bryna Productions.",
-        "inicio": 1797408180.0,
-        "fin": 1797413760.0
+        "inicio": 1797408120.0,
+        "fin": 1797413700.0
       },
       {
         "titulo": "Camino de Oregón",
         "descripcion": "· En 1843, comenzó un viaje épico desde Missouri hasta Oregón. Sólo los fuertes y los afortunados sobrevivieron.\n· País: Estados Unidos\n· Dirección: Andrew V. McLaglen.\n· Reparto: Timothy Scott, Jack Coffer, Mike Lane, Michael Lane, Michael Keep, Nick Cravat, Anne Barton, Peggy Stewart, Kirk Douglas, Sally Field, Robert Mitchum, Richard Widmark, Jack Elam, Lola Albright, Katherine Justice, John Mitchum.\n· Guion: Mitch Lindemann, Ben Maddow, Mitch Lindermann.\n· Música: Bronislau Kaper.\n· Producción: Harold Hecht.\n· Productora: Harold Hecht Company, Harold Hecht, Harold Hecht Productions.",
-        "inicio": 1797413760.0,
-        "fin": 1797421320.0
+        "inicio": 1797413700.0,
+        "fin": 1797421260.0
       },
       {
         "titulo": "Horizontes de grandeza",
         "descripcion": "· Un antiguo capitán de Marina viaja a Arizona para casarse. Allí se ve envuelto en un viejo enfrentamiento entre 2 propietarios.\n· País: Estados Unidos\n· Dirección: William Wyler.\n· Reparto: Gregory Peck, Jean Simmons, Charlton Heston, Carroll Baker, Burl Ives.\n· Guion: Robert Wilder, Jessamyn West.\n· Música: Jerome Moross.\n· Producción: William Wyler.\n· Productora: Worldwide Productions, United Artists.",
-        "inicio": 1797421320.0,
-        "fin": 1797433140.0
+        "inicio": 1797421260.0,
+        "fin": 1797433080.0
       },
       {
         "titulo": "Doc West",
         "descripcion": "· Minnesota West, un intrépido vaquero, llega a ER Holysand y, en una partida de póquer, ridiculiza a un grupo de malhechores de la villa. West pondrá a raya a los maleantes que andaban a sus anchas.\n· País: Estados Unidos e Italia\n· Dirección: Giulio Base, Terence Hill.\n· Reparto: Dylan Kenin, Stephen Eiland, Clare Carey, TJ Plunkett, Maria P Petruolo, Micah Alberti, Rick A. Ortega jr, Alessio Di Clemente, Randall Oliver, J. Michael Oliva, James Ning.\n· Guion: Marcello Olivieri, Luca Biglione, Marco Barboni.\n· Productora: Fremantle, TriCoast Worldwide, R.T.I. (RADIO TELEVISION INTERAMERICANA S.A.), RTI, DAP Italy, Luca Ceccarelli.",
-        "inicio": 1797433140.0,
-        "fin": 1797440280.0
+        "inicio": 1797433080.0,
+        "fin": 1797440220.0
       },
       {
         "titulo": "Doc West: Part 2 (El más rápido)",
         "descripcion": "· Un legendario forajido que juega al póquer, Triggerman, llega a la ciudad para participar en el torneo de juego más salvaje de este lado del Oeste.\n· País: Estados Unidos e Italia\n· Dirección: Giulio Base, Terence Hill.\n· Reparto: Paul Sorvino, Clare Carey, Boots Southerland, Maria P Petruolo, Adam Taylor, Fabrizio Bucci, Alessio Di Clemente, Evgeniya Chernyshova, Kisha Sierra, Micah Alberti.\n· Guion: Marcello Olivieri, Luca Biglione, Marco Barboni.\n· Productora: R.T.I. (RADIO TELEVISION INTERAMERICANA S.A.), DAP Italy, HDNM Entertainment, RTI.",
-        "inicio": 1797440280.0,
+        "inicio": 1797440220.0,
         "fin": 1797447480.0
       },
       {
         "titulo": "El tren de las 3:10",
         "descripcion": "· Dan, un granjero con problemas económicos, presencia el robo de una diligencia. Cuando el ladrón es capturado, Dan acepta una buena suma de dinero por formar parte de la escolta que lleve al bandido a tomar un tren hacia Yuma, donde se celebra el juicio.\n· País: Estados Unidos\n· Dirección: James Mangold.\n· Reparto: Russell Crowe, Christian Bale, Logan Lerman, Dallas Roberts, Chris Browning, Peter Fonda.\n· Guion: Matt Olmstead, David Hoselton, Michael Brandt, Derek Haas, Halsted Welles.\n· Música: Marco Beltrami.\n· Producción: Cathy Konrad.\n· Productora: Lionsgate, Stuart M Besser, Tree Line Film, Dixie J Capp, Yuma, Aaron Downing.",
         "inicio": 1797447480.0,
-        "fin": 1797455100.0
+        "fin": 1797455040.0
       },
       {
         "titulo": "Warbus II Afganistán · Warbus II Afganistan",
         "descripcion": "· Un grupo de soldados se encuentra atrapado en Afganistán. Su única esperanza de sobrevivir es subir a un autobús especialmente diseñado para ellos.\n· País: Estados Unidos, Filipinas e Italia\n· Dirección: Ferdinando Baldi, Frank Valenti, Pierluigi Ciriaci.\n· Reparto: Mark Gregory, John Vernon, Josephine Sylva, Savina Gersak, Benito Stefanelli, Mario Novelli, Daniel Stephen, Bobby Rhodes, Romano Kristoff, Zeny R Williams, Branko Đurić, Don Gordon, Gwendolyn Hung, Urs Althaus.\n· Guion: Dardano Sacchetti, John Fitzsimmons.\n· Productora: Amerinda Est, Regal Films, Francis F Feels.",
-        "inicio": 1797455100.0,
+        "inicio": 1797455040.0,
         "fin": 1797460560.0
       },
       {
@@ -13238,120 +13238,168 @@
         "titulo": "CineMadMax T1 · Mad Max: Furia en la carretera",
         "descripcion": "· Microespacio que dará a conocer diversos detalles y datos curiosos del título que Be Mad ofrezca a continuación.\n· País: España",
         "inicio": 1797480420.0,
-        "fin": 1797482100.0
-      },
-      {
-        "titulo": "Replicantes",
-        "descripcion": "· Faye intenta reemplazar a su esposo recién fallecido, Evan, con un replicante, androide SIM. Aunque el replicante Evan parece un Evan humano en todos los sentidos, Faye no siente el mismo amor por él.\n· País: Canadá\n· Dirección: John Fortenberry, Leslie Libman, Bill Roe, Sylvain White, Steve Robin, Toa Fraser.\n· Reparto: Zarrin Darnell-Martin, El Perro, Elizabeth Banks, Fode Bangoura, Koari Noguchi, Keethan Krish.\n· Guion: Ryan Christopher Churchill.\n· Productora: Sammi Farber, Jack C Preston, Rich Goldberg, Vanessa Amodeo, Mark Gingras, Kyle Pak.",
-        "inicio": 1797482100.0,
-        "fin": 1797488100.0
-      },
-      {
-        "titulo": "Corre o muere",
-        "descripcion": "· Una chica con un pasado trágico se convierte en el objetivo de un asesino en serie. Ahora necesita reunir todas sus fuerzas para sobrevivir y escapar de él en medio del bosque.\n· País: Estados Unidos\n· Dirección: Michelle Schumacher.\n· Reparto: J.K. Simmons, Fernanda Urrejola, Allen Leech, Johanna Ciampa, Sean Manny Manraksa, Andy Taylor.\n· Guion: Carolyn Carpenter.\n· Productora: Rubber Tree Productions, Randle Schumacher.",
-        "inicio": 1797488100.0,
-        "fin": 1797494400.0
+        "fin": 1797480720.0
       },
       {
         "titulo": "El último emperador",
         "descripcion": "· Pekín, 1908. El niño Pu Yi, de dos años de edad, es conducido a la Ciudad Prohibida, donde la anciana Emperatriz proclama al pequeño futuro Emperador de China.\n· País: China, Francia, Hong Kong, Italia y Reino Unido\n· Dirección: Bernardo Bertolucci.\n· Reparto: John Lone, Joan Chen, Peter O'Toole, Ying Ruocheng, Victor Wong, Ryuichi Sakamoto.\n· Guion: Bernardo Bertolucci, Mark Peploe.\n· Música: Ryuichi Sakamoto, David Byrne, Cong Su.\n· Producción: Jeremy Thomas.\n· Productora: Columbia Pictures, Hemdale Corporation, Recorded Picture Company, Tao Film.",
-        "inicio": 1797494400.0,
-        "fin": 1797505200.0
+        "inicio": 1797480720.0,
+        "fin": 1797489900.0
       },
       {
         "titulo": "El ladrón de palabras",
         "descripcion": "· Un famoso escritor lee su nuevo libro ante una multitud de admiradores. Se trata de la historia de un novelista fracasado que encuentra un manuscrito. Decide publicarlo como suyo y consigue un gran éxito.\n· País: Estados Unidos\n· Dirección: Brian Klugman, Lee Sternthal.\n· Reparto: Bradley Cooper, Jeremy Irons, Dennis Quaid, Gianpaolo Venuta, Olivia Wilde, Gloria Cooper.\n· Guion: Brian Klugman, Lee Sternthal.\n· Productora: Tatiana Kelly, François Sylvestre, Lisa Wilson, Laura Rister, Cassian Elwes, Jim Young.",
-        "inicio": 1797505200.0,
-        "fin": 1797511500.0
+        "inicio": 1797489900.0,
+        "fin": 1797495960.0
+      },
+      {
+        "titulo": "Sunchaser",
+        "descripcion": "· Un médico es secuestrado por uno de sus pacientes y ambos emprenden un viaje por el Oeste de los Estados Unidos.\n· País: Estados Unidos\n· Dirección: Michael Cimino.\n· Reparto: Elaine Kagan, Pam Morton, Linda M Duenas, Tony Epper, Gregory Scott Cummins, Douglas B Hall, Dan B Pastre, Jon Seda, Woody Harrelson, Anne Bancroft, Harry Carey Jr., Talisa Soto, Brooke Ashley, Andrea Roth, Matt Mulhern, Richard Bauer, Alexandra Tydings.\n· Guion: Charles Leavitt.\n· Música: Maurice Jarre.\n· Producción: Michael Cimino, Arnon Milchan, Larry Spiegel, Judy Goldstein, Joseph S Vecchio.\n· Productora: Regency Entertaintment, Arnon Milchan, Michael G. Nathanson, Joseph M Caracciolo, Warner Bros, Regency Enterprises, Monarchy Enterprises B.V.",
+        "inicio": 1797495960.0,
+        "fin": 1797503700.0
       },
       {
         "titulo": "Héroes del cielo",
         "descripcion": "· Un avión desaparece durante una demostración aeronáutica y dos pilotos descubren que hay una trama terrorista por medio.\n· País: Alemania y Francia\n· Dirección: Gérard Pirès.\n· Reparto: Benoît Magimel, Clovis Cornillac, Eric Poulain, Géraldine Pailhas, Jean Barat, Alice Taglioni, Ashley Wanninger, Philippe Torreton, Oulage Abour, Frédéric van den Driessche, Joseph Beddelem, Omar Berdouni, Arben Bajraktaraj, Hervé Berty.\n· Guion: Gilles Malençon, Gérard Pirès.\n· Música: Chris Corner.\n· Producción: Laurent Brochand, Nicolas Altmeyer, Eric Altmeyer.\n· Productora: Mandarin Films, Outsider Productions, CMW Films, Black Forest Films.",
-        "inicio": 1797511500.0,
-        "fin": 1797517800.0
+        "inicio": 1797503700.0,
+        "fin": 1797510360.0
+      },
+      {
+        "titulo": "Hombres de honor",
+        "descripcion": "· Tras varios fracasos, el joven recluta afroamericano Carl Brashear consigue entrar en el cuerpo de buceadores de la Marina.\n· País: Estados Unidos\n· Dirección: George Tillman Jr..\n· Reparto: Robert De Niro, Cuba Gooding Jr., Dennis Troutman, Charlize Theron, Matt Dotson, Henry Harris.\n· Guion: Scott Marshall Smith.\n· Música: Mark Isham.\n· Producción: Bill Badalato, Robert Teitel.\n· Productora: State Street Pictures, Bill Badalato, Robert Teitel, Bill Cosby, Stan Robertson, Fox 2000 Pictures.",
+        "inicio": 1797510360.0,
+        "fin": 1797518580.0
       },
       {
         "titulo": "Kon-Tiki",
-        "descripcion": "· En 1947, un explorador noruego cruzó el Pacífico en una balsa de madera para demostrar que los indígenas de Sudamérica anteriores a Colón podían haberlo cruzado para instalarse en la Polinesia.\n· País: Alemania, Dinamarca, Noruega y Reino Unido\n· Dirección: Joachim Rønning, Espen Sandberg.\n· Reparto: Pål Sverre Hagen, Anders Baasmo Christiansen, Jo Hannah Emblem Rønning, Jakob Oftebro, Anders Baasmo, Tobias Santelmann.\n· Guion: Petter Skavlan, Allan Scott.\n· Música: Johan Söderqvist.\n· Producción: Jeremy Thomas, Aage Aaberge.\n· Productora: Alainée Kent, DCM Productions, Henrik Bergesen, Film i Väst, Recorded Picture Company (RPC), Roenbergfilm.",
-        "inicio": 1797517800.0,
-        "fin": 1797525000.0
+        "descripcion": "· En 1947, un explorador noruego cruzó el Pacífico en una balsa de madera para demostrar que los indígenas de Sudamérica anteriores a Colón podían haberlo cruzado para instalarse en la Polinesia.\n· País: Alemania, Dinamarca, Noruega y Reino Unido\n· Dirección: Joachim Rønning, Espen Sandberg.\n· Reparto: Pål Sverre Hagen, Anders Baasmo Christiansen, Jo Hannah Emblem Rønning, Jakob Oftebro, Anders Baasmo, Tobias Santelmann.\n· Guion: Petter Skavlan, Allan Scott.\n· Música: Johan Söderqvist.\n· Producción: Jeremy Thomas, Aage Aaberge.\n· Productora: Stephan Mallmann, Alainée Kent, DCM Productions, Henrik Bergesen, Film i Väst, Recorded Picture Company (RPC).",
+        "inicio": 1797518580.0,
+        "fin": 1797525900.0
       },
       {
         "titulo": "Conan, el bárbaro",
         "descripcion": "· Conan es un corpulento guerrero que no cesará en su empeño de vengar la muerte de su familia, asesinada por una tribu enemiga.\n· País: Estados Unidos, España y México\n· Dirección: John Milius.\n· Reparto: Arnold Schwarzenegger, James Earl Jones, Max von Sydow, Sandahl Bergman, William Smith, Ben Davidson, Gerry Lopez, Mako, Akio Mitamura.\n· Guion: John Milius, Oliver Stone, Robert E. Howard.\n· Música: Basil Poledouris.\n· Producción: Ed Summer, Edward R. Pressman, Buzz Feitshans, Raffaella De Laurentiis.\n· Productora: Universal Pictures.",
-        "inicio": 1797525000.0,
-        "fin": 1797534000.0
+        "inicio": 1797525900.0,
+        "fin": 1797534120.0
       },
       {
         "titulo": "Un golpe sobrenatural",
         "descripcion": "· En el Moscú actual, un talentoso jugador reúne a un equipo de personas con poderes sobrenaturales para ganar a lo grande en un casino. Pero su objetivo tropezará con un rival mucho más fuerte.\n· País: Rusia\n· Dirección: Aleksandr Boguslavskiy, Francesco Cinquemani.\n· Reparto: Milos Bikovic, Antonio Banderas, Lyubov Aksyonova, Evgeniy Stychkin, Sergey Astakhov, Maksim Al-Names, Yuriy Chursin, Anastasiya Anikhovskaya, Vilen Babichev.\n· Guion: Francesco Cinquemani, Mikhail Zubko, Aleksandr Boguslavskiy.\n· Música: Alex HarDrum.\n· Producción: Viktor Denisyuk, Vladimir Denisyuk, Alexander Kurinskiy, Evgeniy Melentev, Nikolay Tabashnikov.\n· Productora: Ares Film, Premiere Picture, Kinodanz.",
-        "inicio": 1797534000.0,
-        "fin": 1797541200.0
+        "inicio": 1797534120.0,
+        "fin": 1797541620.0
       },
       {
         "titulo": "Jack el cazagigantes",
         "descripcion": "· Una milenaria guerra renace cuando Jack, un joven peón de labranza, abre involuntariamente un portal entre nuestro mundo y el de una temible raza de gigantes. Libres por primera vez en siglos, los gigantes buscan reclamar la tierra que perdieron una vez.\n· País: Estados Unidos y Reino Unido\n· Dirección: Bryan Singer.\n· Reparto: Nicholas Hoult, Eleanor Tomlinson, Ewan McGregor, Stanley Tucci, Ian McShane, Andrew Brooke, Jody Halse, Christopher Drake, Cornell John, Angus Barnett, Peter Elliott, Ben Daniels, Ewen Bremner, Eddie Marsan.\n· Guion: Darren Lemke, Christopher McQuarrie, Dan Studney.\n· Música: John Ottman.\n· Productora: New Line Cinema, Legendary Entertainment, Richard Brener, Ori Marmur, Michael Disco, Legendary Pictures, Original Film.",
-        "inicio": 1797541200.0,
-        "fin": 1797547800.0
+        "inicio": 1797541620.0,
+        "fin": 1797548940.0
       },
       {
         "titulo": "Shoot 'Em Up",
         "descripcion": "· Al señor Smith, el hombre más amargado y duro del mundo, le confían la protección del ser más inocente: un niño recién nacido al que ha ayudado a nacer en medio de un tiroteo. A pesar de su constante irritación con el mundo, Smith acepta el compromiso.\n· País: Estados Unidos\n· Dirección: Michael Davis.\n· Reparto: Clive Owen, Paul Giamatti, David Collins, Monica Bellucci, Dean Copkov, Stephen McHattie.\n· Guion: Michael Davis.\n· Música: Paul Haslinger.\n· Producción: Rick Benattar, Susan Montford, Don Murphy.\n· Productora: New Line Cinema, Angry Films, Don Murphy, Rick Benattar, Toby Emmerich, Douglas Curtis.",
-        "inicio": 1797547800.0,
-        "fin": 1797552900.0
+        "inicio": 1797548940.0,
+        "fin": 1797553980.0
       },
       {
         "titulo": "Ajuste de cuentas",
-        "descripcion": "· Cuatro jóvenes criados en el hampa de Nueva York deben hacerse cargo de un importante asunto en el salvaje Oeste.\n· País: Estados Unidos\n· Dirección: Brian Koppelman, David Levien.\n· Reparto: Vin Diesel, Dennis Hopper, Barry Pepper, George Buza, Joe Pingue, Kim Kopyl, Hayley Verlyn, Tony Nappo, Robert Hilton, Mélanie Thierry, Michelle Rodriguez, John Malkovich, Seth Green, Tom Noonan, Andrew Davoli.\n· Guion: Brian Koppelman, David Levien.\n· Música: Clint Mansell.\n· Producción: Brian Koppelman, Lawrence Bender, David Levien.\n· Productora: Michael De Luca, Stan Wlodkowski, Brian Witten, New Line Cinema, Lawrence Bender Productions.",
-        "inicio": 1797552900.0,
-        "fin": 1797561000.0
+        "descripcion": "· Cuatro jóvenes criados en el hampa de Nueva York deben hacerse cargo de un importante asunto en el salvaje Oeste.\n· País: Estados Unidos\n· Dirección: Brian Koppelman, David Levien.\n· Reparto: Vin Diesel, Dennis Hopper, Barry Pepper, George Buza, Joe Pingue, James Barrett, Michael A. Miranda, Kim Kopyl, Hayley Verlyn, Tony Nappo, Robert Hilton, Mélanie Thierry, Michelle Rodriguez, John Malkovich, Seth Green, Tom Noonan, Andrew Davoli.\n· Guion: Brian Koppelman, David Levien.\n· Música: Clint Mansell.\n· Producción: Brian Koppelman, Lawrence Bender, David Levien.\n· Productora: Michael De Luca, Stan Wlodkowski, Brian Witten, New Line Cinema, Lawrence Bender Productions.",
+        "inicio": 1797553980.0,
+        "fin": 1797561600.0
       },
       {
         "titulo": "Love Shopping TV",
         "descripcion": "· Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.\n· País: España",
-        "inicio": 1797561000.0,
-        "fin": 1797562800.0
+        "inicio": 1797561600.0,
+        "fin": 1797563400.0
       },
       {
         "titulo": "Isi & Disi Alto voltaje",
         "descripcion": "· Isi y Disi, los 'heavys' más gamberros de Leganés, deciden participar con su grupo en un concurso televisivo para ganar los 500.000 euros de premio, que servirán para que no les embarguen \"La kampana del infierno\", el bar del difunto padre de Isi.\n· País: España y Reino Unido\n· Dirección: Miguel Ángel Lamata.\n· Reparto: Santiago Segura, Florentino Fernández, El Gran Wyoming, Kira Miró, Miguel Ángel Rodríguez, Ruth Zanón, Miguel Ángel Aijón, Pilar Rubio, Mayte Navales.\n· Guion: Miguel Ángel Aijón, Joaquín Górriz, Miguel Ángel Fernández, Miguel Ángel Lamata.\n· Música: Roque Baños.\n· Producción: Andrés Vicente Gómez.\n· Productora: Iberoamericana Films Producción S.A..",
-        "inicio": 1797562800.0,
-        "fin": 1797568260.0
+        "inicio": 1797563400.0,
+        "fin": 1797568380.0
+      },
+      {
+        "titulo": "CineMadMax T1 · El exorcista",
+        "descripcion": "· Microespacio que dará a conocer diversos detalles y datos curiosos del título que Be Mad ofrezca a continuación.\n· País: España",
+        "inicio": 1797568380.0,
+        "fin": 1797568740.0
+      },
+      {
+        "titulo": "Spanish Movie",
+        "descripcion": "· Ramira es la encargada de cuidar a los hijos de Laura, Simeón y Ofendia. Accidentalmente asesina a Simeón, un niño fotofóbicoal dejarle salir a la luz del sol, así que Ramira decide mentir sobre la desaparición de Simeón.\n· País: España\n· Dirección: Javier Ruiz Caldera.\n· Reparto: Alexandra Jiménez, Sílvia Abril, Carlos Areces, Joaquín Reyes, Eduardo Gómez, Michelle Jenner, Luis Zahera, Leslie Nielsen, Jaume Balagueró, Joselito, Juan Antonio Bayona, Laia Alda.\n· Guion: Paco Cabezas, Eneko Lizarraga.\n· Música: Fernando Velázquez.\n· Producción: Álvaro Augustín.\n· Productora: Telecinco Cinema, Think Studio.",
+        "inicio": 1797568740.0,
+        "fin": 1797573420.0
+      },
+      {
+        "titulo": "La maldición de Rookford",
+        "descripcion": "· Inglaterra, 1921. Florence es una escéptica mujer que viaja hasta un internado de la campiña inglesa con el fin de desvelar el fraude de un supuesto caso paranormal. Su mente racional no lográ entender lo que está viviendo allí.\n· País: Reino Unido\n· Dirección: Nick Murphy.\n· Reparto: Rebecca Hall, Dominic West, Imelda Staunton, Isaac Hempstead Wright, Shaun Dooley, Joseph Mawle, Diana Kent, Richard Durden, John Shrapnel.\n· Guion: Stephen Volk, Nick Murphy.\n· Música: Daniel Pemberton.\n· Producción: Sarah Curtis, Julia Stannard, David M. Thompson.\n· Productora: StudioCanal, BBC Films, Creative Scotland.",
+        "inicio": 1797573420.0,
+        "fin": 1797579420.0
+      },
+      {
+        "titulo": "The Boy",
+        "descripcion": "· Greta Evans es una joven estadounidense que es contratada como niñera en la casa de los Heelshire, una lujosa mansión alejada de la civilización. Pero el hijo del señor y la señora Heelshire no es un niño como los demás: es un muñeco llamado Brahms.\n· País: Canadá, China y Estados Unidos\n· Dirección: William Brent Bell.\n· Reparto: Lauren Cohan, Rupert Evans, Jim Norton, Diana Hardcastle, Ben Robson, James Russell.\n· Guion: Stacey Menear.\n· Música: Bear McCreary.\n· Producción: Matt Berenson, Roy Lee, Tom Rosenberg, Jim Wedaa.\n· Productora: Lakeshore Entertainment, STX Entertainment, Vertigo Entertainment, Huayi Brothers Media.",
+        "inicio": 1797579420.0,
+        "fin": 1797584940.0
+      },
+      {
+        "titulo": "Cartas desde Iwo Jima",
+        "descripcion": "· Los soldados japoneses son enviados a Iwo Jima sabiendo que, con toda probabilidad, no regresarán. Al mando de la defensa se encuentra el general Tadamichi Kuribayashi, cuyos viajes a Norteamérica le han proporcionado un gran conocimiento estratégico.\n· País: Estados Unidos y Japón\n· Dirección: Clint Eastwood.\n· Reparto: Ken Watanabe, Kazunari Ninomiya, Tsuyoshi Ihara, Ryo Kase, Shidô Nakamura, Hiroshi Watanabe, Takumi Bando, Yuki Matsuzaki, Takashi Yamaguchi, Skip Evans.\n· Guion: Iris Yamashita, Paul Haggis.\n· Música: Michael Stevens, Kyle Eastwood.\n· Producción: Robert Lorenz, Clint Eastwood, Steven Spielberg.\n· Productora: DreamWorks SKG, Warner Bros. Pictures, Malpaso Productions, Amblin Entertainment.",
+        "inicio": 1797584940.0,
+        "fin": 1797593880.0
+      },
+      {
+        "titulo": "El asesinato de Jesse James por el cobarde Robert Ford",
+        "descripcion": "· Tras un último atraco, la banda del legendario Jesse James se disuelve, por lo que se ve forzado a contratar a gente de menos confianza. Recurre a los hermanos Ford, un clan al que pertenece el joven Robert, un tipo irritante obsesinado con Jesse.\n· País: Canadá, Estados Unidos y Reino Unido\n· Dirección: Andrew Dominik.\n· Reparto: Brad Pitt, Casey Affleck, Sam Shepard, Mary-Louise Parker, Paul Schneider, Sam Rockwell, Ted Levine, Zooey Deschanel, Jeremy Renner.\n· Guion: Andrew Dominik.\n· Música: Nick Cave, Warren Ellis.\n· Productora: Warner Bros. Pictures.",
+        "inicio": 1797593880.0,
+        "fin": 1797604200.0
+      },
+      {
+        "titulo": "Spy game (Juego de espías)",
+        "descripcion": "· Año 1991. Cuando le queda solo un día para retirarse, el veterano agente de la CIA Nathan Muir se entera de que un antiguo discípulo, Tom 'Boy Scout' Bishop, está prisionero en un país extranjero acusado de espionaje y va a ser ejecutado en 24 horas.\n· País: Alemania, Estados Unidos, Francia, Japón y Reino Unido\n· Dirección: Tony Scott.\n· Reparto: Brad Pitt, Robert Redford, Catherine McCormack, Stephen Dillane, Marianne Jean-Baptiste, Larry Bryggman.\n· Guion: David Arata, Michael Frost Beckner.\n· Música: Harry Gregson-Williams.\n· Producción: Marc Abraham, Douglas Wick.\n· Productora: Lauren Films, Red Wagon Productions, Universal Pictures, Beacon Pictures, Beacon Communications LLC, Zaltman Film.",
+        "inicio": 1797604200.0,
+        "fin": 1797612300.0
+      },
+      {
+        "titulo": "The Mexican",
+        "descripcion": "· Jerry recibe dos ultimátum. El primero, de su jefe, un gánster que le encarga viajar a México para recuperar una pistola. El segundo, de su novia, quien le exige que deje la mafia.\n· País: Estados Unidos y México\n· Dirección: Gore Verbinski.\n· Reparto: Brad Pitt, Julia Roberts, James Gandolfini, Gene Hackman, Bob Balaban, David Krumholtz, Michael Cerveris, J.K. Simmons, Sherman Augustus, Maira Serbulo.\n· Guion: J. H. Wyman, J.H. Wyman.\n· Música: Alan Silvestri.\n· Producción: John Baldecchi, Lawrence Bender.\n· Productora: Tri Pictures, DreamWorks SKG.",
+        "inicio": 1797612300.0,
+        "fin": 1797620460.0
+      },
+      {
+        "titulo": "Ocean's 13",
+        "descripcion": "· Danny Ocean y su banda vuelven a tener una razón para realizar su golpe más ambicioso y arriesgado: defender a uno de los suyos. Willy Bank, despiadado propietario de un casino, no se imaginaba que le iba a costar tan caro traicionar a Reuben Tishkoff.\n· País: Estados Unidos\n· Dirección: Steven Soderbergh.\n· Reparto: George Clooney, Brad Pitt, Matt Damon, Al Pacino, Andy Garcia, Don Cheadle, Bernie Mac, Ellen Barkin, Elliott Gould.\n· Guion: David Levien, Brian Koppelman.\n· Música: David Holmes.\n· Producción: Jerry Weintraub.\n· Productora: Warner Bros. Pictures, Village Roadshow Pictures, Jerry Weintraub Productions, Section Eight Ltd..",
+        "inicio": 1797620460.0,
+        "fin": 1797628080.0
+      },
+      {
+        "titulo": "Ad Astra",
+        "descripcion": "· En un futuro cercano, el impasible astronauta Roy McBride es requerido por el alto mando: tienen pruebas de que su padre, desaparecido hace 27 años en una misión fuera del Sistema Solar, está vivo.\n· País: Brasil, China y Estados Unidos\n· Dirección: James Gray.\n· Reparto: Brad Pitt, Tommy Lee Jones, Ruth Negga, John Ortiz, Liv Tyler, Donald Sutherland.\n· Guion: James Gray, Ethan Gross.\n· Música: Max Richter.\n· Producción: James Gray, Brad Pitt, Dede Gardner, Jeremy Kleiner, Arnon Milchan, Anthony Katagas, Rodrigo Teixeira.\n· Productora: New Regency Pictures, Bona Film Group, Keep Your Head, MadRiver Pictures, Plan B Entertainment, Regency Enterprises, Twentieth Century Fox, RT Features.",
+        "inicio": 1797628080.0,
+        "fin": 1797635460.0
+      },
+      {
+        "titulo": "Entrevista con el vampiro",
+        "descripcion": "· A finales del siglo XX, Louis de Pointe relata a un periodista los oscuros secretos que rodean a su insoportable inmortalidad.\n· País: Estados Unidos\n· Dirección: Neil Jordan.\n· Reparto: Brad Pitt, Christian Slater, Tom Cruise, Antonio Banderas, Stephen Rea, Thandie Newton, Kirsten Dunst, Laure Marsac, Helen McCrory, Andrew Tiernan, George Kelly, Lee Emery.\n· Guion: Anne Rice.\n· Música: Elliot Goldenthal.\n· Producción: David Geffen.\n· Productora: Geffen Pictures.",
+        "inicio": 1797635460.0,
+        "fin": 1797644940.0
+      },
+      {
+        "titulo": "Love Shopping TV",
+        "descripcion": "· Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.\n· País: España",
+        "inicio": 1797644940.0,
+        "fin": 1797646740.0
+      },
+      {
+        "titulo": "Dos madres perfectas",
+        "descripcion": "· Dos amigas que crecieron juntas en una idílica ciudad costera, vuelven a reencontrarse años después. Sin embargo, la aparición de sus hijos adolescentes pondrá a prueba su amistad, al sentirse cada una atraída por el hijo de su amiga.\n· País: Australia y Francia\n· Dirección: Anne Fontaine, Claire Barré.\n· Reparto: Naomi Watts, Robin Wright, Xavier Samuel, Ethan Davis, James Frecheville, Katrina Norman.\n· Guion: Anne Fontaine, Christopher Hampton.\n· Música: Christopher Gordon.\n· Producción: Philippe Carcassonne, Michel Feller, Barbara Gibbs, Andrew Mason.\n· Productora: Hopscotch Features, Mon Voisin Productions, France 2 Cinéma, Naomi Watts, Michel Feller, Troy Lum.",
+        "inicio": 1797646740.0,
+        "fin": 1797653460.0
       },
       {
         "titulo": "Be Mad",
         "descripcion": "· Be Mad.",
-        "inicio": 1797568260.0,
-        "fin": 1797584400.0
-      },
-      {
-        "titulo": "Be Mad",
-        "descripcion": "· Be Mad.",
-        "inicio": 1797584400.0,
-        "fin": 1797598800.0
-      },
-      {
-        "titulo": "Be Mad",
-        "descripcion": "· Be Mad.",
-        "inicio": 1797598800.0,
-        "fin": 1797627600.0
-      },
-      {
-        "titulo": "Be Mad",
-        "descripcion": "· Be Mad.",
-        "inicio": 1797627600.0,
-        "fin": 1797642000.0
-      },
-      {
-        "titulo": "Be Mad",
-        "descripcion": "· Be Mad.",
-        "inicio": 1797642000.0,
-        "fin": 1797656400.0
-      },
-      {
-        "titulo": "Be Mad",
-        "descripcion": "· Be Mad.",
-        "inicio": 1797656400.0,
+        "inicio": 1797653460.0,
         "fin": 1797670800.0
       },
       {
@@ -15918,13 +15966,13 @@
       },
       {
         "titulo": "C.S.I. T12 E10 · Trastorno genético",
-        "descripcion": "· Cuando la mujer del Dr. Robbins encuentra un cadáver en su dormitorio muchas preguntas surgen en el equipo C.S.I.\n· País: Canadá y Estados Unidos\n· Dirección: Frank Waldeck.\n· Reparto: Ted Danson, Marg Helgenberger, George Eads, Jorja Fox, Eric Szmanda, Neil Fournier, Elisabeth Shue, Lewis T Powell, Robert David Hall, Ambrit Millhouse, Elisabeth Harnois, Terry Bozeman, Pamela Reed, Wallace Langham, David Berman, Paul Guilfoyle.\n· Guion: Elizabeth Devine.\n· Productora: Touchstone Television, Alliance Atlantis Communications, Jerry Bruckheimer Films, CBS Productions, Joe Pokaski, Treena Hancock, Gavin Harris.",
+        "descripcion": "· Cuando la mujer del Dr. Robbins encuentra un cadáver en su dormitorio muchas preguntas surgen en el equipo C.S.I.\n· País: Canadá y Estados Unidos\n· Dirección: Frank Waldeck.\n· Reparto: Ted Danson, Marg Helgenberger, George Eads, Tanya Fischer, Jorja Fox, Nellie Sciutto.\n· Guion: Elizabeth Devine.\n· Productora: Touchstone Television, Alliance Atlantis Communications, Jerry Bruckheimer Films, CBS Productions, William Petersen, Joe Pokaski.",
         "inicio": 1797575400.0,
         "fin": 1797577800.0
       },
       {
         "titulo": "C.S.I. T12 E11 · La señorita Willows se arrepiente",
-        "descripcion": "· El marido de la amiga de Catherine, Laura, tiene mucho que ocultar detrás de su exitosa compañía internacional y contrata a un equipo de asesinos para encargarse de todo aquel que esté al tanto de esa información.\n· País: Canadá y Estados Unidos\n· Dirección: Louis Shaw Milito.\n· Reparto: Ted Danson, Marg Helgenberger, George Eads, Jorja Fox, Bobby C King, Eric Szmanda, Elisabeth Shue, Benjamin Ciaramello, Beth Kennedy, Robert David Hall, Elisabeth Harnois, Wallace Langham, David Berman, Jack Dimich, Paul Guilfoyle.\n· Guion: Christopher Barbour, Don McGill.\n· Productora: Touchstone Television, Alliance Atlantis Communications, Jerry Bruckheimer Films, CBS Productions, Jonathan Littman, Suzanne 'Q.' Reed, Carlos M Marimon.",
+        "descripcion": "· El marido de la amiga de Catherine, Laura, tiene mucho que ocultar detrás de su exitosa compañía internacional y contrata a un equipo de asesinos para encargarse de todo aquel que esté al tanto de esa información.\n· País: Canadá y Estados Unidos\n· Dirección: Louis Shaw Milito.\n· Reparto: Ted Danson, Marg Helgenberger, George Eads, Chris Gann, Jorja Fox, Mark Aiken.\n· Guion: Christopher Barbour, Don McGill.\n· Productora: Touchstone Television, Alliance Atlantis Communications, Jerry Bruckheimer Films, CBS Productions, Adam Targum, Jonathan Littman.",
         "inicio": 1797577800.0,
         "fin": 1797580800.0
       },
@@ -17024,7 +17072,7 @@
       },
       {
         "titulo": "La que se avecina T15 E4 · Un Chorrillo Muy Triste, Un Heredero Putero y Un Drenaje de Salami",
-        "descripcion": "· Logi media entre Victoria Rafaela y Noelia, que intentan matarse mutuamente. Los interiores celebran que Agustín paga el ascensor. Lola disfruta de las ventajas de su \"no relación\" con Agustín. Greta disfruta de su aventura amorosa con Amador.\n· País: España\n· Dirección: Mario Montero, Ricardo A. Solla.\n· Reparto: Carlos Areces, Rubén Faura, Dolly, María Cabrera, Paola Bontempi, Miruna Antoniac, Carlos Alcalde, Jordi Aguilar.\n· Guion: Carla Nigra.\n· Productora: Alberto Caballero.",
+        "descripcion": "· Logi media entre Victoria Rafaela y Noelia, que intentan matarse mutuamente. Los interiores celebran que Agustín paga el ascensor. Lola disfruta de las ventajas de su \"no relación\" con Agustín. Greta disfruta de su aventura amorosa con Amador.\n· País: España\n· Dirección: Mario Montero, Ricardo A. Solla.\n· Reparto: Carlos Areces, Ainhoa Larrañaga, Rubén Faura, Dolly, María Cabrera, Paola Bontempi, Miruna Antoniac, Carlos Alcalde, Jordi Aguilar.\n· Guion: Carla Nigra.\n· Productora: Alberto Caballero.",
         "inicio": 1797629460.0,
         "fin": 1797636420.0
       },
@@ -18428,19 +18476,19 @@
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797413400.0,
         "fin": 1797413820.0
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797413820.0,
         "fin": 1797414240.0
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797414240.0,
         "fin": 1797414720.0
       },
@@ -18746,13 +18794,13 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail, Marv Wolfman, George Perez, Arnold Drake.\n· Reparto: Tara Strong, Hynden Walch.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jeff Prezenkowski, Jacquie Menville, Steve Borst, Christopher J. Gentile, Rob Kutner.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan, Glen Murakami, Peter Rida Michail, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail, Marv Wolfman, George Perez, Arnold Drake.\n· Reparto: Tara Strong, Hynden Walch, Destiny Ochoa, Alexander Polinsky, Scott O'Brien, Lexi Sexton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jeff Prezenkowski, Jacquie Menville, Steve Borst, Christopher J. Gentile, Rob Kutner.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan, Glen Murakami, Peter Rida Michail, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1797465000.0,
         "fin": 1797465600.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail, Marv Wolfman, George Perez, Arnold Drake.\n· Reparto: Tara Strong, Hynden Walch.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jeff Prezenkowski, Jacquie Menville, Steve Borst, Christopher J. Gentile, Rob Kutner.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan, Glen Murakami, Peter Rida Michail, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail, Marv Wolfman, George Perez, Arnold Drake.\n· Reparto: Tara Strong, Hynden Walch, Destiny Ochoa, Alexander Polinsky, Scott O'Brien, Lexi Sexton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jeff Prezenkowski, Jacquie Menville, Steve Borst, Christopher J. Gentile, Rob Kutner.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan, Glen Murakami, Peter Rida Michail, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1797465600.0,
         "fin": 1797466260.0
       },
@@ -18986,37 +19034,37 @@
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797498000.0,
         "fin": 1797498300.0
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797498300.0,
         "fin": 1797498600.0
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797498600.0,
         "fin": 1797499500.0
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797499500.0,
         "fin": 1797499800.0
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797499800.0,
         "fin": 1797500100.0
       },
       {
         "titulo": "Grizzy y los lemmings",
-        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
+        "descripcion": "· Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.\n· País: Francia\n· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.\n· Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.\n· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.\n· Productora: Josselin Charier, Antoine Rodelet, Studio Hari.",
         "inicio": 1797500100.0,
         "fin": 1797501000.0
       },
@@ -24492,7 +24540,7 @@
       },
       {
         "titulo": "9-1-1 T4 E10 · La maternidad",
-        "descripcion": "· El 118 responde a una serie de llamadas que tratan con los padres y sus hijos. Chimney y Maddie se adaptan a la vida con su recién nacido. Hen y Karen están emocionalmente destrozados mientras Nia se reúne con su madre natal.\n· País: Estados Unidos\n· Dirección: David Grossman.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Jonelle Allen, Hudson West, Aisha Hinds, Gloria Votsis, Marsha Warfield, Rockmond Dunbar, Bryan Safi, Billy Breed, Judy Kain, Debra Christofferson, Freda Foh Shen, Susan Song, Jennifer Love Hewitt, Dalila Ali Rajah, Cullen Douglas.\n· Guion: Tim Minear, Lyndsey Beaulieu, Stacey R Rose, Nadia Abass-Madden, Taylor Wong.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, John J. Gray, Reamworks, Brad Falchuk Teley-Vision, Ethan Wellin, Oliver Stark.",
+        "descripcion": "· El 118 responde a una serie de llamadas que tratan con los padres y sus hijos. Chimney y Maddie se adaptan a la vida con su recién nacido. Hen y Karen están emocionalmente destrozados mientras Nia se reúne con su madre natal.\n· País: Estados Unidos\n· Dirección: David Grossman.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Jonelle Allen, Hudson West, Aisha Hinds.\n· Guion: Tim Minear, Lyndsey Beaulieu, Stacey R Rose, Nadia Abass-Madden, Taylor Wong.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, John J. Gray, Reamworks, Brad Falchuk Teley-Vision, Alexis Martin Woodall.",
         "inicio": 1797552900.0,
         "fin": 1797556200.0
       },
@@ -24536,174 +24584,174 @@
         "titulo": "Conectamos empleo T1 E17",
         "descripcion": "· Programa sobre empleo y mercado laboral.\n· País: España",
         "inicio": 1797571800.0,
-        "fin": 1797573300.0
+        "fin": 1797572700.0
       },
       {
-        "titulo": "Pasión Prohibida",
-        "descripcion": "· Bianca vive con resentimiento hacia su madre al creerla culpable de la muerte de su padre. Bianca se casa con Ariel, un viudo millonario que le gustaba a su madre por el dinero. La joven cree que es amor verdadero, pero todo cambia cuando conoce a Bruno.\n· País: Estados Unidos\n· Dirección: Ricardo Schwarz, Vicente Albarracín.\n· Reparto: Liannet Borrego, Rubén Morales, Carlos Fuentes, Miguel Ángel Tovar, Wdeth Gabriel, Alfonso Amaro.\n· Guion: Juan Camilo Ferrand, Vicente Albarracín, Melek Gençoglu, Ece Yörenç.\n· Productora: Telemundo Studios, Luisa Ibáñez, Mariana Iskandariani, Joshua Mintz.",
-        "inicio": 1797573300.0,
-        "fin": 1797576000.0
+        "titulo": "Rosalinda T1 E32",
+        "descripcion": "· Rosalinda es una joven humilde que vive junto a su padre, su hermana y sus tres hermanos. Sin embargo, la vida de Rosalinda no es tán normal como parece, ya que en realidad la que considera su madre es su tía.\n· País: México\n· Dirección: Beatriz Sheridan.\n· Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti, Özgü Namal.\n· Productora: Televisa S.A. de C.V.",
+        "inicio": 1797572700.0,
+        "fin": 1797574500.0
       },
       {
-        "titulo": "Pasión Prohibida",
-        "descripcion": "· Bianca vive con resentimiento hacia su madre al creerla culpable de la muerte de su padre. Bianca se casa con Ariel, un viudo millonario que le gustaba a su madre por el dinero. La joven cree que es amor verdadero, pero todo cambia cuando conoce a Bruno.\n· País: Estados Unidos\n· Dirección: Ricardo Schwarz, Vicente Albarracín.\n· Reparto: Liannet Borrego, Rubén Morales, Carlos Fuentes, Miguel Ángel Tovar, Wdeth Gabriel, Alfonso Amaro.\n· Guion: Juan Camilo Ferrand, Vicente Albarracín, Melek Gençoglu, Ece Yörenç.\n· Productora: Telemundo Studios, Luisa Ibáñez, Mariana Iskandariani, Joshua Mintz.",
-        "inicio": 1797576000.0,
-        "fin": 1797580800.0
+        "titulo": "Rosalinda T1 E34",
+        "descripcion": "· Rosalinda es una joven humilde que vive junto a su padre, su hermana y sus tres hermanos. Sin embargo, la vida de Rosalinda no es tán normal como parece, ya que en realidad la que considera su madre es su tía.\n· País: México\n· Dirección: Beatriz Sheridan.\n· Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti.\n· Productora: Televisa S.A. de C.V.",
+        "inicio": 1797574500.0,
+        "fin": 1797578400.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
-        "inicio": 1797580800.0,
-        "fin": 1797583500.0
+        "titulo": "Rosalinda T1 E34",
+        "descripcion": "· Rosalinda es una joven humilde que vive junto a su padre, su hermana y sus tres hermanos. Sin embargo, la vida de Rosalinda no es tán normal como parece, ya que en realidad la que considera su madre es su tía.\n· País: México\n· Dirección: Beatriz Sheridan.\n· Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti.\n· Productora: Televisa S.A. de C.V.",
+        "inicio": 1797578400.0,
+        "fin": 1797581100.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
-        "inicio": 1797583500.0,
-        "fin": 1797587100.0
+        "titulo": "Bones T10 E9 · La mutilación del maestro manipulador",
+        "descripcion": "· El equipo investiga la muerte de un profesor de psicología cuyas partes de cuerpo fueron encontradas en contenedores por toda la ciudad.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
+        "inicio": 1797581100.0,
+        "fin": 1797584100.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
-        "inicio": 1797587100.0,
-        "fin": 1797590700.0
+        "titulo": "Bones T10 E10 · El 200 en la 10ª",
+        "descripcion": "· En el Hollywood de 1950, Brennan es un detective que tiene que luchar con el sexismo de la época y Booth es un ladrón conocido que ha sido incriminado por homicidio.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
+        "inicio": 1797584100.0,
+        "fin": 1797587400.0
       },
       {
-        "titulo": "Bones",
-        "descripcion": "· Las fuerzas de la ley recurren a la doctora para que les ayude en investigaciones sobre asesinatos.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, Michaela Conlin, T.J Thyne, Eric Millegan.\n· Productora: Far Field Productions, 20th Century Fox Television.",
-        "inicio": 1797590700.0,
-        "fin": 1797594300.0
+        "titulo": "Bones T10 E11 · La vidente en la sopa",
+        "descripcion": "· Avalon Harmonia presta su experiencia cuando encuentran los restos de un psíquico dentro de un árbol. Pero otra de sus visiones no le sientan demasiado bien a partes del equipo. Christine tiene un amigo invisible que preocupa a sus padres.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
+        "inicio": 1797587400.0,
+        "fin": 1797591000.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797594300.0,
-        "fin": 1797597000.0
+        "titulo": "Bones T10 E12 · La profesora en los libros",
+        "descripcion": "· Cuando una profesora importante es hallada muerta en una librería abandonada; los profesores y estudiantes de us colegio se convierten en sospechosos en el caso. Mientras tanto, el editor de Brennan la aconseja unirse a Twitter.\n· País: Estados Unidos\n· Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.\n· Productora: 20th Century Fox Television.",
+        "inicio": 1797591000.0,
+        "fin": 1797594600.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797597000.0,
-        "fin": 1797600600.0
+        "titulo": "9-1-1 T5 E6 · Trifulca en el pabellón",
+        "descripcion": "· En respuesta a un incendio en una prisión, Bobby y los 118 se encuentran atrapados en un motín mortal.\n· País: Estados Unidos\n· Dirección: Marcus Stokes, Ben Hernandez Bray, Marita Grabiak.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark Angela Bassett, Oliver Stark, Aisha Hinds, Rockmond Dunbar, Rebecca Klingler, Jon Curry, Chris Rickett, Connie Britton, D.K Greenley, Gregg Daniel, Isidoro Perez, Benjamin Daniel, Larry Brown, Ozy Reigns, Ray Stefanelli.\n· Guion: Andrew Meyers.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Kristen Reidel, Ryan Murphy, Tim Minear, Lyndsey Beaulieu.",
+        "inicio": 1797594600.0,
+        "fin": 1797597900.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797600600.0,
-        "fin": 1797604200.0
+        "titulo": "9-1-1 T5 E7 · Historias fantasmagóricas",
+        "descripcion": "· El 911 corre para rescatar a un hombre que afirma que fue robado, baleado y enterrado vivo. Hen recibe una visita del pasado. Athena y su familia están preocupados de que Harry todavía esté obsesionado por las visiones de Jeffrey.\n· País: Estados Unidos\n· Dirección: Kristin Windell, Marcus Stokes, Brenna Malloy, Ben Hernandez Bray.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark Angela Bassett, Aisha Hinds, Corinne Massiah, Philip Anthony-Rodriguez, Rockmond Dunbar, Sasha Roiz, Gilli Messer, Ashley Rideaux, Abby Brammell, Tracie Thoms, Mac Brandt, David DeLuise, Nicole Paggi, Oliver Stark, Marypat Farrell.\n· Guion: Stacey R Rose.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, 20th Television, Kristen Reidel, Reamworks, Hutton Tignini, Brad Falchuk Teley-Vision, Peter Krause.",
+        "inicio": 1797597900.0,
+        "fin": 1797601800.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797604200.0,
-        "fin": 1797606900.0
+        "titulo": "9-1-1 T5 E8 · Aislar o evacuar",
+        "descripcion": "· Bobby y el 911 corren para salvar vidas después de que una explosión sacudiera el hospital donde David está realizando una cirugía. Michael toma una decisión que cambia la vida.\n· País: Estados Unidos\n· Dirección: Ben Hernandez Bray, Marcus Stokes, Brenna Malloy, James Wong.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark Angela Bassett, Aisha Hinds, Valentina Garcia, Rockmond Dunbar, Ashlee Marie McLemore, La Monde Byrd, Dorian Harewood, Julie Zhan, Jaylen Moore, Christopher W Brantley, Lucian Perez, Vanessa Williams, Chiquita Fuller.\n· Guion: Taylor Wong.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Brad Falchuk, Brad Falchuk Teley-Vision, Lou Eyrich, Peter Krause.",
+        "inicio": 1797601800.0,
+        "fin": 1797605400.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797606900.0,
-        "fin": 1797609600.0
+        "titulo": "Chicago Fire T3 E10 · Navi-ñams",
+        "descripcion": "· Una casa en llamas lleva al escuadrón a la carrera para salvar a la pareja atrapada en el interior. Mientras tanto, el jefe Boden se prepara para iniciar su nueva familia, mientras que el hecho de pasar tanto tiempo juntos separa a Casey y Dawson.\n· País: Estados Unidos\n· Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.\n· Productora: Universal Television, Wolf Films.",
+        "inicio": 1797605400.0,
+        "fin": 1797608700.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797609600.0,
-        "fin": 1797613200.0
+        "titulo": "Chicago Fire T3 E11 · Que se muera",
+        "descripcion": "· La estación de bomberos recibe noticias inquietantes cuando dos de los suyos desaparecen, lo que incita a los miembros de la policía de Chicago a dirigir la búsqueda.\n· País: Estados Unidos\n· Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.\n· Productora: Universal Television, Wolf Films.",
+        "inicio": 1797608700.0,
+        "fin": 1797612000.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797613200.0,
-        "fin": 1797616800.0
+        "titulo": "Chicago Fire T3 E12 · El rey de la encerrona",
+        "descripcion": "· Severide y Dawson descubren pruebas sorprendentes en una unidad de almacenamiento que parecen estar relacionadas con el incendio que acabó con la vida de Shay.\n· País: Estados Unidos\n· Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.\n· Productora: Universal Television, Wolf Films.",
+        "inicio": 1797612000.0,
+        "fin": 1797615000.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797616800.0,
-        "fin": 1797619500.0
+        "titulo": "Gran hermano VIP: resumen diario T9 E19",
+        "descripcion": "· Resumen diario de los mejores momentos vividos por los habitantes del concurso. El desarrollo de las pruebas semanales, las discusiones, las sorpresas y todo cuanto acontezca en la casa.\n· País: España",
+        "inicio": 1797615000.0,
+        "fin": 1797615300.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797619500.0,
-        "fin": 1797622200.0
+        "titulo": "Gran hermano VIP: resumen diario T9 E20",
+        "descripcion": "· Resumen diario de los mejores momentos vividos por los habitantes del concurso. El desarrollo de las pruebas semanales, las discusiones, las sorpresas y todo cuanto acontezca en la casa.\n· País: España",
+        "inicio": 1797615300.0,
+        "fin": 1797617400.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797622200.0,
-        "fin": 1797625800.0
+        "titulo": "First dates T15 E31",
+        "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.\n· País: España",
+        "inicio": 1797617400.0,
+        "fin": 1797621600.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797625800.0,
-        "fin": 1797629400.0
+        "titulo": "First dates T15 E32",
+        "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.\n· País: España",
+        "inicio": 1797621600.0,
+        "fin": 1797626700.0
       },
       {
-        "titulo": "Chicago Fire",
-        "descripcion": "· Esta serie muestra el día a día de un grupo de bomberos y paramédicos de Chicago. El teniente Matthew Casey trata de afrontar el día a día con normalidad pero el estrés y el ajetreo de su trabajo y el riesgo diario le ponen constantemente a prueba.\n· País: Estados Unidos\n· Reparto: Taylor Kinney, Jesse Spencer, Eamonn Walker, Yuri Sardarov, Christian Stolte, Monica Raymund.\n· Productora: Wolf Films, Universal Television.",
-        "inicio": 1797629400.0,
-        "fin": 1797633000.0
+        "titulo": "Un mar de líos",
+        "descripcion": "· Una sofisticada y déspota millonaria cae por la borda de su yate. Un pescador compadecido la recoge, pero ella sufre amnesia.\n· País: Estados Unidos\n· Dirección: Dire Garry, Garry Marshall.\n· Reparto: Roddy McDowall, Frank Campanella, Frank Buxton, Edward Herrmann, Kurt Russell, Goldie Hawn, Katherine Helmond, Jared Rushton, Mike Hagerty, Jeffrey Wiseman, Brian Price, Jamie Wild, Henry Alan Miller.\n· Guion: Leslie Dixon.\n· Música: Alan Silvestri.\n· Producción: Alexandra Rose, Anthea Sylbert.\n· Productora: Star Partners Limited Partnership, Metro-Goldwyn-Mayer (MGM), Hawn / Sylbert Movie Company.",
+        "inicio": 1797626700.0,
+        "fin": 1797634200.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797633000.0,
-        "fin": 1797638400.0
-      },
-      {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797638400.0,
+        "titulo": "Cuando Harry encontró a Sally",
+        "descripcion": "· Los universitarios Harry y Sally se conocen cuando ella se ofrece a llevarlo en coche. Durante el viaje hablan sobre los hombres, las mujeres y la imposible amistad entre ellos y, aunque la charla deriva en discusión, entre ellos surge algo muy especial.\n· País: Estados Unidos\n· Dirección: Rob Reiner.\n· Reparto: Billy Crystal, Meg Ryan, Al Christy, Carrie Fisher, Peter Day, Bruno Kirby.\n· Guion: Nora Ephron.\n· Música: Marc Shaiman.\n· Producción: Rob Reiner, Andrew Scheinman.\n· Productora: Castle Rock Entertainment, Columbia Pictures Corporation, Nelson Entertainment.",
+        "inicio": 1797634200.0,
         "fin": 1797641100.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
+        "titulo": "9-1-1 T4 E14 · Supervivientes",
+        "descripcion": "· Tras el tiroteo, Athena y los del 118 están en alerta máxima cuando un francotirador está apuntando a los miembros de la LAFD. Mientras tanto, Maddie toma una decisión de vida.\n· País: Estados Unidos\n· Dirección: Robert M. Williams Jr..\n· Reparto: Angela Bassett, Gabrielle Walsh, Peter Krause, Megan West, Oliver Stark, Chris Wu, Chiquita Fuller, Aisha Hinds, Anirudh Pisharody, Rockmond Dunbar, Steve Monroe, Marsha Warfield, Cocoa Brown, Adriana Santos, Jennifer Love Hewitt, Terri Hoyos, Ronobir Lahiri.\n· Guion: Kristen Reidel, Stacey R Rose.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, Brad Falchuk, Brad Falchuk Teley-Vision, John J. Gray, Eryn Krueger Mekash, Ethan Wellin, Sara Stelwagen.",
         "inicio": 1797641100.0,
-        "fin": 1797643800.0
+        "fin": 1797645000.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797643800.0,
-        "fin": 1797646500.0
+        "titulo": "9-1-1 T4 E14 · Supervivientes",
+        "descripcion": "· Tras el tiroteo, Athena y los del 118 están en alerta máxima cuando un francotirador está apuntando a los miembros de la LAFD. Mientras tanto, Maddie toma una decisión de vida.\n· País: Estados Unidos\n· Dirección: Robert M. Williams Jr..\n· Reparto: Angela Bassett, Gabrielle Walsh, Peter Krause, Megan West, Oliver Stark, Chris Wu, Chiquita Fuller, Aisha Hinds, Anirudh Pisharody, Rockmond Dunbar, Steve Monroe, Marsha Warfield, Cocoa Brown, Adriana Santos, Jennifer Love Hewitt, Terri Hoyos, Ronobir Lahiri.\n· Guion: Kristen Reidel, Stacey R Rose.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Ryan Murphy Productions, 20th Century Fox Television, Brad Falchuk, Brad Falchuk Teley-Vision, John J. Gray, Eryn Krueger Mekash, Ethan Wellin, Sara Stelwagen.",
+        "inicio": 1797645000.0,
+        "fin": 1797645300.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797646500.0,
-        "fin": 1797649200.0
+        "titulo": "9-1-1 T5 E1 · Pánico",
+        "descripcion": "· Una serie de amenazas de 'ransomware' provoca una avalancha de emergencias para el 118, entre las que se incluyen un accidente de helicóptero de evacuación médica en un hospital y un fallo del sistema de la torre de control de tráfico aéreo.\n· País: Estados Unidos\n· Dirección: Bradley Buecker.\n· Reparto: Oliver Stark, Angela Bassett, Aline Elasmar, Jenn Liu, Peter Krause, Gabrielle Walsh.\n· Guion: Juan Carlos Coto, Tim Minear.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Kristen Reidel, Ryan Murphy, Peter Krause, Reamworks.",
+        "inicio": 1797645300.0,
+        "fin": 1797648000.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797649200.0,
-        "fin": 1797651900.0
+        "titulo": "9-1-1 T5 E2 · Tiempos de desesperación",
+        "descripcion": "· El 118 entra en acción cuando un apagón en toda la ciudad y una ola de calor récord provocan el caos en Los Ángeles. Mientras tanto, Chimney habla con Hen sobre la condición de Maddie y la peor pesadilla de Athena se hace realidad.\n· País: Estados Unidos\n· Dirección: Bradley Buecker.\n· Reparto: Angela Bassett, Noah Bean, Adela Tirado, Peter Krause, Gabrielle Walsh, Amber Friendly.\n· Guion: Tim Minear, Lyndsey Beaulieu, Andrew Meyers.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Robert M. Williams Jr., Hutton Tignini, Reamworks, Brad Falchuk Teley-Vision.",
+        "inicio": 1797648000.0,
+        "fin": 1797650700.0
       },
       {
-        "titulo": "9-1-1",
-        "descripcion": "· \"911\" es un nuevo drama procedimental que explora las vidas y carreras de los primeros en responder ante cualquier emergencia (policías, paramédicos, bomberos), personas que arriesgan sus vidas para salvar a otros.\n· País: Estados Unidos\n· Dirección: Rob Bowman, Bill Roe, April Mullen, Bradley Buecker, Gwyneth Horder-Payton, Barbara Brown.\n· Reparto: Jennifer Love Hewitt, Alex Solowitz, Chris Caravana, Angela Bassett, Marco Sanchez, Michael Bowen.\n· Guion: Tim Minear, John J. Gray, Aristotle Kousakis, Matthew Hodgson, Kristen Reidel, Zachary Reiter.\n· Música: Todd Haberman, Mac Quayle.\n· Productora: Reamworks, Ryan Murphy Television, Ryan Murphy Productions, 20th Century Fox Television, Robert M. Williams Jr., Lou Eyrich.",
-        "inicio": 1797651900.0,
-        "fin": 1797655800.0
+        "titulo": "9-1-1 T5 E3 · Medidas desesperadas",
+        "descripcion": "· Mientras el apagón en toda la ciudad continúa causando el caos en Los Ángeles, Athena corre para salvar a su familia de una tragedia.\n· País: Estados Unidos\n· Dirección: Ben Hernandez Bray.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Claudia Christian, Oliver Stark Angela Bassett, Anirudh Pisharody, Aisha Hinds, Keenan Crosland, Rockmond Dunbar, Declan Pratt, Demetris Hartman, Curtis Nelson II, Algerita Wynn, Carly Nykanen, Cassandra Ballard.\n· Guion: Kristen Reidel, Ryan Murphy, Brad Falchuk.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Bradley Buecker, Juan Carlos Coto.",
+        "inicio": 1797650700.0,
+        "fin": 1797653400.0
       },
       {
-        "titulo": "Taquilla Mediaset T13",
-        "descripcion": "· Agenda de Divinity que cuenta las citas en directo más apetecibles del momento, además de narrar las novedades de los artistas que los protagonizan.\n· País: España",
-        "inicio": 1797655800.0,
+        "titulo": "9-1-1 T5 E4 · Tan cerca y tan lejos",
+        "descripcion": "· Los miembros del 118 llegan a la escena después de que un camión se estrella contra un desfile de regreso a casa de la escuela secundaria.\n· País: Estados Unidos\n· Dirección: Brenna Malloy.\n· Reparto: Angela Bassett, Oliver Stark, Peter Krause, John Harlan Kim, Lauryn Kennedy Hardy, Vanessa Williams.\n· Guion: Brad Falchuk, Bob Goodman, Tim Minear, Ryan Murphy.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Juan Carlos Coto, Kristen Reidel, Lou Eyrich, Brad Falchuk Teley-Vision.",
+        "inicio": 1797653400.0,
         "fin": 1797656100.0
       },
       {
-        "titulo": "Conectamos empleo T1",
-        "descripcion": "· Programa sobre empleo y mercado laboral.\n· País: España",
+        "titulo": "9-1-1 T5 E5 · Presión social",
+        "descripcion": "· Los 118 se enfrentan a una incómoda llamada de rescate cuando un hombre se esfuerza demasiado y corre hacia una explosión en una comunidad de jubilados. Hen y Eddie, así como Buck y Ravi, tienen un comienzo difícil para sus nuevas asociaciones.\n· País: Estados Unidos\n· Dirección: Ben Hernandez Bray, Marita Grabiak, Brenna Malloy, Joaquin Sedillo, Marcus Stokes.\n· Reparto: Angela Bassett, Peter Krause, Oliver Stark Angela Bassett, Aisha Hinds, Jennifer Say Gan, James Handy, Rockmond Dunbar, Michael Ocampo, Kevin Sifuentes, Anne Gee Byrd, Catherine Bruhier, Jared Wernick, Grace Narducci, Greta Sesheta, Dennis Neal, Vanessa Williams, Ashwin Gore.\n· Guion: Nadia Abass-Madden.\n· Productora: 20th Century Fox Television, Ryan Murphy Productions, Ryan Murphy, Brad Falchuk Teley-Vision, Andrew Meyers, Peter Krause.",
         "inicio": 1797656100.0,
-        "fin": 1797657600.0
+        "fin": 1797658500.0
       },
       {
-        "titulo": "Veterinario en la ciudad T1",
-        "descripcion": "· Scott Miller es un carismático veterinario australiano que se acaba de mudar a la gran ciudad de Londres. La clínica de Scott es de todo menos aburrida, el ajetreo del día a día lo mantiene ocupado y las visitas están siempre llenas de sorpresas.\n· País: Australia y Reino Unido\n· Presenta: Scott Miller.\n· Dirección: Carol Hanlon, Stephen Rees.\n· Reparto: Scott Miller, Jamie Muffett.\n· Productora: WTFN Entertainment.",
-        "inicio": 1797657600.0,
+        "titulo": "Taquilla Mediaset T13 E49",
+        "descripcion": "· Agenda de Divinity que cuenta las citas en directo más apetecibles del momento.",
+        "inicio": 1797658500.0,
+        "fin": 1797658800.0
+      },
+      {
+        "titulo": "Conectamos empleo T1 E16",
+        "descripcion": "· Programa sobre empleo y mercado laboral.\n· País: España",
+        "inicio": 1797658800.0,
         "fin": 1797659700.0
       },
       {
@@ -25411,7 +25459,7 @@
         "fin": 1797427200.0
       },
       {
-        "titulo": "DIRECTO Miércoles 16 diciembre T2026 · Estadio 2.0",
+        "titulo": "Estadio 2.0 T2026 · Miércoles 16 diciembre",
         "descripcion": "· TDP reinventa uno de los clásicos de TVE. Este contenedor incluye resúmenes de los acontecimientos deportivos más relevantes de la semana, retransmisiones en directo o grabadas, y entrevistas. En este espacio tienen cabida todos los deportes.\n· País: España",
         "inicio": 1797427200.0,
         "fin": 1797429600.0
@@ -25483,7 +25531,7 @@
         "fin": 1797458100.0
       },
       {
-        "titulo": "Miércoles 16 diciembre T26/27 · Estudio Estadio Copa Del Rey",
+        "titulo": "DIRECTO Miércoles 16 diciembre T26/27 · Estudio Estadio Copa Del Rey",
         "descripcion": "· Un repaso a todo lo acontecido durante los encuentros de la Copa del Rey.\n· País: España",
         "inicio": 1797458100.0,
         "fin": 1797463800.0
@@ -25688,7 +25736,7 @@
       },
       {
         "titulo": "DIRECTO España - Bélgica T26/27 · Hockey Pro League F",
-        "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.",
+        "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.\n· País: España",
         "inicio": 1797526500.0,
         "fin": 1797532800.0
       },
@@ -25735,8 +25783,8 @@
         "fin": 1797535500.0
       },
       {
-        "titulo": "Hockey Pro League M T26/27 · España - Bélgica",
-        "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.",
+        "titulo": "España - Bélgica T26/27 · Hockey Pro League M",
+        "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.\n· País: España",
         "inicio": 1797535500.0,
         "fin": 1797541800.0
       },
@@ -25802,13 +25850,13 @@
       },
       {
         "titulo": "España - Bélgica T26/27 · Hockey Pro League F",
-        "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.",
+        "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.\n· País: España",
         "inicio": 1797561000.0,
         "fin": 1797565500.0
       },
       {
-        "titulo": "Hockey Pro League M T26/27 · España - Bélgica",
-        "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.",
+        "titulo": "España - Bélgica T26/27 · Hockey Pro League M",
+        "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.\n· País: España",
         "inicio": 1797565500.0,
         "fin": 1797570600.0
       },
@@ -26151,7 +26199,7 @@
         "fin": 1797483600.0
       },
       {
-        "titulo": "ZZ · Zona Zàping",
+        "titulo": "ZZ",
         "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1797483600.0,
         "fin": 1797483900.0
@@ -26259,7 +26307,7 @@
         "fin": 1797524700.0
       },
       {
-        "titulo": "ZZ · Zona Zàping",
+        "titulo": "ZZ",
         "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1797524700.0,
         "fin": 1797526800.0
@@ -26283,7 +26331,7 @@
         "fin": 1797537600.0
       },
       {
-        "titulo": "Noticies · E3",
+        "titulo": "E3 Noticies",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797537600.0,
         "fin": 1797539160.0
@@ -26349,7 +26397,7 @@
         "fin": 1797567780.0
       },
       {
-        "titulo": "Noticies · E3",
+        "titulo": "E3 Noticies",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797567780.0,
         "fin": 1797569400.0
@@ -26547,7 +26595,7 @@
         "fin": 1797653700.0
       },
       {
-        "titulo": "Noticies · E3",
+        "titulo": "E3 Noticies",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797653700.0,
         "fin": 1797655500.0
@@ -26589,7 +26637,7 @@
         "fin": 1797666300.0
       },
       {
-        "titulo": "Noticies · E3",
+        "titulo": "E3 Noticies",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797666300.0,
         "fin": 1797667980.0
@@ -26631,7 +26679,7 @@
         "fin": 1797685680.0
       },
       {
-        "titulo": "Noticies · E3",
+        "titulo": "E3 Noticies",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797685680.0,
         "fin": 1797687300.0
@@ -26763,7 +26811,7 @@
         "fin": 1797751800.0
       },
       {
-        "titulo": "Noticies · E3",
+        "titulo": "E3 Noticies",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797751800.0,
         "fin": 1797753600.0
@@ -28080,24 +28128,24 @@
         "titulo": "El programa de Ana Rosa T23 E77",
         "descripcion": "· Magacín matutino presentado por Ana Rosa Quintana, con colaboración de Joaquín Prat. Consta de diferentes secciones donde contertulianos hablan sobre temas de política, sociedad, corazón, y actualidad.\n· País: España",
         "inicio": 1797407940.0,
-        "fin": 1797418800.0
+        "fin": 1797418860.0
       },
       {
         "titulo": "El tiempo justo T3 E37",
         "descripcion": "· Magacín presentado por Joaquín Prat que desarrolla cada noticia en tres fases.\n· País: España",
-        "inicio": 1797418800.0,
+        "inicio": 1797418860.0,
         "fin": 1797425100.0
       },
       {
         "titulo": "Vamos a ver T6 E76",
         "descripcion": "· Patricia Pardo presenta 'Vamos a ver', un magazine de actualidad que centra su atención en los grandes temas de interés social y en la última hora del mundo del corazón, con entrevistas, reportajes de investigación y conexiones en directo.\n· País: España",
         "inicio": 1797425100.0,
-        "fin": 1797429600.0
+        "fin": 1797429360.0
       },
       {
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
-        "inicio": 1797429600.0,
+        "inicio": 1797429360.0,
         "fin": 1797431400.0
       },
       {
@@ -28374,30 +28422,30 @@
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1797602400.0,
-        "fin": 1797604200.0
+        "fin": 1797604500.0
       },
       {
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
-        "inicio": 1797604200.0,
-        "fin": 1797604800.0
+        "inicio": 1797604500.0,
+        "fin": 1797605100.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797604800.0,
-        "fin": 1797605400.0
+        "inicio": 1797605100.0,
+        "fin": 1797605700.0
       },
       {
-        "titulo": "La tarde se mueve T1",
-        "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España\n· Presenta: Ion Aramendi.",
-        "inicio": 1797605400.0,
-        "fin": 1797612900.0
+        "titulo": "La tarde se mueve T1 E52",
+        "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España",
+        "inicio": 1797605700.0,
+        "fin": 1797613200.0
       },
       {
-        "titulo": "El Diario de Jorge",
-        "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.\n· País: España\n· Presenta: Jorge Javier Vázquez.",
-        "inicio": 1797612900.0,
+        "titulo": "El Diario de Jorge T7 E51",
+        "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.\n· País: España",
+        "inicio": 1797613200.0,
         "fin": 1797616800.0
       },
       {
@@ -28422,12 +28470,12 @@
         "titulo": "El Desmarque Telecinco Noche",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Matías Prats (hijo).",
         "inicio": 1797625800.0,
-        "fin": 1797626400.0
+        "fin": 1797626100.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797626400.0,
+        "inicio": 1797626100.0,
         "fin": 1797627000.0
       },
       {
@@ -28452,18 +28500,18 @@
         "titulo": "El rey del mando",
         "descripcion": "· Programa de zapping.\n· País: España",
         "inicio": 1797643500.0,
-        "fin": 1797644700.0
+        "fin": 1797644400.0
       },
       {
         "titulo": "Love Shopping TV",
         "descripcion": "· Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.\n· País: España",
-        "inicio": 1797644700.0,
-        "fin": 1797646500.0
+        "inicio": 1797644400.0,
+        "fin": 1797646200.0
       },
       {
         "titulo": "Love Shopping TV",
         "descripcion": "· Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.\n· País: España",
-        "inicio": 1797646500.0,
+        "inicio": 1797646200.0,
         "fin": 1797648300.0
       },
       {
@@ -28985,87 +29033,93 @@
     ],
     "37 · Veo7": [
       {
+        "titulo": "Caso abierto T2 E20 · Kennsington",
+        "descripcion": "· Un presidiario hace saber a la detective Lilly Rush que uno de sus compañeros está involucrado en un asesinato.\n· País: Estados Unidos\n· Dirección: Bill Eagles.\n· Reparto: Alex Sol, Marin Van Vleck, Whitney Leigh, Zack DiLiberto, John Colton, Dawn Cody, Daniel Travis, Stacy Solodkin, Jeremy Ratchford, Kathryn Morris, John Finn, Thom Barry, Danny Pino.\n· Guion: Sean Whitesell.\n· Productora: Jonathan Littman, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
+        "inicio": 1797398760.0,
+        "fin": 1797401340.0
+      },
+      {
         "titulo": "Caso abierto T2 E21 · Criaturas de la noche",
         "descripcion": "· Los agentes investigan un crimen cometido en Philadelphia en el verano de 1977: un portero fue encontrado estrangulado en una estación de metro con el uniforme puesto.\n· País: Estados Unidos\n· Dirección: Alex Zakrzewski.\n· Reparto: Jeff Doucette, Gary wayne Hoffman, Kat Sawyer, James Howell, Christina Cabot, William Morgan Sheppard, David Bowe, Alex Ball, Jeremy Ratchford, Kathryn Morris, John Finn, Thom Barry, Danny Pino.\n· Guion: Tyler Bensinger.\n· Productora: Perry Husman, Meredith Stiehm, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
-        "inicio": 1797399900.0,
-        "fin": 1797402600.0
+        "inicio": 1797401340.0,
+        "fin": 1797403740.0
       },
       {
         "titulo": "Sin rastro T3 E4 · Arriba y abajo",
         "descripcion": "· Una niñera y los niños que cuidaba desaparecen tras haber sido despedida, el equipo deberá investigarlo.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1797402600.0,
-        "fin": 1797405300.0
+        "inicio": 1797403740.0,
+        "fin": 1797406200.0
       },
       {
         "titulo": "Sin rastro T3 E5 · La Diosa Americano",
         "descripcion": "· La ganadora de un concurso televisivo en el que se sortea una cirujía plástica desaparece durante un anuncio publicitario.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1797405300.0,
-        "fin": 1797408000.0
+        "inicio": 1797406200.0,
+        "fin": 1797409080.0
       },
       {
         "titulo": "The Closer T2 E4 · Regusto",
         "descripcion": "· Brenda y el PHD investigan un caso cuando una mujer aparece asesinada en la trastienda de un restaurante de Los Ángeles.\n· País: Estados Unidos\n· Dirección: Arvin Brown.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Paolo Seganti, Robert Gossett, G.W. Bailey, Julie Wagner, Kate Fuglei, Corey Reynolds, Paul Duke, Phillip P Keene, François Giroday, James Avery, John Billingsley, Douglas Sills.\n· Guion: Steven Kane.\n· Productora: Michael M. Robin, James Duff, Andrew J Sacks, Michael Weiss, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1797408000.0,
-        "fin": 1797410700.0
+        "inicio": 1797409080.0,
+        "fin": 1797411720.0
       },
       {
         "titulo": "The Closer T2 E5 · Proteger y servir",
         "descripcion": "· Una mujer aparece muerta en el garaje de Provenza. Esto complica las cosas a Brenda, que se encuentra en plena investigación.\n· País: Estados Unidos\n· Dirección: Elodie Keene.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Phillip P Keene, Robert Gossett, G.W. Bailey, Robert Michael Lee, Ken Davitian, Corey Reynolds, Conan McCarty, Jeff Kober, Tony Todd, Daniel Roebuck, Steven Flynn, Sarah Zimmerman.\n· Guion: Adam Belanoff.\n· Productora: James Duff, Andrew J Sacks, Michael Weiss, Michael M. Robin, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1797410700.0,
-        "fin": 1797413400.0
+        "inicio": 1797411720.0,
+        "fin": 1797414660.0
       },
       {
         "titulo": "Caso abierto T3 E7 · Nueva empresa",
         "descripcion": "· Lilly Rush y su equipo reabren un caso de 1999 en el que una joven mujer, que tenía muy buena salud y nunca había enfermado, murió de un ataque cardíaco.\n· País: Estados Unidos\n· Dirección: James Whitmore Jr..\n· Reparto: Qumaru Nisa, Zach Mills, Lori Lively, Deborah Van Valkenburgh, Amir Talai, Nicholas Brown, Nicholas Braun, Colleen Foy, Sarah Jane Morris, Jeremy Ratchford, Kathryn Morris, John Finn, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Karin Lewicki, Meredith Stiehm.\n· Productora: Catherine Butterfield, Joe Dishner, Emily Fox, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
-        "inicio": 1797413400.0,
-        "fin": 1797416100.0
+        "inicio": 1797414660.0,
+        "fin": 1797417360.0
       },
       {
         "titulo": "Caso abierto T3 E8 · Honor",
         "descripcion": "· Lilly reinvestiga un caso de 1972, en el que un veterano de guerra fue tiroteado.\n· País: Estados Unidos\n· Dirección: Paris Barclay.\n· Reparto: Whitney Allen, Christian Gill, Sara Van Horn, Christopher Hoffman, John J Dalesandro, Catheryn Brockett, Nicholas Brown, Nicholas Braun, Colleen Foy, John Allsopp, William R. Moses, Jeremy Ratchford, Kathryn Morris, John Finn, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Craig Turk.\n· Productora: Veena Sud, Perry Husman, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
-        "inicio": 1797416100.0,
-        "fin": 1797418800.0
+        "inicio": 1797417360.0,
+        "fin": 1797420420.0
       },
       {
         "titulo": "Ley y orden: unidad de víctimas especiales T15 E12 · Colapso en Jersey",
         "descripcion": "· La violación de una adolescente lleva a la Unidad a una investigación del FBI entre estados sobre tráfico de mujeres con fines sexuales. Todo apunta al dueño de un club (Chaz Palminteri) muy interesado en que la Unidad quede fuera del caso.\n· País: Estados Unidos\n· Dirección: Jonathan Herron.\n· Reparto: Mariska Hargitay, Dann Florek, Richard Belzer, Kelli Giddish, B.D. Wong, Tamara Tunie, Danny Pino, Ice-T, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
-        "inicio": 1797418800.0,
-        "fin": 1797421500.0
+        "inicio": 1797420420.0,
+        "fin": 1797423060.0
       },
       {
         "titulo": "Ley y orden: unidad de víctimas especiales T15 E13 · El clímax de la traición",
         "descripcion": "· Los padres de una chica de 16 años denuncian que ha sido secuestrada. Su novio es un estudiante becado y sus padres aseguran que no se mete en líos, pero Amaro sospecha que está metido en algo peligroso.\n· País: Estados Unidos\n· Dirección: Holly Dale.\n· Reparto: Mariska Hargitay, Dann Florek, Richard Belzer, Kelli Giddish, B.D. Wong, Tamara Tunie, Danny Pino, Ice-T, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
-        "inicio": 1797421500.0,
-        "fin": 1797424200.0
+        "inicio": 1797423060.0,
+        "fin": 1797425940.0
       },
       {
         "titulo": "Ley y orden: unidad de víctimas especiales T15 E14 · Niños del infortunio",
         "descripcion": "· Tom Moore descubre que su hijo ha desaparecido. La búsqueda es desesperada, ya que el chico es diabético y necesita insulina. Pero todo se complica cuando se le ve con una pareja conflictiva (Rosanna Arquette y Mark Boone Junior).\n· País: Estados Unidos\n· Dirección: Laura Belsey.\n· Reparto: Mariska Hargitay, Dann Florek, Richard Belzer, Kelli Giddish, B.D. Wong, Tamara Tunie, Danny Pino, Ice-T, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
-        "inicio": 1797424200.0,
-        "fin": 1797426900.0
+        "inicio": 1797425940.0,
+        "fin": 1797428580.0
       },
       {
         "titulo": "The Closer T2 E14 · Sirviendo al Rey (1ª Parte)",
         "descripcion": "· Brenda se une a su antiguo mentor de la CIA para liderar una investigación secreta sobre el asesinato de un tránsfugo.\n· País: Estados Unidos\n· Dirección: Arvin Brown.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, Gina Ravera, G.W. Bailey, Dmitri S Boudrine, Lisa Picotte, Corey Reynolds, Joy Jorgensen, Eli Danker, Navid Negahban, Anne Bedian, Brady Smith, James Carpinello.\n· Guion: Hunt Baldwin, John Coveny.\n· Productora: Michael Weiss, Sheelin Choksey, Adam Belanoff, Michael M. Robin, Andrew J Sacks, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1797426900.0,
-        "fin": 1797429900.0
+        "inicio": 1797428580.0,
+        "fin": 1797431400.0
       },
       {
         "titulo": "The Closer T2 E15 · Sirviendo al Rey (2ª parte)",
         "descripcion": "· Brenda se une a su antiguo mentor de la CIA para liderar una investigación secreta sobre el asesinato de un tránsfugo.\n· País: Estados Unidos\n· Dirección: Arvin Brown, Kevin Bacon.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, Corey Reynolds, Navid Negahban, Anne Bedian, Brady Smith, Gina Ravera, Eli Danker, Paul Schulze, Debra Mooney, James Carpinello, William Daniels, Joy Jorgensen.\n· Guion: Hunt Baldwin, Mike Berchem, James Duff, John Coveny.\n· Productora: Michael Weiss, Greer Shephard, Adam Belanoff, Michael M. Robin, Andrew J Sacks, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1797429900.0,
-        "fin": 1797433200.0
+        "inicio": 1797431400.0,
+        "fin": 1797434700.0
       },
       {
         "titulo": "Rizzoli & Isles T4 E10 · Construido para correr",
         "descripcion": "· Los agentes investigan un asesinato cometido durante una carrera de aficionados. Jane sospecha que el motivo del crimen puede ser un intento de encubrir una trama relacionada con el tráfico de drogas.\n· País: Estados Unidos\n· Reparto: Lorraine Bracco, Sasha Alexander, Jordan Bridges, Angie Harmon.\n· Productora: Ostar Productions.",
-        "inicio": 1797433200.0,
-        "fin": 1797436800.0
+        "inicio": 1797434700.0,
+        "fin": 1797437160.0
       },
       {
         "titulo": "Rizzoli & Isles T4 E11 · Juez, jurado y verdugo",
         "descripcion": "· Un asesor legal muere de forma trágica durante una competición. Entre tanto, Jane empieza a sospechar que Angela tiene problemas económicos, que oculta detrás de su negocio vendiendo brownies.\n· País: Estados Unidos\n· Reparto: Lorraine Bracco, Sasha Alexander, Jordan Bridges, Angie Harmon.\n· Productora: Ostar Productions.",
-        "inicio": 1797436800.0,
+        "inicio": 1797437160.0,
         "fin": 1797440400.0
       },
       {
@@ -29078,84 +29132,90 @@
         "titulo": "Lucifer T1 E6 · El hijo predilecto",
         "descripcion": "· Durante una investigación criminal, Lucifer abandona a Chloe en una banda motera radical. Entonces, Lucifer pide volver al caso cuando descubre que le han robado algo muy personal.\n· País: Estados Unidos\n· Dirección: David Paymer.\n· Reparto: Nelson Wong, Teach Grant, Tom Sizemore, Craig Gellis, Sean Tyson, Tina Pham, Emily Maddison, Andrew Beha, Rachael Harris, Lee Shan Gibson, Kelvin Lum, John Specogna, Lauren German, Kevin Alejandro, Tom Ellis, Scarlett Estevez, D.B. Woodside, Lesley-Ann Brandt.\n· Guion: Chris Rafferty, Jason Ning.\n· Productora: Jerry Bruckheimer Television, Alex Katsnelson, Joe Henderson, Nathan Hope, Mike Azzolino, Jerry Bruckheimer, Warner Bros. Television, Vertigo Inc, Len Wiseman, Laurence Walsh, Jonathan Littman, Erik Holmberg, DC Entertainment, Aggressive Mediocrity.",
         "inicio": 1797443100.0,
-        "fin": 1797445800.0
+        "fin": 1797446100.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T3 E6 · Verdes praderas",
         "descripcion": "· Cuando el testigo clave de Erin está a punto de ser asesinado, la hija de Frank insta a Danny a aplicar medidas de protección para mantenerle a salvo. Mientras tanto, Jamie y Vinny arruinan una operación de drogas.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Guion: Mitchell Burgess, Robin Green.",
-        "inicio": 1797445800.0,
-        "fin": 1797448800.0
+        "inicio": 1797446100.0,
+        "fin": 1797449040.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T3 E5 · Riesgo y recompensa",
         "descripcion": "· Después de que Frank premiara a un detective por su trabajo encubierto de la policía de Nueva York en Malasia, el detective es tomado como rehén.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Guion: Mitchell Burgess, Robin Green.",
-        "inicio": 1797448800.0,
-        "fin": 1797451800.0
+        "inicio": 1797449040.0,
+        "fin": 1797451980.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T3 E7 · Pesadillas",
         "descripcion": "· Cuando un atacante vestido como el Barón Samedi (el 'espíritu de la muerte') apuñala a otro hombre en Halloween, Danny se introduce en el misterioso y enigmático mundo del vudú. Mientras tanto, Garrett habla con Frank acerca de un oscuro secreto.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Guion: Mitchell Burgess, Robin Green.",
-        "inicio": 1797451800.0,
+        "inicio": 1797451980.0,
         "fin": 1797454800.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T3 E8 · Educación superior",
         "descripcion": "· Danny llega a un campus universitario para encontrar el cuerpo de un estudiante asesinado, del que se pensó que traficaba con drogas.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Guion: Mitchell Burgess, Robin Green.",
         "inicio": 1797454800.0,
-        "fin": 1797457800.0
+        "fin": 1797457440.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T3 E10 · Padres e hijos",
         "descripcion": "· Cuando dos automovilistas mueren a manos de un francotirador, Danny y Kate reciben el caso y comienzan a investigan al responsable, un posible asesino en serie con perfil de ecologista radical.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Guion: Mitchell Burgess, Robin Green.",
-        "inicio": 1797457800.0,
-        "fin": 1797460800.0
+        "inicio": 1797457440.0,
+        "fin": 1797459900.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T2 E18 · Sin hacer preguntas",
         "descripcion": "· Un programa de entrega de armas tiene una regla de no hacer preguntas, pero una de ellas está relacionada con un robo.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1797460800.0,
-        "fin": 1797463800.0
+        "inicio": 1797459900.0,
+        "fin": 1797462660.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T2 E19 · Un héroe de pega",
         "descripcion": "· Un chico de 12 años insiste a Danny en investigar el suicidio de su padre.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1797463800.0,
-        "fin": 1797466500.0
+        "inicio": 1797462660.0,
+        "fin": 1797465300.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T2 E20 · Chicas trabajadoras",
         "descripcion": "· Danny y Jackie descubren una filtración en el departamento cuando un testigo protegido es atacado.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1797466500.0,
-        "fin": 1797469200.0
+        "inicio": 1797465300.0,
+        "fin": 1797467880.0
       },
       {
         "titulo": "Sin rastro T3 E4 · Arriba y abajo",
         "descripcion": "· Una niñera y los niños que cuidaba desaparecen tras haber sido despedida, el equipo deberá investigarlo.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1797469200.0,
-        "fin": 1797471900.0
+        "inicio": 1797467880.0,
+        "fin": 1797470580.0
       },
       {
         "titulo": "Sin rastro T3 E5 · La Diosa Americano",
         "descripcion": "· La ganadora de un concurso televisivo en el que se sortea una cirujía plástica desaparece durante un anuncio publicitario.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1797471900.0,
-        "fin": 1797474600.0
+        "inicio": 1797470580.0,
+        "fin": 1797473400.0
+      },
+      {
+        "titulo": "Sin rastro T1 E20 · No más",
+        "descripcion": "· El equipo se ve entre las cuerdas cuando se tienen que enfrentar con un caso del mundo del boxeo.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Poppy Montgomery, Enrique Murciano.\n· Productora: Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
+        "inicio": 1797473400.0,
+        "fin": 1797476160.0
       },
       {
         "titulo": "Profilage: Perfiles criminales T5 E4 · La lista",
         "descripcion": "· Un estudiante dispara, durante más de una hora, contra sus compañeros de clase mientras filma la masacre con su móvil.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Beaubourg Audiovisuel, Radio Télévision Belge Francophone (RTBF), Be Films.",
-        "inicio": 1797474600.0,
-        "fin": 1797477600.0
+        "inicio": 1797476160.0,
+        "fin": 1797479160.0
       },
       {
         "titulo": "Profilage: Perfiles criminales T5 E5 · Tormenta (I)",
         "descripcion": "· Mientras Chloe se reúne con su antiguo profesor en una conferencia sobre criminología, Rocher investiga el caso de una joven canguro asesinada a golpes.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Beaubourg Audiovisuel, Radio Télévision Belge Francophone (RTBF), Be Films.",
-        "inicio": 1797477600.0,
-        "fin": 1797480900.0
+        "inicio": 1797479160.0,
+        "fin": 1797482220.0
       },
       {
         "titulo": "Profilage: Perfiles criminales T5 E6 · Tormenta (II)",
         "descripcion": "· Adele ayuda a los agentes a resolver el caso del asesinato de los criminólogos en una conferencia, crímenes de los que se culpa a Chloe.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Beaubourg Audiovisuel, Radio Télévision Belge Francophone (RTBF), Be Films.",
-        "inicio": 1797480900.0,
+        "inicio": 1797482220.0,
         "fin": 1797483600.0
       },
       {
