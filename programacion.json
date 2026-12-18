@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797531877.486231,
+  "actualizado": 1797553622.508975,
   "canales": {
     "21 · La 1": [
       {
@@ -18,42 +18,42 @@
         "titulo": "Telediario 1",
         "descripcion": "· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.\n· País: España\n· Presenta: Alejandra Herranz.\n· Productora: Televisión Española (TVE).",
         "inicio": 1797515700.0,
-        "fin": 1797517800.0
+        "fin": 1797517860.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1797517800.0,
-        "fin": 1797518100.0
+        "inicio": 1797517860.0,
+        "fin": 1797518160.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Información sobre la previsión meteorológica de TVE.\n· País: España\n· Productora: Televisión Española (TVE).",
-        "inicio": 1797518100.0,
-        "fin": 1797518400.0
+        "inicio": 1797518160.0,
+        "fin": 1797518340.0
       },
       {
         "titulo": "Informativo territorial 2",
         "descripcion": "· Espacio de emisión del informativo de cada centro territorial de TVE.\n· País: España",
-        "inicio": 1797518400.0,
-        "fin": 1797519000.0
+        "inicio": 1797518340.0,
+        "fin": 1797518940.0
       },
       {
         "titulo": "Directo al grano T3 E249",
         "descripcion": "· Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.\n· País: España",
-        "inicio": 1797519000.0,
-        "fin": 1797526200.0
+        "inicio": 1797518940.0,
+        "fin": 1797526800.0
       },
       {
         "titulo": "Valle Salvaje T4 E127",
         "descripcion": "· Mauricio se enfrenta a José Luis para defender a Rosalía.\n· País: España\n· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.\n· Productora: Bambú Producciones.",
-        "inicio": 1797526200.0,
-        "fin": 1797529200.0
+        "inicio": 1797526800.0,
+        "fin": 1797529740.0
       },
       {
         "titulo": "La Promesa T1 E971",
         "descripcion": "· Alonso explica a Curro que si Ángela no lo ha visitado es porque Leocadia y él pensaron que lo mejor era comprobar su estado antes. Curro jura su inocencia y confiesa que se hirió la cabeza tras la visita de Lorenzo, que lo angustió aposta.\n· País: España",
-        "inicio": 1797529200.0,
+        "inicio": 1797529740.0,
         "fin": 1797533100.0
       },
       {
@@ -860,30 +860,30 @@
         "titulo": "El cazador T8 E168",
         "descripcion": "· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.\n· País: España\n· Presenta: Rodrigo Vázquez.\n· Productora: Mediacrest, Radio Televisión Española (RTVE).",
         "inicio": 1797514500.0,
-        "fin": 1797518100.0
+        "fin": 1797518160.0
       },
       {
         "titulo": "Saber y ganar T30 E685",
         "descripcion": "· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental.\n· País: España",
-        "inicio": 1797518100.0,
-        "fin": 1797521100.0
+        "inicio": 1797518160.0,
+        "fin": 1797521340.0
       },
       {
         "titulo": "Planeta helado II: Océanos helados",
         "descripcion": "· En la parte superior de nuestro planeta se encuentra el océano Ártico, un mundo de hielo y agua que cambia constantemente. También es el hogar de animales únicos como los osos polares, las focas arpa y las ballenas de Groenlandia.\n· País: Reino Unido\n· Presenta: David Attenborough.\n· Producción: Elizabeth White.",
-        "inicio": 1797521100.0,
-        "fin": 1797524400.0
+        "inicio": 1797521340.0,
+        "fin": 1797524640.0
       },
       {
         "titulo": "Asesinos salvajes E3",
         "descripcion": "· Fuera de la vista, pero nunca fuera de la mente, estos letales y sigilosos depredadores son maestros del escondite, pero una vez que te encuentran, hay una alta probabilidad de que estés muerto. Leopardos, guepardos, zorros, mantis religiosas.\n· País: Estados Unidos\n· Dirección: Paul Dean.",
-        "inicio": 1797524400.0,
-        "fin": 1797526200.0
+        "inicio": 1797524640.0,
+        "fin": 1797526320.0
       },
       {
         "titulo": "Malas lenguas T3 E523",
         "descripcion": "· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.\n· País: España",
-        "inicio": 1797526200.0,
+        "inicio": 1797526320.0,
         "fin": 1797533400.0
       },
       {
@@ -3144,246 +3144,264 @@
         "titulo": "La Renaixença - El diapasó",
         "descripcion": "· Els guionistes d'aquest programa dediquem un munt d'hores a buscar informació dels objectes, i de vegades ens passa que al programa es parla de tot, menys del que hem trobat. Però mentre faci riure i ens paguin, a nosaltres ja ens va bé. Parlem, doncs, del diapasó. Ens visita en Jordi San Andrés, un jove enginyer de Fórmula 1 que ha arribat a treballar amb aquell pilot que té el cap tan gros, l'Alonso. Pel que fa al gos, el portem a la guerra més curta de la història. Mitja horeta = cinc-cents morts. Gens malament.",
         "inicio": 1797544762.0,
-        "fin": 1797559446.0
+        "fin": 1797559475.0
       },
       {
         "titulo": "Pel·lícula - Un per a tots",
         "descripcion": "· UN PER A TOTS Productora: Inicia Films, Fasten Films, A Contracorriente Films, Bolo Audiovisual i Uno para todos AIE i Amalur AIE, 2020 Direcció: David Ilundain Guionistes: Coral Cruz i Valentina Viso Directora de fotografia: Bet Rourich Intèrprets: David Verdaguer (Áleix), Patricia López (Ana), Ana Labordeta (Carmen), Clara Segura (Clara) i Betsy Túrnez (Marta) Un professor interí assumeix la tasca de tutor de sisè de primària en un poble desconegut per a ell. Quan descobreix que ha d'integrar un alumne malalt a l'aula, es troba amb un problema més gran: cap dels seus companys no vol que torni a classe.",
-        "inicio": 1797559446.0,
-        "fin": 1797562567.0
+        "inicio": 1797559475.0,
+        "fin": 1797562595.0
       },
       {
         "titulo": "Els habitants de la fi del món - Sri Lanka",
         "descripcion": "· En Ben Fogle es dirigeix a la joia de l'oceà Índic, Sri Lanka, per conviure amb en Naveen i l'Anke, que han instal·lat la seva llar a les terres altes del país. Allà, descobrirà per què van canviar una de les ciutats del món per una existència autosuficient a quilòmetres de la civilització. Aprendrà els problemes que van tenir per establir-se a la seva nova vida, i veurà si volen trencar del tot els seus vincles amb el món exterior per apropar-se més a la natura. Els amfitrions d'en Ben s'han establert a les silencioses ruïnes d'una plantació de te. Les cabines de vidre, que són del tot autosuficients, ofereixen als viatgers que \"s'allunyen del circuit turístic\" un lloc únic per dormir. En Ben hi arregla una canonada trencada, construeix parets amb fems de vaca, baixa a la ciutat a carregar provisions i s'uneix a una petita empresa que sustenta la comunitat local. També descobreix que, tot i els anys complicats, els seus amfitrions ara aprofiten aquest nou equilibri entre la vida laboral i la vida personal que els aporta calma i satisfacció.",
-        "inicio": 1797562567.0,
-        "fin": 1797568080.0
+        "inicio": 1797562595.0,
+        "fin": 1797568108.0
       },
       {
         "titulo": "La Renaixença - El diccionari",
         "descripcion": "· Imagineu-vos una conversa entre Antoni Maria Alcover i Pompeu Fabra mirant-nos des del més enllà. Deuen estar enfadats o contents de com mantenim el seu llegat amb la llengua? Bé, millor no saber-ho. Dediquem aquest capítol de \"La Renaixença\" al diccionari, que van començar els sumeris fa més de 4.000 anys. La cantant aranesa Alidé Sans passa pel nostre escó, posa a prova en Peyu i puja al nostre escenari per cantar-nos \"A la ruaa de Rore\". A \"Històries per passejar el gos.",
-        "inicio": 1797568080.0,
-        "fin": 1797568771.0
+        "inicio": 1797568108.0,
+        "fin": 1797568800.0
       },
       {
         "titulo": "Gran! - \"Club de lluita\"",
         "descripcion": "· Poques obres capten millor \"el signe dels temps\" que el debut literari de Chuck Palahniuk, \"Club de lluita\". L'any 1996, l'escriptor nord-americà es va presentar en societat amb una crítica ferotge al capitalisme, la radicalització ideològica i el consumisme. Carregada de ràbia i desencant, la novel·la va gaudir d'una visceral i polèmica adaptació cinematogràfica signada pel prestigiós cineasta David Fincher i amb els actors Brad Pitt, Edward Norton i Helena Bonham Carter.",
-        "inicio": 1797568771.0,
-        "fin": 1797569063.0
+        "inicio": 1797568800.0,
+        "fin": 1797569091.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1797569063.0,
-        "fin": 1797570600.0
+        "inicio": 1797569091.0,
+        "fin": 1797570000.0
+      },
+      {
+        "titulo": "Videoclips - Alidé Sans - Passat deman",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1797570000.0,
+        "fin": 1797570361.0
+      },
+      {
+        "titulo": "Videoclips - Arc de Triomf - Pols Estel·lar",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1797570361.0,
+        "fin": 1797570562.0
       },
       {
         "titulo": "Gran! - Manel: \"Els millors professors europeus\"",
         "descripcion": "· El 2008 el grup Manel va publicar el seu primer àlbum, \"Els millors professors europeus\". Premi Enderrock al millor disc de l'any i millor disc espanyol del 2008 segons Rockdelux, l'àlbum va marcar la diferència amb la resta d'escena musical catalana de l'època, que va recuperar l'esperit de clàssics com Sisa o Pau Riba i que va afegir-hi sonoritats poc habituals, com la de l'ukelele, a banda d'unes lletres emotives i molt treballades.",
-        "inicio": 1797570600.0,
-        "fin": 1797571080.0
+        "inicio": 1797570562.0,
+        "fin": 1797571025.0
       },
       {
-        "titulo": "Quèquicom",
-        "descripcion": "· Sense detalls...",
-        "inicio": 1797571080.0,
-        "fin": 1797574920.0
+        "titulo": "Quèquicom - Tres cares del carboni",
+        "descripcion": "· Què tenen en comú el carbó de cremar, un casc de motorista i un diamant? Són tres cares del carboni, un element químic amb propietats extraordinàriament diferents segons com s'organitza.",
+        "inicio": 1797571025.0,
+        "fin": 1797572957.0
+      },
+      {
+        "titulo": "Quèquicom - Torna la tuberculosi?",
+        "descripcion": "· La tuberculosi no és una malaltia del passat. Encara avui, és una de les malalties més infeccioses del món. Cada any s'infecten 100 milions de persones de tuberculosi a tot el planeta. I al barri del Raval de Barcelona la prevalença és altíssima. A Badalona s'està desenvolupant la primera vacuna terapèutica contra aquesta malaltia. L'ha concebut el Dr. Pere-Joan Cardona.",
+        "inicio": 1797572957.0,
+        "fin": 1797574806.0
       },
       {
         "titulo": "El Foraster - La Torre de l'Espanyol",
         "descripcion": "· Aquesta setmana el foraster passa 48 hores a la Torre de l'Espanyol (684 habitants), un poble de la Ribera d'Ebre rodejat d'arbres fruiters, però on els més joves només pensen a plantar un pi al mig de la plaça. És un ritual únic, colossal, amb la participació de tots els veïns. Hi pugen com a nens i baixen fets uns homes. A la Torre de l'Espanyol, el foraster recollirà les primeres cireres de la temporada i descobrirà que els Manel tenen imitadors a l'estranger, que les dones poden ser préssecs o nectarines i que els homes més enamorats fan regals inimaginables a la seva estimada. La Torre de l'Espanyol, un poble amb només un aficionat de l'espanyol.",
-        "inicio": 1797574920.0,
-        "fin": 1797577800.0
+        "inicio": 1797574806.0,
+        "fin": 1797577707.0
       },
       {
         "titulo": "Katalonski - Amsterdam",
         "descripcion": "· El Halldor anirà a Amsterdam per conèixer una família que viu en un vaixell, la d'Hugo Niesing, l'home que tot ho fa sostenible; seguirà a l'aigua remant amb Vir Mellado, que li presentarà la seva família nòmada, nombrosa i molt trapella; jugarà al billar a casa de Joris van Santen, tot un bon partit: té el millor pis d'estudiants que es coneix, té una banda de rock que sona de meravella i, a més, és jove, guapo i vol ser president d'Holanda; la seva mare, professora de català, el deixarà entrar a la classe de la universitat, on Halldor coneixerà el primer macedoni de la seva vida; i finalment es relaxarà amb Ezma Luna, de pare holandès i mare italiana, que parla un català perfecte i amb qui acabarà ballant danses africanes i sardanes desconstruïdes.",
-        "inicio": 1797577800.0,
-        "fin": 1797581040.0
+        "inicio": 1797577707.0,
+        "fin": 1797580959.0
       },
       {
         "titulo": "This Is Art - Odi",
         "descripcion": "· L'odi és una emoció devastadora i gairebé irracional de la qual l'art tampoc se n'escapa. Els nazis van ser els que van saber aplicar millor aquesta màxima i es van dedicar a perseguir i castigar totes aquelles obres i artistes que s'allunyaven de la seva moral imposada. Ramon Gener ens desgranarà els motius que van portar els nazis a renegar de l'art de Kandinsky, Otto Dix o Franz Marc o de la música de Mahler o Béla Bartók. Descobrirem que potser l'odi i la persecució de Hitler van néixer del seu propi passat frustrat com a artista. Amb la historiadora de l'art Susie Hodge intentarem entendre per què l'art modern acostuma a ser el blanc de totes les ires. Parlarem de l'art atacat, però també de l'art que ataca i genera odi, com el dels antics retaules medievals. Mirarem el \"Guernica\" amb uns altres ulls per intentar comprendre com l'art també pateix i reacciona a l'horror. I viatjarem a l'infern amb Jurgen Kaumkötter. L'historiador i expert en Auschwitz ens descobrirà l'autèntic sentit de l'art. Veurem com, enmig de tot l'horror d'aquell camp de concentració, l'art es va convertir en una manera d'aferrar-se a la vida i en una cosa, en definitiva, molt més forta que l'odi.",
-        "inicio": 1797581040.0,
-        "fin": 1797584280.0
+        "inicio": 1797580959.0,
+        "fin": 1797584233.0
       },
       {
         "titulo": "Òpera en texans - Faust",
         "descripcion": "· Pactar amb el diable té les seves conseqüències. Aquest és el drama de Faust, un home a les portes de la mort que paga un preu altíssim per tornar a ser jove. \"Òpera en texans\" també ha fet un pacte amb el diable, en aquest cas amb el cantant que va fer de diable al Liceu, el gran baix baríton Erwin Schrott, i l'ha seguit durant els instants previs a una funció. \"Faust.",
-        "inicio": 1797584280.0,
-        "fin": 1797589620.0
+        "inicio": 1797584233.0,
+        "fin": 1797589594.0
       },
       {
         "titulo": "Gàdor i els taurons",
         "descripcion": "· En la seva croada personal en defensa dels taurons, la científica marina Gàdor Muntaner s'embarca en una aventura màgica a la recerca d'aquest animal.",
-        "inicio": 1797589620.0,
-        "fin": 1797591660.0
+        "inicio": 1797589594.0,
+        "fin": 1797591603.0
       },
       {
         "titulo": "Quan arribin els marcians - Explotació laboral i Carlota Gurt · Un espai setmanal on reflexionar i fer-se preguntes per tal d'entendre i explicar la condició humana a través de la cultura",
         "descripcion": "· L'explotació laboral i l'escriptora Carlota Gurt, protagonistes d'un nou capítol marcià.",
-        "inicio": 1797591660.0,
-        "fin": 1797593400.0
+        "inicio": 1797591603.0,
+        "fin": 1797593364.0
       },
       {
         "titulo": "Il·luminats - Una nit a les clavegueres amb Xavier Albertí · Un programa cultural de llibertat creativa que convida l'espectador a un viatge singular",
         "descripcion": "· Què passaria si l'art desaparegués de la faç de la Terra? El director teatral i compositor Xavier Albertí i l'escriptor Jordi Lara es refugien a les clavegueres de Barcelona amb un propòsit boig: fundar la República Subterrània de l'Art.",
-        "inicio": 1797593400.0,
-        "fin": 1797595440.0
+        "inicio": 1797593364.0,
+        "fin": 1797595385.0
       },
       {
         "titulo": "Patrimonis - Treball (de les colònies tèxtils al 22@)",
         "descripcion": "· A \"Patrimonis\" visitem el recinte modernista de l'Hospital de Sant Pau de Barcelona, projectat per l'arquitecte Lluís Domènech i Montaner. Durant anys, el conjunt va projectar una bellesa sanadora, però poc a poc va anar perdent la seva identitat. Ara, remodelat parcialment, és un contrast entre la destrucció i la recuperació de la bellesa. Al voltant d'aquest concepte dialoguen el pintor Joan-Pere Viladecans i l'arquitecta Benedetta Tagliabue. També hi intervé l'arquitecte Frederic Crespo, responsable de la rehabilitació del recinte, i el ceramista Toni Cumella, que ha produït peces en el marc d'aquest procés. La banda sonora la posa el Quartet Teixidor, un dels millors grups de música de cambra del país. A més, Sant Pau acull la dansa de la coreògrafa Lali Ayguadé.",
-        "inicio": 1797595440.0,
-        "fin": 1797597185.0
+        "inicio": 1797595385.0,
+        "fin": 1797597130.0
       },
       {
         "titulo": "Patrimonis - Paisatges culturals (Priorat-Montsant-Siurana)",
         "descripcion": "· A \"Patrimonis\" visitem el conjunt romànic de la Vall de Boí, que ha marcat la vida d'aquesta petita vall del Pirineu i l'ha impregnat d'un notable sentiment d'identitat col·lectiva. Un país dins del país. Els seus habitants viuen d'una manera especial el vincle amb aquestes joies de l'art romànic català. Ens hi endinsem de la mà de Cristina Castellà, responsable del Centre del Romànic de la Vall de Boí; Josep Monforte, professor de l'institut del Pont de Suert; el ramader i historiador de Durro Èric Iglesias; l'exguarda forestal del parc nacional de Sant Maurici i Aigüestortes Joan Gil, i el músic i investigador del folklore català Artur Blasco, que ens ho amenitza amb les seves cançons.",
-        "inicio": 1797597185.0,
-        "fin": 1797604560.0
+        "inicio": 1797597130.0,
+        "fin": 1797604538.0
       },
       {
         "titulo": "La Renaixença - Millors moments - setmana 28",
         "descripcion": "· Aquesta setmana hem parlat de les agulles de cosir, la videoconsola, el supositori i el piano. No tenen res a veure, així que només els trobareu junts en aquest capítol. Si voleu saber-ne més, trobareu un programa dedicat a cadascun d'ells. Ens han visitat en Joel Díaz, en Piti Español, la Magalí Sare i en Jaume Norberto. Us podem assegurar que hem rigut, i hem après. Es poden fer dues coses, i en aquestes xerrades ens ha passat exactament això. Recupereu-les!",
-        "inicio": 1797604560.0,
-        "fin": 1797606361.0
+        "inicio": 1797604538.0,
+        "fin": 1797606339.0
       },
       {
         "titulo": "Quèquicom - Ales al vent",
         "descripcion": "· L'home sempre ha volgut volar com un ocell. Volarem amb helicòpters, avionetes, ales delta, copilotarem un avió i entendrem com funcionen.",
-        "inicio": 1797606361.0,
-        "fin": 1797608242.0
+        "inicio": 1797606339.0,
+        "fin": 1797608220.0
       },
       {
         "titulo": "Quèquicom - Gibraltar un límit natural.",
         "descripcion": "· L'estret de Gibraltar és el límit de distribució mundial de diverses espècies, tant de vegetals com d'animals. Hi trobem micos, camaleons, ibis eremita, els últims boscos de laurisilva d'Europa i les darreres restes dels nostres cosins neandertals. En coneixem també la història geològica recent. Hi intervenen Eric Shaw, encarregat dels micos de Gibraltar, Clive Finlayson, director del Museu de Gibraltar, el biòleg i etnobotànic Jesús Sánchez i l'ornitòleg Yeray Seminario.",
-        "inicio": 1797608242.0,
-        "fin": 1797609960.0
+        "inicio": 1797608220.0,
+        "fin": 1797609987.0
       },
       {
         "titulo": "This Is Art - Humor",
         "descripcion": "· L'humor és una emoció capaç de canviar-nos la visió del món. Amb Ramon Gener viatjarem per una de les obres clau de la literatura universal que ha sabut reflectir més bé aquesta màxima: \"El Quixot\". La famosa novel·la de Cervantes ens servirà per descobrir com, moltes vegades, l'art se serveix de l'humor per explicar-nos el perquè de les coses. El nostre viatge arrencarà a la Manxa, terra de l'\"ingenioso hidalgo\". Acompanyat del seu Rocinante particular, Ramon Gener comprovarà, juntament amb els veïns d'El Toboso, que Sancho i el Quixot estan més vius que mai. L'escriptor Eduardo Mendoza ens ajudarà a reafirmar allò que el Quixot és un dels llibres que ha sabut reflectir millor l'humor. Mendoza, fan incondicional de la novel·la, ens descobrirà la facilitat amb què Cervantes va saber encarnar aquesta emoció tan present en l'art en la grandesa de dos personatges com el Quixot i Sancho Panza. Comprovarem que l'humor té moltes formes: Duchamp i la seva versió de la \"Gioconda\" ens ensenyaran que pot ser un remei efectiu per apropar-nos a l'art sense por, mentre que Magritte o Cristina de Middel van recórrer a l'humor absurd per trencar motlles. Veurem com Haydn el va saber disfressar en la seva música i va aconseguir convertir la ironia en una arma subtil contra el poder. Al final del nostre viatge, tornarem a les peripècies de l'\"ingenioso hidalgo.",
-        "inicio": 1797609960.0,
-        "fin": 1797613080.0
+        "inicio": 1797609987.0,
+        "fin": 1797613073.0
       },
       {
         "titulo": "Volcans i homes - Xile. Els tresors del desert d'Atacama",
         "descripcion": "· El desert d'Atacama és una de les regions més àrides del planeta, però la combinació d'aigua i volcans ha proporcionat a la gent els recursos necessaris per viure i prosperar en aquest territori inhòspit des de fa milers d'anys. Els habitants de la regió viuen en harmonia amb aquesta terra viva i demostren un respecte profund per l'entorn. D'altra banda, també exploten els tresors que s'amaguen al subsol d'aquest desert volcànic. Página 1 de 1.",
-        "inicio": 1797613080.0,
-        "fin": 1797614648.0
+        "inicio": 1797613073.0,
+        "fin": 1797614632.0
       },
       {
         "titulo": "Volcans i homes - Mèxic. Els secrets del Popocatépetl",
         "descripcion": "· A setanta quilòmetres de la Ciutat de Mèxic, el misteriós Popocatépetl, \"la muntanya que fumeja\" en nàhuatl, ha afaiçonat la història de les persones i encara en forja el destí. Avui, el perill d'erupció és alt i l'amenaça plana sobre els habitants de la gran conurbació. Tant si es recolzen en la ciència com en les tradicions ancestrals, els mexicans no tenen més remei que interpretar-ne els missatges, siguin més bons o més dolents.",
-        "inicio": 1797614648.0,
-        "fin": 1797616216.0
+        "inicio": 1797614632.0,
+        "fin": 1797616180.0
       },
       {
         "titulo": "Volcans i homes - Martinica. A l'ombra del mont Pelée",
         "descripcion": "· Al cor del Carib, a Martinica, els homes conviuen amb un dels nombrosos volcans actius de les Petites Antilles. El 1902, una erupció del mont Pelée va provocar el desastre volcànic més mortífer del segle XX. En pocs minuts, l'erupció va causar prop de 30.000 morts. Els habitants dels pobles que hi ha al peu del volcà tenen molt present el que va passar i són conscients dels perills que els amenacen, per això fan tot el possible perquè les noves generacions no hagin de viure el trauma que va marcar el passat recent de l'illa. Página 1 de 1.",
-        "inicio": 1797616216.0,
-        "fin": 1797617784.0
+        "inicio": 1797616180.0,
+        "fin": 1797617741.0
       },
       {
         "titulo": "Volcans i homes - L'illa de Montserrat. Una ciutat fantasma al Carib",
         "descripcion": "· A la petita illa britànica de Montserrat, a les Antilles, la terrible erupció del volcà de La Soufrière que va esclatar l'any 1995 va colpejar de ple la capital, Plymouth, que ha esdevingut una ciutat fantasma. Dins el cor dels antics habitants s'hi barregen el record dolorós de la catàstrofe i la nostàlgia de la vida passada. Al cap de més de vint anys d'aquell terrible trauma, l'illa emprèn la reconstrucció i engega un llarg procés de reconciliació amb el volcà.",
-        "inicio": 1797617784.0,
-        "fin": 1797619352.0
+        "inicio": 1797617741.0,
+        "fin": 1797619295.0
       },
       {
         "titulo": "Volcans i homes - Mayotte. El naixement d'un gegant submarí",
         "descripcion": "· Situada entre Moçambic i Madagascar, Mayotte és una de les quatre illes que formen l'arxipèlag volcànic de les Comores. El 2018 va haver-hi un seguit de terratrèmols molt forts que van causar danys greus a les infraestructures de l'illa i van estendre el pànic entre la població. En investigar les possibles causes dels terratrèmols, es va descobrir que havia aparegut un volcà submarí immens a pocs quilòmetres de l'illa. Des de llavors els científics intenten desvelar els misteris d'aquest gegant per protegir la població de la seva intensa activitat. Página 1 de 1.",
-        "inicio": 1797619352.0,
-        "fin": 1797620820.0
+        "inicio": 1797619295.0,
+        "fin": 1797620845.0
       },
       {
         "titulo": "Viure amb els volcans - Els habitants dels extrems",
         "descripcion": "· Arreu del món s'han establert societats humanes al peu de volcans actius. Viure en aquestes terres inestables té un preu. D'un dia per l'altre, els volcans es poden endur el que han permès que es construís. Per als homes i dones que viuen en aquestes terres, anar-se'n no és una opció. Estan decidits a continuar vivint on han viscut, passi el que passi. En aquest documental coneixerem aquests habitants dels extrems.",
-        "inicio": 1797620820.0,
-        "fin": 1797624000.0
+        "inicio": 1797620845.0,
+        "fin": 1797624154.0
       },
       {
         "titulo": "Jet lag - La substituta",
         "descripcion": "· La Mariona encara treballa d'agent immobiliària, per la qual cosa el Mario va molt atrafegat al bar i decideix fer proves per agafar nou cambrer. Troba una cambrera genial! Una dona molt atractiva i eficient. La Mariona, però, creu que té conductes estranyes... La Carla és incapaç de treure's el carnet de conduir i la Sílvia i l'Esther estan disposades a ajudar-la.",
-        "inicio": 1797624000.0,
-        "fin": 1797625849.0
+        "inicio": 1797624154.0,
+        "fin": 1797626150.0
       },
       {
         "titulo": "Jet lag - Doble vida",
         "descripcion": "· La Diana descobreix que ella no és l'única viuda d'en Rafael...! El Mario i la Sílvia fan una aposta per veure qui lliga més i guanya el Mario, però serà víctima d'una atracció fatal!",
-        "inicio": 1797625849.0,
-        "fin": 1797630840.0
+        "inicio": 1797626150.0,
+        "fin": 1797631175.0
       },
       {
         "titulo": "La Renaixença - Millors moments - setmana 16",
         "descripcion": "· Tota persona mitjanament presumida, en arribar a certa edat, té al seu armariet un perfilador d'ulls, un penjador de la roba, i una dentadura postissa, que són tres dels quatre objectes del dia. El quart és el diapasó, que només tindrà en cas de ser una persona presumida, i a sobre, resulti ser músic. Com en Lluki Valverde, el convidat que músic ens visita. Els altres tres, l'Ignasi Taltavull, l'Ismael Porta, i Jordi San Andrés, no sabem si en tenen cap. Ja els hi preguntarem. O no.",
-        "inicio": 1797630840.0,
-        "fin": 1797632415.0
+        "inicio": 1797631175.0,
+        "fin": 1797632721.0
       },
       {
         "titulo": "Volcans i homes - L'illa de Pantel·leria. La perla negra del Mediterrani",
         "descripcion": "· A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, \"la perla negra del Mediterrani.",
-        "inicio": 1797632415.0,
-        "fin": 1797633960.0
+        "inicio": 1797632721.0,
+        "fin": 1797634224.0
       },
       {
         "titulo": "Volcans i homes - Hawaii. El gegant Mauna Loa",
         "descripcion": "· En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Hawaii. Entre d'altres coses, l'acompanyarem en la seva visita al Centre de Vigilància de Tsunamis, ja que l'arxipèlag de Hawaii en pateix regularment. Especialment a la ciutat d'Hilo, on veurem les mesures de protecció que es prenen. També veurem com la lava sorgeix del volcà Mauna Loa, sense parar i davant nostre mateix.",
-        "inicio": 1797633960.0,
-        "fin": 1797635513.0
+        "inicio": 1797634224.0,
+        "fin": 1797635713.0
       },
       {
         "titulo": "Volcans i homes - L'Equador, sota la glacera del Cotopaxi",
         "descripcion": "· En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a l'Equador, a l'Amèrica del Sud. Entre d'altres coses, l'acompanyarem en la seva visita a l'inici de les glaceres del volcà Cotopaxi, coneixerem la manera de treballar dels chagras, una mena de cow-boys equatorians que condueixen el bestiar boví a cavall; veurem enormes roques arrossegades pels lahars i assistirem a la construcció d'un temazcal i el posterior ritual de purificació per mitjà del vapor que s'hi du a terme.",
-        "inicio": 1797635513.0,
-        "fin": 1797637064.0
+        "inicio": 1797635713.0,
+        "fin": 1797637196.0
       },
       {
         "titulo": "Volcans i homes - L'Equador, els irreductibles del Tungurahua",
         "descripcion": "· En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a l'Equador, a l'Amèrica del Sud. Entre d'altres coses, l'acompanyarem en la seva visita al poble de Palictahua, al peu del volcà Tungurahua, on, tot i les tragèdies patides a causa del volcà, els habitants s'han organitzat per vigilar-lo i han creat un sistema comunitari de funcionament econòmic. També coneixerem la importància de les aigües termals a la regió i veurem la fe dels fidels en la Virgen del Rosario de Agua Santa a la ciutat de Baños.",
-        "inicio": 1797637064.0,
-        "fin": 1797638640.0
+        "inicio": 1797637196.0,
+        "fin": 1797638715.0
       },
       {
         "titulo": "Ben Fogle: Retorn a la fi del món - Àrtic de Noruega",
         "descripcion": "· En Ben viatja a Noruega, al cercle polar àrtic per posar-se al dia amb en Randi cinc anys més tard.",
-        "inicio": 1797638640.0,
-        "fin": 1797641302.0
+        "inicio": 1797638715.0,
+        "fin": 1797641348.0
       },
       {
         "titulo": "Ben Fogle: Retorn a la fi del món - Sri Lanka",
         "descripcion": "· En Bet es troba amb la Janey, una veterinària que es va encarregar de rescatar centenars de gossos a Sri Lanka.",
-        "inicio": 1797641302.0,
-        "fin": 1797643956.0
+        "inicio": 1797641348.0,
+        "fin": 1797643918.0
       },
       {
         "titulo": "Ben Fogle: Retorn a la fi del món - Bulgària",
         "descripcion": "· Ben torna a visitar els nòmades Miriam i Peter als boscos de les muntanyes Ròdopes a Bulgària, després d'haver conegut la parella el 2016. Se'ls uneix a la seva casa de camp fora de la xarxa i escolta com van fer front quan en Peter va patir una insuficiència renal aguda.",
-        "inicio": 1797643956.0,
-        "fin": 1797646589.0
+        "inicio": 1797643918.0,
+        "fin": 1797646471.0
       },
       {
         "titulo": "Ben Fogle: Retorn a la fi del món - Tailàndia",
         "descripcion": "· En Ben viatja a Tailàndia per retrobar-se amb en Paul i en Sao, a qui va conèixer a Cambodja.",
-        "inicio": 1797646589.0,
-        "fin": 1797654840.0
+        "inicio": 1797646471.0,
+        "fin": 1797654692.0
       },
       {
         "titulo": "La Renaixença - El globus aerostàtic",
         "descripcion": "· Vic i Igualada podrien ser dues capitals del globus aerostàtic a Catalunya. Estem segurs que els viatges en globus és de les coses que has de fer un cop a la vida, però si això comporta llevar-se de matinada per no sé què dels vents, potser més d'un és baixa. Avui dediquem el capítol al globus aerostàtic. Ens visita en Toni Arbonés, un escalador català que ha obert més de 1.000 vies d'escalada arreu del món. Sortim a passejar en Patxi, un teckel de Barcelona, per la rebel·lió de Sobibor, el 1943.",
-        "inicio": 1797654840.0,
-        "fin": 1797655560.0
+        "inicio": 1797654692.0,
+        "fin": 1797655424.0
       },
       {
         "titulo": "Gran! - La Fura dels Baus: \"MTM\"",
         "descripcion": "· El 10 de marc del 1994, La Fura dels Baus va estrenar a Lisboa, dins de la programació de Lisboa 94 Capital Europea de la Cultura, l'espectacle \"MTM\". Era, segons la definició del grup, una \"al·legoria sobre la manipulació de la informació que duen a terme els grans poders polítics, econòmics i socials a través dels mitjans de comunicació\". L'estètica urbana, dura i postindustrial de La Fura dels Baus va sumar aquí nous camins d'expressió amb la importància d'unes imatges preenregistrades, projectades o capturades en directe al llarg de la representació. El primer pas del concepte escènic que La Fura va denominar \"teatre digital\".",
-        "inicio": 1797655560.0,
-        "fin": 1797655800.0
+        "inicio": 1797655424.0,
+        "fin": 1797655704.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1797655800.0,
+        "inicio": 1797655704.0,
         "fin": 1797656520.0
       },
       {
@@ -4574,30 +4592,30 @@
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
         "inicio": 1797515820.0,
-        "fin": 1797517800.0
+        "fin": 1797517620.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1797517800.0,
+        "inicio": 1797517620.0,
         "fin": 1797518100.0
       },
       {
         "titulo": "Al detalle T1 E357",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
         "inicio": 1797518100.0,
-        "fin": 1797518400.0
+        "fin": 1797518940.0
       },
       {
         "titulo": "Tu tiempo con Roberto Brasero",
         "descripcion": "· Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Roberto Brasero.",
-        "inicio": 1797518400.0,
-        "fin": 1797518700.0
+        "inicio": 1797518940.0,
+        "fin": 1797519300.0
       },
       {
         "titulo": "Sueños de libertad T1 E712",
         "descripcion": "· Begoña Montes es una mujer atrapada en un matrimonio abusivo que busca la libertad para ella y su hijastra. Pero la España de 1958 no promete grandes oportunidades para una mujer sola.\n· País: España",
-        "inicio": 1797518700.0,
+        "inicio": 1797519300.0,
         "fin": 1797523200.0
       },
       {
@@ -5560,12 +5578,12 @@
         "titulo": "ElDesmarque de Cuatro mediodía. Lunes a viernes",
         "descripcion": "· Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo.\n· País: España\n· Presenta: Manu Carreño.",
         "inicio": 1797515640.0,
-        "fin": 1797516900.0
+        "fin": 1797517020.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797516900.0,
+        "inicio": 1797517020.0,
         "fin": 1797517800.0
       },
       {
@@ -6348,30 +6366,30 @@
         "titulo": "laSexta Noticias",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.\n· País: España\n· Presenta: Helena Resano.\n· Dirección: César G. Antón.\n· Productora: Globomedia.",
         "inicio": 1797514020.0,
-        "fin": 1797516600.0
+        "fin": 1797516480.0
       },
       {
         "titulo": "laSexta Deportes",
         "descripcion": "· Conducido por José Luis Sánchez, este espacio ofrece la más completa información deportiva.\n· País: España\n· Presenta: Carlota Reig, José Luis Sánchez.",
-        "inicio": 1797516600.0,
-        "fin": 1797517200.0
+        "inicio": 1797516480.0,
+        "fin": 1797517140.0
       },
       {
         "titulo": "laSexta Meteo",
         "descripcion": "· Tras el informativo, \"laSexta Meteo\" ofrecerá al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente de nuestro planeta.\n· País: España\n· Presenta: Isabel Zubiaurre, Francisco Cacho, Joanna Ivars.",
-        "inicio": 1797517200.0,
-        "fin": 1797517800.0
+        "inicio": 1797517140.0,
+        "fin": 1797517740.0
       },
       {
         "titulo": "Zapeando T14 E3252",
         "descripcion": "· Espacio que comenta con humor la actualidad televisiva.\n· País: España",
-        "inicio": 1797517800.0,
-        "fin": 1797523200.0
+        "inicio": 1797517740.0,
+        "fin": 1797523260.0
       },
       {
         "titulo": "Más vale tarde T15 E3563",
         "descripcion": "· Espacio diario de actualidad presentado por los periodistas Cristina Pardo e Iñaki López, que busca poner orden al alud informativo actual. Honestidad, rigor y pluralidad son las máximas de este espacio de debate en directo.\n· País: España",
-        "inicio": 1797523200.0,
+        "inicio": 1797523260.0,
         "fin": 1797534000.0
       },
       {
@@ -17855,8 +17873,8 @@
         "fin": 1797529080.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T1 E4 · Un asesinato anunciado",
+        "descripcion": "· Los tranquilos vecinos de Chipping Cleghorn son sorprendidos por un escrito aparecido en un periódico local que anuncia un asesinato en el pueblo el viernes siguiente a las seis y media de la tarde.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy ilson, Edward Hall, Charlie Palmer, John Strickland, Agatha Christie, Andy Wilson, Peter Medak, Nicolas Winding Refn, David Moore.\n· Reparto: Greg Bennett, Geraldine McEwan, Julia McKenzie, Isabella Parriss, Stephen Churchett, Joanna Lumley, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1797529080.0,
         "fin": 1797535560.0
       },
@@ -17999,8 +18017,8 @@
         "fin": 1797615180.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T2 E1 · El crimen dormido",
+        "descripcion": "· Marple es llamada para ayudar a Gwenda, una chica que ha comprado una casa para hacer frente a sus extrañas visiones. Pronto descubre que fue testimonio del asesinato de una mujer.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy Wilson, Charlie Palmer, Edward Hall, John Strickland, Paul Unwin, Peter Medak, Tom Shankland, Agatha Christie, Nicolas Winding Refn, David Moore.\n· Reparto: Julia McKenzie, Geraldine McEwan, Stephen Churchett, Greg Bennett, Isabella Parriss, Julian Wadham, Joanna Lumley, Sophia Myles, Emilio Doorgasingh, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1797615180.0,
         "fin": 1797621420.0
       },
@@ -25513,7 +25531,7 @@
         "fin": 1797526500.0
       },
       {
-        "titulo": "DIRECTO España - Bélgica T26/27 · Hockey Pro League F",
+        "titulo": "Hockey Pro League F T26/27 · España - Bélgica",
         "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.\n· País: España",
         "inicio": 1797526500.0,
         "fin": 1797532800.0
@@ -25561,7 +25579,7 @@
         "fin": 1797535500.0
       },
       {
-        "titulo": "España - Bélgica T26/27 · Hockey Pro League M",
+        "titulo": "Hockey Pro League M T26/27 · España - Bélgica",
         "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.\n· País: España",
         "inicio": 1797535500.0,
         "fin": 1797541800.0
@@ -25627,13 +25645,13 @@
         "fin": 1797561000.0
       },
       {
-        "titulo": "España - Bélgica T26/27 · Hockey Pro League F",
+        "titulo": "Hockey Pro League F T26/27 · España - Bélgica",
         "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.\n· País: España",
         "inicio": 1797561000.0,
         "fin": 1797565500.0
       },
       {
-        "titulo": "España - Bélgica T26/27 · Hockey Pro League M",
+        "titulo": "Hockey Pro League M T26/27 · España - Bélgica",
         "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.\n· País: España",
         "inicio": 1797565500.0,
         "fin": 1797570600.0
@@ -25837,81 +25855,249 @@
         "fin": 1797658800.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 12: Palma Futsal - Barcelona",
+        "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final que cor.\n· País: España",
         "inicio": 1797658800.0,
+        "fin": 1797664200.0
+      },
+      {
+        "titulo": "Copa de la Reina T26/27 · Tercera ronda: Sporting Huelva - Badalona Women",
+        "descripcion": "· Copa de la Reina.\n· País: España",
+        "inicio": 1797664200.0,
         "fin": 1797670800.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "DIRECTO Día 2 - Sesión matinal T2026 · Copa de España de Clubes de natación",
+        "descripcion": "· La competición nacional de natación por equipos más importante del país.",
         "inicio": 1797670800.0,
-        "fin": 1797685200.0
+        "fin": 1797677700.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797685200.0,
-        "fin": 1797699600.0
+        "titulo": "DIRECTO Jornada 13: Cartgena - Palma Futsal T26/27 · Liga Prime Futsal",
+        "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato.",
+        "inicio": 1797677700.0,
+        "fin": 1797684900.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797699600.0,
-        "fin": 1797714000.0
+        "titulo": "DIRECTO Amberes - Carrera T26/27 · Copa del mundo de ciclocrós F",
+        "descripcion": "· La primera parada en suelo belga de la Copa del mundo de ciclocrós.",
+        "inicio": 1797684900.0,
+        "fin": 1797688800.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797714000.0,
-        "fin": 1797728400.0
+        "titulo": "Amberes - Carrera T26/27 · Copa del mundo de ciclocrós M",
+        "descripcion": "· La cita de Amberes supone el esperado regreso y primer duelo invernal entre Mathieu van der Poel y Wout van Aert, en la que supone la 4.ª manga de la Copa del Mundo (y la primera en suelo belga esta temporada).",
+        "inicio": 1797688800.0,
+        "fin": 1797693900.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797728400.0,
-        "fin": 1797742800.0
+        "titulo": "Deportes 1",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1797693900.0,
+        "fin": 1797694200.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797742800.0,
-        "fin": 1797757200.0
+        "titulo": "Europeo de balonmano F T2026 · Main Round: Noruega - España",
+        "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.\n· País: Noruega",
+        "inicio": 1797694200.0,
+        "fin": 1797694800.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797757200.0,
-        "fin": 1797771600.0
+        "titulo": "DIRECTO Jornada 14: Puente Genil - Ciudad Real T26/27 · ASOBAL",
+        "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.",
+        "inicio": 1797694800.0,
+        "fin": 1797700800.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797771600.0,
-        "fin": 1797786000.0
+        "titulo": "DIRECTO España - Alemania T26/27 · Hockey Pro League F",
+        "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.",
+        "inicio": 1797700800.0,
+        "fin": 1797702900.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797786000.0,
+        "titulo": "DIRECTO Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina",
+        "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.",
+        "inicio": 1797702900.0,
+        "fin": 1797710100.0
+      },
+      {
+        "titulo": "DIRECTO Jornada 13: Casademont Zaragoza - Baxi Ferrol T26/27 · LF Endesa",
+        "descripcion": "· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.\n· País: España",
+        "inicio": 1797710100.0,
+        "fin": 1797716700.0
+      },
+      {
+        "titulo": "DIRECTO Sábado 19 diciembre T2026 · Estudio Estadio La Jornada",
+        "descripcion": "· El emblemático espacio futbolístico de Televisión Española muestra los goles de la jornada con los resúmenes de los partidos.",
+        "inicio": 1797716700.0,
+        "fin": 1797717600.0
+      },
+      {
+        "titulo": "Estudio estadio T26/27 · Sábado 19 diciembre",
+        "descripcion": "· El programa de referencia para los aficionados del fútbol ofrecerá todos los goles de la jornada, las mejores jugadas y las polémicas, así como el análisis más plural con periodistas y profesionales del mundo del fútbol.",
+        "inicio": 1797717600.0,
+        "fin": 1797721200.0
+      },
+      {
+        "titulo": "Estudio Estadio Tiempo Extra T26/27 · Sábado 19 diciembre",
+        "descripcion": "· Tras las jornadas de LaLiga, el espacio ofrece toda la información que deparen los partidos.",
+        "inicio": 1797721200.0,
+        "fin": 1797726300.0
+      },
+      {
+        "titulo": "Hockey Pro League M T26/27 · España - Alemania",
+        "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.",
+        "inicio": 1797726300.0,
+        "fin": 1797732000.0
+      },
+      {
+        "titulo": "Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina",
+        "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.",
+        "inicio": 1797732000.0,
+        "fin": 1797738000.0
+      },
+      {
+        "titulo": "Jornada 13: Casademont Zaragoza - Baxi Ferrol T26/27 · LF Endesa",
+        "descripcion": "· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.\n· País: España",
+        "inicio": 1797738000.0,
+        "fin": 1797743400.0
+      },
+      {
+        "titulo": "Amberes - Carrera T26/27 · Copa del mundo de ciclocrós F",
+        "descripcion": "· La primera parada en suelo belga de la Copa del mundo de ciclocrós.",
+        "inicio": 1797743400.0,
+        "fin": 1797746700.0
+      },
+      {
+        "titulo": "Amberes - Carrera T26/27 · Copa del mundo de ciclocrós M",
+        "descripcion": "· La cita de Amberes supone el esperado regreso y primer duelo invernal entre Mathieu van der Poel y Wout van Aert, en la que supone la 4.ª manga de la Copa del Mundo (y la primera en suelo belga esta temporada).",
+        "inicio": 1797746700.0,
+        "fin": 1797750000.0
+      },
+      {
+        "titulo": "Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina",
+        "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.",
+        "inicio": 1797750000.0,
+        "fin": 1797756000.0
+      },
+      {
+        "titulo": "Jornada 14: Puente Genil - Ciudad Real T26/27 · ASOBAL",
+        "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.",
+        "inicio": 1797756000.0,
+        "fin": 1797760200.0
+      },
+      {
+        "titulo": "Estudio estadio T26/27 · Sábado 19 diciembre",
+        "descripcion": "· El programa de referencia para los aficionados del fútbol ofrecerá todos los goles de la jornada, las mejores jugadas y las polémicas, así como el análisis más plural con periodistas y profesionales del mundo del fútbol.",
+        "inicio": 1797760200.0,
+        "fin": 1797763500.0
+      },
+      {
+        "titulo": "Estudio Estadio Tiempo Extra T26/27 · Sábado 19 diciembre",
+        "descripcion": "· Tras las jornadas de LaLiga, el espacio ofrece toda la información que deparen los partidos.",
+        "inicio": 1797763500.0,
+        "fin": 1797765900.0
+      },
+      {
+        "titulo": "Cross Internacional de Venta de Baños T2026 · Carrera F",
+        "descripcion": "· El Cross Internacional de Venta de Baños llega a su 46ª edición. El evento conserva su estatus dentro de la máxima categoría mundial y cuenta, como siempre, con una participación de lujo.",
+        "inicio": 1797765900.0,
+        "fin": 1797768900.0
+      },
+      {
+        "titulo": "Cross Internacional de Venta de Baños T2026 · Carrera M",
+        "descripcion": "· El Cross Internacional de Venta de Baños llega a su 46ª edición. El evento conserva su estatus dentro de la máxima categoría mundial y cuenta, como siempre, con una participación de lujo.",
+        "inicio": 1797768900.0,
+        "fin": 1797771300.0
+      },
+      {
+        "titulo": "DIRECTO Koksijde - Carrera T26/27 · Copa del mundo de ciclocrós F",
+        "descripcion": "· El de Koksijde es considerado el circuito de dunas de arena costera más famoso del mundo. La prueba belga, quinta de la temporada, solo es apta para las más fuertes del pelotón y exige un enorme desgaste.",
+        "inicio": 1797771300.0,
+        "fin": 1797774600.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 17: FC Barcelona - Real Sociedad",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797774600.0,
+        "fin": 1797775200.0
+      },
+      {
+        "titulo": "Resúmenes LALIGA EA Sports T26/27 · Jornada 17: Sevilla FC - R. Racing Club",
+        "descripcion": "· El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.\n· País: España",
+        "inicio": 1797775200.0,
+        "fin": 1797775800.0
+      },
+      {
+        "titulo": "DIRECTO Finales: Final de consolación T2026 · Europeo de balonmano F",
+        "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.",
+        "inicio": 1797775800.0,
+        "fin": 1797781800.0
+      },
+      {
+        "titulo": "Koksijde - Carrera T26/27 · Copa del mundo de ciclocrós M",
+        "descripcion": "· Koksijde alberga la quinta prueba de la temporada en la Copa del mundo.",
+        "inicio": 1797781800.0,
+        "fin": 1797785700.0
+      },
+      {
+        "titulo": "Europeo de balonmano F T2026 · Finales: Final",
+        "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.",
+        "inicio": 1797785700.0,
+        "fin": 1797792900.0
+      },
+      {
+        "titulo": "DIRECTO Octavos de final: DUX Logroño - Barcelona T26/27 · Copa de la Reina",
+        "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.\n· País: España",
+        "inicio": 1797792900.0,
         "fin": 1797800400.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "Estudio Estadio La Jornada T2026 · Domingo 20 diciembre",
+        "descripcion": "· El emblemático espacio futbolístico de Televisión Española muestra los goles de la jornada con los resúmenes de los partidos.",
         "inicio": 1797800400.0,
-        "fin": 1797814800.0
+        "fin": 1797804300.0
+      },
+      {
+        "titulo": "DIRECTO Domingo 20 diciembre T26/27 · Estudio estadio",
+        "descripcion": "· El programa de referencia para los aficionados del fútbol ofrecerá todos los goles de la jornada, las mejores jugadas y las polémicas, así como el análisis más plural con periodistas y profesionales del mundo del fútbol.",
+        "inicio": 1797804300.0,
+        "fin": 1797807600.0
+      },
+      {
+        "titulo": "Domingo 20 diciembre T26/27 · Estudio Estadio Tiempo Extra",
+        "descripcion": "· Tras las jornadas de LaLiga, el espacio ofrece toda la información que deparen los partidos.",
+        "inicio": 1797807600.0,
+        "fin": 1797812700.0
+      },
+      {
+        "titulo": "Hockey Pro League F T26/27 · España - Países Bajos",
+        "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.",
+        "inicio": 1797812700.0,
+        "fin": 1797817800.0
+      },
+      {
+        "titulo": "Hockey Pro League M T26/27 · España - Países Bajos",
+        "descripcion": "· La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.",
+        "inicio": 1797817800.0,
+        "fin": 1797822900.0
+      },
+      {
+        "titulo": "Koksijde - Carrera T26/27 · Copa del mundo de ciclocrós F",
+        "descripcion": "· El de Koksijde es considerado el circuito de dunas de arena costera más famoso del mundo. La prueba belga, quinta de la temporada, solo es apta para las más fuertes del pelotón y exige un enorme desgaste.",
+        "inicio": 1797822900.0,
+        "fin": 1797827100.0
+      },
+      {
+        "titulo": "Koksijde - Carrera T26/27 · Copa del mundo de ciclocrós M",
+        "descripcion": "· Koksijde alberga la quinta prueba de la temporada en la Copa del mundo.",
+        "inicio": 1797827100.0,
+        "fin": 1797831300.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Teledeporte.",
-        "inicio": 1797814800.0,
-        "fin": 1797829200.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1797829200.0,
+        "inicio": 1797831300.0,
         "fin": 1797843600.0
       },
       {
@@ -26103,7 +26289,7 @@
         "fin": 1797537600.0
       },
       {
-        "titulo": "E3 Noticies",
+        "titulo": "Noticies · E3",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797537600.0,
         "fin": 1797539220.0
@@ -26169,7 +26355,7 @@
         "fin": 1797567960.0
       },
       {
-        "titulo": "E3 Noticies",
+        "titulo": "Noticies · E3",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1797567960.0,
         "fin": 1797570000.0
@@ -26655,8 +26841,8 @@
         "fin": 1797792900.0
       },
       {
-        "titulo": "Copa de la Reina T26/27 · Octavos de final: DUX Logroño - Barcelona",
-        "descripcion": "· Les eliminatòries de la Copa de la Reina de futbol, amb especial atenció als equips catalans que hi participen.\n· País: España",
+        "titulo": "DIRECTO Octavos de final: DUX Logroño - Barcelona T26/27 · Copa de la Reina",
+        "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.\n· País: España",
         "inicio": 1797792900.0,
         "fin": 1797800100.0
       },
@@ -26703,8 +26889,8 @@
         "fin": 1797823200.0
       },
       {
-        "titulo": "Copa de la Reina T26/27 · Octavos de final: DUX Logroño - Barcelona",
-        "descripcion": "· Les eliminatòries de la Copa de la Reina de futbol, amb especial atenció als equips catalans que hi participen.\n· País: España",
+        "titulo": "DIRECTO Octavos de final: DUX Logroño - Barcelona T26/27 · Copa de la Reina",
+        "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.\n· País: España",
         "inicio": 1797823200.0,
         "fin": 1797829200.0
       },
@@ -27942,36 +28128,36 @@
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1797515760.0,
-        "fin": 1797517800.0
+        "fin": 1797518220.0
       },
       {
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
-        "inicio": 1797517800.0,
-        "fin": 1797518400.0
+        "inicio": 1797518220.0,
+        "fin": 1797518940.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1797518400.0,
-        "fin": 1797519300.0
+        "inicio": 1797518940.0,
+        "fin": 1797519540.0
       },
       {
         "titulo": "La tarde se mueve T1 E51",
         "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España",
-        "inicio": 1797519300.0,
-        "fin": 1797526800.0
+        "inicio": 1797519540.0,
+        "fin": 1797525900.0
       },
       {
         "titulo": "El Diario de Jorge T7 E50",
         "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.\n· País: España",
-        "inicio": 1797526800.0,
-        "fin": 1797530400.0
+        "inicio": 1797525900.0,
+        "fin": 1797530220.0
       },
       {
         "titulo": "Rueda la Letra T1 E87",
         "descripcion": "· Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.\n· País: España",
-        "inicio": 1797530400.0,
+        "inicio": 1797530220.0,
         "fin": 1797534000.0
       },
       {
@@ -28042,7 +28228,7 @@
       },
       {
         "titulo": "Informativos Telecinco matinal",
-        "descripcion": "· Primera edición informativa de la cadena presentada por Bricio Segovia. El noticiario matinal ofrece un seguimiento de las noticias de la jornada anterior junto a lo más destacado de la información deportiva nacional e internacional.\n· País: España\n· Presenta: Íñigo Yarza.\n· Productora: Gestevisión-Telecinco, S.A.",
+        "descripcion": "· Primera edición informativa de la cadena presentada por Arancha Morales e Iñigo Yarza. El noticiario matinal ofrece un seguimiento de las noticias de la jornada anterior junto a lo más destacado de la información deportiva nacional e internacional.\n· País: España\n· Presenta: Íñigo Yarza, Arancha Morales.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1797570000.0,
         "fin": 1797577200.0
       },
@@ -28192,7 +28378,7 @@
       },
       {
         "titulo": "Más Que Coches T31 E51",
-        "descripcion": "· Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.",
+        "descripcion": "· Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.\n· País: España",
         "inicio": 1797675300.0,
         "fin": 1797679500.0
       },
