@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797704338.673459,
+  "actualizado": 1797725840.713447,
   "canales": {
     "21 · La 1": [
       {
@@ -12219,8 +12219,8 @@
         "fin": 1797775320.0
       },
       {
-        "titulo": "Reforma el vecindario: Nueva Orleans",
-        "descripcion": "· Descubre el mejor entretenimiento en Movistar Plus. Disfruta de talk shows en vivo, late nights y programas divertidos. ¡Únete hoy y empieza a reír!",
+        "titulo": "Reforma el vecindario: Nueva Orleans T1 E5",
+        "descripcion": "· La presión sube cuando Keith y Evan se enfrentan al último dúplex. El plan es unir dos de las influencias de la ciudad en zonas opuestas de la casa.\n· País: Estados Unidos\n· Productora: Home and Garden Television (HGTV).",
         "inicio": 1797775320.0,
         "fin": 1797778500.0
       },
@@ -25933,19 +25933,19 @@
         "fin": 1797694800.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Puente Genil - Ciudad Real T26/27 · ASOBAL",
+        "titulo": "ASOBAL T26/27 · Jornada 14: Puente Genil - Ciudad Real",
         "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.\n· País: España",
         "inicio": 1797694800.0,
         "fin": 1797700800.0
       },
       {
-        "titulo": "DIRECTO España - Alemania T26/27 · Hockey Pro League F",
+        "titulo": "Hockey Pro League F T26/27 · España - Alemania",
         "descripcion": "· La Hockey Pro League reúne a las nueve mejores selecciones del mundo.\n· País: España",
         "inicio": 1797700800.0,
         "fin": 1797702900.0
       },
       {
-        "titulo": "DIRECTO Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina",
+        "titulo": "Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid",
         "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.\n· País: España",
         "inicio": 1797702900.0,
         "fin": 1797710100.0
@@ -25981,7 +25981,7 @@
         "fin": 1797732000.0
       },
       {
-        "titulo": "Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina",
+        "titulo": "Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid",
         "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.\n· País: España",
         "inicio": 1797732000.0,
         "fin": 1797738000.0
@@ -26005,13 +26005,13 @@
         "fin": 1797750000.0
       },
       {
-        "titulo": "Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina",
+        "titulo": "Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid",
         "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.\n· País: España",
         "inicio": 1797750000.0,
         "fin": 1797756000.0
       },
       {
-        "titulo": "Jornada 14: Puente Genil - Ciudad Real T26/27 · ASOBAL",
+        "titulo": "ASOBAL T26/27 · Jornada 14: Puente Genil - Ciudad Real",
         "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.\n· País: España",
         "inicio": 1797756000.0,
         "fin": 1797760200.0
@@ -26059,7 +26059,7 @@
         "fin": 1797775800.0
       },
       {
-        "titulo": "DIRECTO Finales: Final de consolación T2026 · Europeo de balonmano F",
+        "titulo": "DIRECTO Finales: Noruega - Hungría T2026 · Europeo de balonmano F",
         "descripcion": "· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.",
         "inicio": 1797775800.0,
         "fin": 1797781800.0
@@ -26371,7 +26371,7 @@
         "fin": 1797896400.0
       },
       {
-        "titulo": "Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina",
+        "titulo": "Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid",
         "descripcion": "· La Copa de la Reina es la competición del KO del fútbol femenino.\n· País: España",
         "inicio": 1797896400.0,
         "fin": 1797902400.0
@@ -26432,26 +26432,50 @@
       },
       {
         "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
+        "descripcion": "· Teledeporte.",
         "inicio": 1798002000.0,
+        "fin": 1798016400.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798016400.0,
+        "fin": 1798030800.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798030800.0,
         "fin": 1798045200.0
       },
       {
         "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
+        "descripcion": "· Teledeporte.",
         "inicio": 1798045200.0,
-        "fin": 1798066800.0
+        "fin": 1798059600.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798059600.0,
+        "fin": 1798074000.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798074000.0,
+        "fin": 1798088400.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Programa por determinar...",
-        "inicio": 1798066800.0,
-        "fin": 1798110000.0
+        "inicio": 1798088400.0,
+        "fin": 1798131600.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Programa por determinar...",
-        "inicio": 1798110000.0,
+        "inicio": 1798131600.0,
         "fin": 1798153200.0
       },
       {
@@ -26565,7 +26589,7 @@
         "fin": 1797700200.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Ademar León T26/27 · ASOBAL",
+        "titulo": "ASOBAL T26/27 · Jornada 14: Barcelona - Ademar León",
         "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.\n· País: España",
         "inicio": 1797700200.0,
         "fin": 1797705900.0
@@ -26613,7 +26637,7 @@
         "fin": 1797731100.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Ademar León T26/27 · ASOBAL",
+        "titulo": "ASOBAL T26/27 · Jornada 14: Barcelona - Ademar León",
         "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.\n· País: España",
         "inicio": 1797731100.0,
         "fin": 1797735900.0
@@ -26679,7 +26703,7 @@
         "fin": 1797755400.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Ademar León T26/27 · ASOBAL",
+        "titulo": "ASOBAL T26/27 · Jornada 14: Barcelona - Ademar León",
         "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.\n· País: España",
         "inicio": 1797755400.0,
         "fin": 1797760200.0
