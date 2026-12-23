@@ -1,5 +1,5 @@
 {
-  "actualizado": 1797964167.279908,
+  "actualizado": 1797985585.564753,
   "canales": {
     "21 · La 1": [
       {
@@ -3174,180 +3174,192 @@
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
         "inicio": 1798001137.0,
-        "fin": 1798002120.0
+        "fin": 1798002000.0
+      },
+      {
+        "titulo": "Videoclips - Jazzwoman & Lildami - Anem a tot",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798002000.0,
+        "fin": 1798002199.0
+      },
+      {
+        "titulo": "Videoclips - Magalí Sare - Inframon",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798002199.0,
+        "fin": 1798002337.0
       },
       {
         "titulo": "Quèquicom - Abelles: Un negoci a mitges en perill",
         "descripcion": "· Els humans tenim un negoci a mitges amb les abelles. Nosaltres en tenim cura, i elles, a canvi, produeixen mel, pol·len, cera, pròpolis i gelea reial. A més, pol·linitzen les flors dels nostres conreus i permeten que n'obtinguem els fruits.",
-        "inicio": 1798002120.0,
-        "fin": 1798003957.0
+        "inicio": 1798002337.0,
+        "fin": 1798004174.0
       },
       {
         "titulo": "Quèquicom - Que diuen els ocells",
         "descripcion": "· Els ocells xiulen, refilen, xerrotegen, escatainen, cloquegen, claquen, garrulen, parrupen, escotxeguen, esgaripen o ululen. Però què diuen? Paraules d'amor. I aquestes paraules sedueixen tant les femelles com els jurats dels concursos de cant. El baríton Ramon Gener, d'\"Òpera en texans.",
-        "inicio": 1798003957.0,
-        "fin": 1798005846.0
+        "inicio": 1798004174.0,
+        "fin": 1798006064.0
       },
       {
         "titulo": "Quèquicom - El calendari de la fi del món",
         "descripcion": "· És cert que el 21 de desembre del 2012, segons el calendari maia, arribarà la fi del món? Però, i si els càlculs estan equivocats i no som a l'any que creiem? Per què Nadal se celebra la nit més curta de l'any? I com és que no coincideix amb el dia 1 de gener? Per què el dilluns es diu \"dilluns.",
-        "inicio": 1798005846.0,
-        "fin": 1798007640.0
+        "inicio": 1798006064.0,
+        "fin": 1798007877.0
       },
       {
         "titulo": "El Foraster - El Foraster a TV3",
         "descripcion": "· En un capítol molt especial, que es podrà veure aquest setembre, \"El foraster\" visita els estudis de TV3. En aquesta ocasió Quim Masferrer fa la seva recerca de paisatge humà entre els rostres coneguts de la petita pantalla i els converteix en l'objectiu d'un monòleg que servirà de presentació de la programació de tardor. \"El foraster\" ha pujat a la seva pick-up de color taronja amb direcció a Sant Joan Despí a la recerca de més paisatge humà. El destí visitat en aquesta ocasió, però, és una mica especial: els estudis de TV3. Quim Masferrer, al més pur estil \"foraster.",
-        "inicio": 1798007640.0,
-        "fin": 1798010760.0
+        "inicio": 1798007877.0,
+        "fin": 1798010976.0
       },
       {
         "titulo": "Katalonski - Poznan",
         "descripcion": "· El Halldor serà a Poznan per conèixer quatre noies poloneses que parlen català. Amb Magdalena Binczycka començarà visitant la catedral i acabarà muntant una festa \"drag queen\" en què en Halldor es convertirà en Barbarosa; abans d'aprendre a fer croissants, Magda Wegner explicarà com va acabar fent fotos per una prescripció mèdica; Marta Chmielewska, a qui el català clarament ha canviat la vida, ensenyarà al Halldor a ballar dansa del ventre; a la seva universitat cantaran \"L'estaca\" en polonès i també ho farà amb Agnieszka Przychodniak, amb qui veurà les cabres més famoses de la ciutat.",
-        "inicio": 1798010760.0,
-        "fin": 1798014120.0
+        "inicio": 1798010976.0,
+        "fin": 1798014283.0
       },
       {
         "titulo": "Caçadors de bolets - Xavier Pellicer",
         "descripcion": "· Es poden trobar bolets a principis del mes de setembre més calorós i sec dels últims 100 anys? Xavier Pellicer, cuiner que manté encesa la flama del restaurant Can Fabes, va arrufar el nas i ens va respondre que de cap manera, que els bolets encara no han sortit i que la temporada pinta molt malament. Sense deixar-se influir per la seva resposta, l'equip de \"Caçadors de bolets\" li va proposar anar a 1.800 metres d'alçada, a la zona de Saltegat, on va comparèixer amb tres amics més, com ell mateix restauradors, i també escèptics davant les possibilitats de trobar-ne.",
-        "inicio": 1798014120.0,
-        "fin": 1798015912.0
+        "inicio": 1798014283.0,
+        "fin": 1798016075.0
       },
       {
         "titulo": "Caçadors de bolets - Fina Puigdevall",
         "descripcion": "· Hi ha alguna cosa més difícil que aconseguir una estrella Michelin? A \"Caçadors de bolets.",
-        "inicio": 1798015912.0,
-        "fin": 1798017600.0
+        "inicio": 1798016075.0,
+        "fin": 1798017708.0
       },
       {
         "titulo": "This Is Art - Malenconia",
         "descripcion": "· En aquesta nova entrega de \"This is Art\" tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, \"This is Art\" vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.",
-        "inicio": 1798017600.0,
-        "fin": 1798020480.0
+        "inicio": 1798017708.0,
+        "fin": 1798020624.0
       },
       {
         "titulo": "Òpera en texans - Butterfly",
         "descripcion": "· Torna Puccini. I torna amb una altra obra mestra. La tragèdia d'una petita Geisha de Nagasaki que comet un error gravíssim: enamorar-se. L'espectador se sentirà commogut per aquesta dona innocent i per la música de Puccini, un creador d'emocions, el pare de la música de Hollywood. Puccini tenia un do: saber en tot moment quina tecla tocar per fer-nos vibrar. Orient i Occident en un drama exòtic, passional i profund. I un final de luxe: \"Un bel dì vedremo\" versionat per Delafe y Las flores azules.",
-        "inicio": 1798020480.0,
-        "fin": 1798022220.0
+        "inicio": 1798020624.0,
+        "fin": 1798022348.0
       },
       {
         "titulo": "QuèQui - Rectificant Gaudí",
         "descripcion": "· Es pot millorar la feina d'un geni? Amb les matemàtiques rectificarem el trencadís d'Antoni Gaudí.",
-        "inicio": 1798022220.0,
-        "fin": 1798024380.0
+        "inicio": 1798022348.0,
+        "fin": 1798024451.0
       },
       {
         "titulo": "Quan arribin els marcians - Què en sabem dels nostres pares i mares i l'actor Oriol Pla · Un espai setmanal on reflexionar i fer-se preguntes per tal d'entendre i explicar la condició humana a través de la cultura",
         "descripcion": "· El desconeixement que tenim dels nostres pares i mares i l'actor Oriol Pla, que protagonitza junt amb la seva família \"Travy, protagonistes d'un nou capítol marcià.",
-        "inicio": 1798024380.0,
-        "fin": 1798026240.0
+        "inicio": 1798024451.0,
+        "fin": 1798026280.0
       },
       {
         "titulo": "Il·luminats - Sergi Pàmies no vol anar a Mart · Un programa cultural de llibertat creativa que convida l'espectador a un viatge singular",
         "descripcion": "· La Terra ha quedat devastada per un cataclisme i només ha sobreviscut l'escriptor Sergi Pàmies i Jordi Lara.",
-        "inicio": 1798026240.0,
-        "fin": 1798028520.0
+        "inicio": 1798026280.0,
+        "fin": 1798028600.0
       },
       {
         "titulo": "Animals arquitectes - Carme Pinós",
         "descripcion": "· Després de setmanes visitant i rodant a molts dels seus edificis -jo fins i tot vaig tenir la sort de dormir en una casa de somni!-, ens vam adonar d'una cosa que tots aquells espais tenien en comú. A tots ells ens hi sentíem molt a gust, però molt. Hi havia pau, tranquil·litat, benestar, confort. No saps ben bé per què, no es pot mesurar ni calcular objectivament, però de ben cert aquells edificis desprenien una energia positiva que et feia somriure i quedar-t'hi. Per unanimitat de tot l'equip de rodatge, si mai encarreguéssim una casa a algú, ens quedem amb H arquitectes. La seva arquitectura aprèn de les construccions anònimes dels pobles catalans. Aquella de materials humils, tradicionals, que s'adapta al lloc sense estridències. Ceràmica, molta ceràmica, però molt ben dissenyada, aplicada des d'un altre punt de vista. Aposten per una estètica nua, despullada. Deixen els materials vistos, tal com són. El resultat: una bellesa austera d'una gran sensibilitat. O, com diuen ells, una normalitat radical. El luxe no està en l'ostentació, sinó en la qualitat dels espais i els materials. Saben d'on venim, però alhora miren cap endavant. Aportant?innovació, sostenibilitat i modernitat. Són especialistes en crear edificis on no et cal aire condicionat, prioritzant els sistemes bioclimàtics i dissenys eficients. Construeixen edificis que respiren. Fins i tot, una escolta amb xemeneies solars gegants a la coberta! Per tal de generar grans corrents de ventilació sense cost energètic. Tot plegat, els ha situat com un dels estudis més premiats i respectats del sector.",
-        "inicio": 1798028520.0,
-        "fin": 1798030629.0
+        "inicio": 1798028600.0,
+        "fin": 1798030710.0
       },
       {
         "titulo": "Animals arquitectes - Mesura",
         "descripcion": "· Són els únics arquitectes catalans que han guanyat el Pritzker, el premi d'arquitectura més prestigiós del món.",
-        "inicio": 1798030629.0,
-        "fin": 1798038000.0
+        "inicio": 1798030710.0,
+        "fin": 1798038064.0
       },
       {
         "titulo": "La Renaixença - La xeringa · Trobar objectes antics que amaguen grans històries personals",
         "descripcion": "· Sabeu que la xeringa moderna la va inventar un senyor per fer passar el mal a la seva dona injectant-li morfina? I va tenir una conseqüència imprevista: la seva dona s'hi va tornar addicta. Dediquem el capítol a la xeringa, no a l'addicció. Ens visita Pilarín Bayés, que ens explica la seva experiència amb les xeringues, i per què va decidir no continuar amb la tradició familiar de dedicar-se a la medicina. Sortim a passejar amb en Cobi per la invenció de la primera màquina de jugar a escacs, el 1805.",
-        "inicio": 1798038000.0,
-        "fin": 1798041720.0
+        "inicio": 1798038064.0,
+        "fin": 1798041790.0
       },
       {
         "titulo": "Quèquicom - QQC i ...El so",
         "descripcion": "· Monogràfic dels coneixements adquirits al QQC al voltant de la música, el so i ... el soroll.",
-        "inicio": 1798041720.0,
-        "fin": 1798043450.0
+        "inicio": 1798041790.0,
+        "fin": 1798043521.0
       },
       {
         "titulo": "Quèquicom - Carreteres, bones dreceres.",
         "descripcion": "· Córrer més és una solució per evitar embussos? Com es calcula la distància de seguretat? Quin criteri usen per senyalitzar les carreteres? Veurem, a més, el procés de construcció d'una carretera des del desbrossament i el moviment de terres, fins a l'aglomerat. S'explica la feina dels topògrafs i el funcionament de tota la maquinària.",
-        "inicio": 1798043450.0,
-        "fin": 1798045355.0
+        "inicio": 1798043521.0,
+        "fin": 1798045426.0
       },
       {
         "titulo": "Quèquicom - El penis de baix a dalt",
         "descripcion": "· Com es produeix l'erecció? La mida és important? Per què pengen els testicles? Per què serveix la pròstata? Per què els homes pixen fora de test?",
-        "inicio": 1798045355.0,
-        "fin": 1798047000.0
+        "inicio": 1798045426.0,
+        "fin": 1798047043.0
       },
       {
         "titulo": "This Is Art - Desamor",
         "descripcion": "· En el capítol de \"This is art\" dedicat al desamor, explicarem la història de diversos cors trencats d'artistes i sabrem si l'art els va servir, o no, de consol. Començarem pels casos més greus, com el de l'escriptora i mecenes Antonieta Rivas, que es va disparar al cor a la catedral de Notre-Dame per culpa d'un desamor. El mateix final tràgic que va tenir Werther, el personatge de Goethe, que també es va llevar la vida. Ramon Gener conversarà sobre Werther amb el músic Gino Paoli. Continuarem amb les dones que Pablo Picasso va estimar al llarg de la seva vida. L'altra cara de la moneda va ser Ludwig van Beethoven. L'artista no va aconseguir tenir una relació de parella, tot i que es va enamorar moltes vegades I Elizabeth Siddal, pintora i musa dels prerafaelites, casada amb el pintor i poeta Dante Gabriel Rossetti, la seva relació es va anar marcint fins a la mort d'ella, per sobredosi. Rossetti va enterrar tots els seus poemes amb el cos de la seva estimada. Decisió de la qual després es va penedir. I va arribar a exhumar el cos de l'Elizabeth per recuperar els poemes. Un dels pares del dadaisme, Man Ray, i la fotògrafa Lee Miller van protagonitzar la història amorosa més fogosa del París dels anys vint. Una altra relació que no va acabar bé va ser la del pintor Francisco Goya amb una de les espanyoles més influents de l'època, la duquessa d'Alba. Els que sí que van donar un bon final a la seva relació van ser els personatges de l'òpera \"La bohème.",
-        "inicio": 1798047000.0,
-        "fin": 1798056000.0
+        "inicio": 1798047043.0,
+        "fin": 1798056157.0
       },
       {
         "titulo": "L'ascens dels Nazis - Stalingrad",
         "descripcion": "· Els nazis han perdut a Moscou. Hitler i Stalin assumeixen el comandament dels seus exèrcits respectius, sense ningú que els pugui retenir. Hitler ha trobat el seu digne oponent en Stalin. Ara es una lluita a mort.",
-        "inicio": 1798056000.0,
-        "fin": 1798057649.0
+        "inicio": 1798056157.0,
+        "fin": 1798057954.0
       },
       {
         "titulo": "Jet lag - Tupper Sex",
         "descripcion": "· Encara que totes ho neguin, l'arribada de la primavera té efectes devastadors en les relacions sexuals de les protagonistes: L'Esther té al·lèrgia, el Mario té astènia, la Carla segueix amb el Santi però sense tenir-hi relacions... A més a més, la Sílvia té un problema: sap que estan prohibides les relacions sexuals entre el personal de la companyia, i està obsessionada que la Fly espia la seva relació amb la Sofia i que perdran la feina.",
-        "inicio": 1798057649.0,
-        "fin": 1798074240.0
+        "inicio": 1798057954.0,
+        "fin": 1798074575.0
       },
       {
         "titulo": "La Renaixença - El tió · Els millors documentals d'arreu del món i de producció pròpia",
         "descripcion": "· La Renaixença nadalenca! Des de l'objecte, ja que avui parlem del tió de Nadal (quan el feu cagar vosaltres? Hi ha gent que fa autèntiques barbaritats i el fa cagar el dia 25! Què foteu? S'ha de fer cagar la nit del 24!) i l'entrevista amb la Meritxell Neddermann, que té un àlbum de nadales. El passeig del gos també és dedicat a Nadal: anem fins a Vila Nadal, el primer assentament espanyol al continent Americà.",
-        "inicio": 1798074240.0,
-        "fin": 1798075811.0
+        "inicio": 1798074575.0,
+        "fin": 1798076122.0
       },
       {
         "titulo": "Volcans i homes - Islàndia. La màgia de la lava de Reykjanes",
         "descripcion": "· Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura. Página 1 de 1.",
-        "inicio": 1798075811.0,
-        "fin": 1798077379.0
+        "inicio": 1798076122.0,
+        "fin": 1798077626.0
       },
       {
         "titulo": "Volcans i homes - Les Açores. L'energia dels volcans",
         "descripcion": "· A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.",
-        "inicio": 1798077379.0,
-        "fin": 1798078952.0
+        "inicio": 1798077626.0,
+        "fin": 1798079134.0
       },
       {
         "titulo": "Volcans i homes - Santorini. Un cataclisme llegendari",
         "descripcion": "· A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes. Página 1 de 1.",
-        "inicio": 1798078952.0,
-        "fin": 1798080527.0
+        "inicio": 1798079134.0,
+        "fin": 1798080645.0
       },
       {
         "titulo": "Volcans i homes - L'illa de Pantel·leria. La perla negra del Mediterrani",
         "descripcion": "· A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, \"la perla negra del Mediterrani.",
-        "inicio": 1798080527.0,
-        "fin": 1798084800.0
+        "inicio": 1798080645.0,
+        "fin": 1798084943.0
       },
       {
         "titulo": "La Renaixença - La llanterna",
         "descripcion": "· Recordeu el dia de l'apagada general? Hi havia dues opcions: tenir una espelma o una llanterna. Quantes vegades heu anat a les fosques perquè us feia mandra canviar les piles de la llanterna? Un dia parlarem de l'espelma, però aquest capítol el dediquem a la llanterna. Ens visita l'Àlex Auger, un savi per conèixer però molt boig, perquè practica \"wingsuit\": salt amb vestit d'ales. Un home ocell, per entendre'ns. I boig, molt boig. A \"Històries per passejar el gos\" anem al 1770, a la massacre de Boston, amb la Coco, que viu allà mateix.",
-        "inicio": 1798084800.0,
-        "fin": 1798086720.0
+        "inicio": 1798084943.0,
+        "fin": 1798086847.0
       },
       {
         "titulo": "Les Feres - Irene Reig Quartet",
         "descripcion": "· En directe des d' El Teatre més Petit del Món.",
-        "inicio": 1798086720.0,
-        "fin": 1798087800.0
+        "inicio": 1798086847.0,
+        "fin": 1798087966.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798087800.0,
+        "inicio": 1798087966.0,
         "fin": 1798088880.0
       },
       {
@@ -3744,6 +3756,12 @@
         "titulo": "Les Feres - Renaldo & Clara",
         "descripcion": "· En directe des del terrat del Museu de Lleida.",
         "inicio": 1798259978.0,
+        "fin": 1798260300.0
+      },
+      {
+        "titulo": "Xarxa Natura",
+        "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
+        "inicio": 1798260300.0,
         "fin": 1798260600.0
       },
       {
@@ -17646,204 +17664,132 @@
         "titulo": "Ave María",
         "descripcion": "· María, la inteligente y bella hija mestiza de un duque español, es despojada de sus bienes a causa de los celos y las envidias que la rodean. Abandona la misión en que vive y llega al pueblo de su abuela indígena.\n· País: España y México\n· Dirección: Eduardo Rossoff.\n· Reparto: Jorge Guerrero, Abel Woolrich, Ana Ofelia Murguía, Teresa López Tarín, Mayra Sérbulo, Eduardo Roman.\n· Guion: Camille Thomasson.\n· Música: Carles Cases.\n· Productora: Manga Films, Fondo para la Producción Cinematográfica de Calidad (FOPROCINE), Instituto Mexicano de Cinematografía (IMCINE), Lestes Films, Vértice 360, Andrea Kreuzhage.",
         "inicio": 1797997800.0,
-        "fin": 1798003080.0
+        "fin": 1798003380.0
       },
       {
         "titulo": "Tres minutos",
         "descripcion": "· Alex es un periodista que se ve obligado a hablar a gran velocidad en un noticiero y debe tomar una extraña sustancia que acelera su sistema nervioso. Por otro lado, Ana es una estudiante de piano.\n· País: Argentina y Grecia\n· Dirección: Diego Lublinsky.\n· Reparto: Nicolás Pauls, Diana Wells, Daniela Lieban, Felipe Urtizberea, Alejandro Naviliat, Alicia Corapi, Álvaro Urtizberea, Sergio Lublinsky.\n· Productora: Vista Sur Films S.r.l.",
-        "inicio": 1798003080.0,
-        "fin": 1798008360.0
-      },
-      {
-        "titulo": "Cuéntame cómo pasó T1 E4 · Las invasoras",
-        "descripcion": "· El hermano mayor de Antonio, emigrado en Francia desde hace 20 años, regresa de vacaciones a Madrid.\n· País: España\n· Dirección: Tito Fernández.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Toni Leblanc, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
-        "inicio": 1798008360.0,
-        "fin": 1798011660.0
-      },
-      {
-        "titulo": "Cuéntame cómo pasó T1 E5 · Paz, amor y fantasía",
-        "descripcion": "· Toni va a ser el primer Alcántara en ir a la universidad, pero ahora mismo lo que más le preocupa no son los estudios.\n· País: España\n· Dirección: Tito Fernández.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
-        "inicio": 1798011660.0,
-        "fin": 1798015860.0
-      },
-      {
-        "titulo": "Cuéntame cómo pasó T1 E6 · El día de la raza",
-        "descripcion": "· Una troupe de gitanos llega al descampado, provocando asombro y temor. Carlos se hace amigo de uno de ellos, Manuel.\n· País: España\n· Dirección: Tito Fernández.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
-        "inicio": 1798015860.0,
-        "fin": 1798019820.0
+        "inicio": 1798003380.0,
+        "fin": 1798019340.0
       },
       {
         "titulo": "Colombo T3 E8 · Un amigo de verdad",
         "descripcion": "· Un hombre asesina a su esposa y luego recurre a un amigo para ocultar el crimen mediante un robo.\n· País: Estados Unidos\n· Dirección: Ben Gazzara.\n· Reparto: Peter Falk, Joshua Bryant, Jack Krupnick, Eldon Burke, Richard Lanci, Bernie Kuby.\n· Guion: Peter S Fischer.\n· Productora: Dean Hargrove, Roland Kibbee, Universal Television, Edward K Dodds, NBC Universal Television.",
-        "inicio": 1798019820.0,
-        "fin": 1798026360.0
+        "inicio": 1798019340.0,
+        "fin": 1798026180.0
       },
       {
         "titulo": "Colombo T4 E4 · El crucero",
         "descripcion": "· Un alto ejecutivo de la industria automotriz es sospechoso de asesinar a un cantante durante un crucero.\n· País: Estados Unidos\n· Dirección: Ben Gazzara.\n· Reparto: Peter Falk, Bernard Fox, Curtis Credel, Peter Maloney, Susan Damante, Poupée Bocar, Patrick Macnee, Robert Douglas, Dean Stockwell, Robert Vaughn, Mike Lally, Jane Greer.\n· Guion: William Driskill.\n· Productora: Universal Television, Everett Chambers, Roland Kibbee, Edward K Dodds, Dean Hargrove, NBC Universal Television.",
-        "inicio": 1798026360.0,
-        "fin": 1798032960.0
-      },
-      {
-        "titulo": "Colombo T4 E5 · Repetición",
-        "descripcion": "· Un magnate de la industria electrónica usa un sistema de videovigilancia como coartada para un asesinato.\n· País: Estados Unidos\n· Dirección: Bernard L. Kowalski.\n· Reparto: Peter Falk, Patricia Barry, Joe Ohar, Arthur Tovey, Steven Marlo, Trisha Noble, Herbert Jefferson jr, Martha Scott, Robert Brown, Bart Burns, Oskar Werner, Mike Lally, Gena Rowlands.\n· Guion: Booker Bradshaw, David P. Lewis.\n· Productora: Everett Chambers, Roland Kibbee, Edward K Dodds, Dean Hargrove, Universal TV, NBC Universal Television.",
-        "inicio": 1798032960.0,
-        "fin": 1798037580.0
+        "inicio": 1798026180.0,
+        "fin": 1798037460.0
       },
       {
         "titulo": "Viaje al centro de la Tierra",
         "descripcion": "· Un profesor de ciencias descubre en una copia de \"Viaje al centro de la Tierra\" una pista que podría indicar el paradero de su hermano desaparecido. Junto a su sobrino viaja a Islandia en busca de más indicios.\n· País: Canadá y Estados Unidos\n· Dirección: Eric Brevig.\n· Reparto: Brendan Fraser, Josh Hutcherson, Anita Briem, Seth Meyers, Jane Wheeler, Jennifer Dorogi, Jean-Michel Pare, Sara Tomko, Garth Gilker.\n· Guion: Mark Levin, Jennifer Flackett, Michael D. Weiss.\n· Música: Andrew Lockington.\n· Producción: Beau Flynn, Charlotte Huggins.\n· Productora: New Line Cinema, Walden Media.",
-        "inicio": 1798037580.0,
-        "fin": 1798043460.0
-      },
-      {
-        "titulo": "Operación Seawolf",
-        "descripcion": "· Finales de abril de 1945. En los últimos compases de la Segunda Guerra Mundial, Alemania lanza la \"Operación Seawolf\". Su objetivo es el de enviar submarinos nazis que consigan llegar hasta la costa este y así atacar Nueva York.\n· País: Estados Unidos\n· Dirección: Steven Luke.\n· Reparto: Hiram A. Murray, Frank Grillo, Dolph Lundgren, Andrew Stecker, Apostolos Gliarmis.\n· Guion: Steven Luke.\n· Música: Alex Kharlamov.\n· Producción: Jordan Fields, Todd Lundbohm.\n· Productora: VMI Worldwide.",
-        "inicio": 1798043460.0,
-        "fin": 1798048560.0
+        "inicio": 1798037460.0,
+        "fin": 1798048500.0
       },
       {
         "titulo": "El rastreador",
         "descripcion": "· Un misterioso desconocido viaja a un remoto pueblo donde, 15 años antes, fueron secuestradas su mujer y su hija.\n· País: Estados Unidos e Italia\n· Dirección: Giorgio Serafini.\n· Reparto: Dolph Lundgren, Alvaro Gradella, Cosimo Fusco, Alessio Di Silvestro, Marta Gastini, Antonio Scialpi.\n· Guion: Giorgio Serafini, Rab Berry, Scott Mallace.\n· Productora: Sun Film Group, Explorer Entertainment, Giulia De Rosa, Barry Brooker, Marco De Rossi, West Arts.",
-        "inicio": 1798048560.0,
-        "fin": 1798054200.0
+        "inicio": 1798048500.0,
+        "fin": 1798054260.0
       },
       {
         "titulo": "Los invasores",
         "descripcion": "· Cinco amigos se van de vacaciones a una casa cerca de un lago y descubren que la Tierra está sufriendo una invasión alienígena. Su única esperanza es un misterioso cazador local,que intentará ayudarles a sobrevivir.\n· País: Canadá\n· Dirección: Mauro Borrelli.\n· Reparto: Wesley Snipes, Jedidiah Goodacre, Niko Pepaj, RJ Mitte.\n· Guion: Sam Acton King.\n· Productora: Minds Eye Pictures, Bridgegate Pictures.",
-        "inicio": 1798054200.0,
-        "fin": 1798059600.0
+        "inicio": 1798054260.0,
+        "fin": 1798059660.0
       },
       {
         "titulo": "7 segundos",
         "descripcion": "· Un antiguo miembro del comando Delta Force se ha pasado al otro lado de la ley para participar en un gran robo que está perfectamente sincronizado y que le permitirá hacerse con la recaudación de varios casinos.\n· País: Estados Unidos, Reino Unido, Rumanía y Suiza\n· Dirección: Simon Fellows.\n· Reparto: Corey Johnson, Adrian Pintea, Warren Derosa, Martin Wheeler, William Armstrong, Dan Badarau, Lisa Lovbrand, Tamer Hassan, Wesley Snipes, Tamzin Outhwaite, Deobia Oparei, Pete Lee-wilson, Tazmin Outhwaite, Georgina Rylance.\n· Guion: Martin Wheeler.\n· Música: Barry Taylor, Neal Acree.\n· Producción: Andrew Stevens, Donald Kushner, Vlad Paunescu, Pierre Spengler.\n· Productora: Donald Kushner, Micro Fusion 2004-3, Jim Hajicosta, David Alvarado, Andrew Stevens Entertainment.",
-        "inicio": 1798059600.0,
-        "fin": 1798065660.0
+        "inicio": 1798059660.0,
+        "fin": 1798065780.0
       },
       {
         "titulo": "Rompiendo las reglas 2: El golpe final",
         "descripcion": "· Un grupo de especialistas en artes marciales mixtas protagoniza este 'thriller' de acción sobre cuatro luchadores que se preparan para un importante evento clandestino.\n· País: Estados Unidos\n· Dirección: Michael Jai White.\n· Reparto: Michael Jai White, Dean Geyer, Garrett Hines, Gerardo Dávila, Danny Epper, Alex Meraz, Lance E. Nichols, J.D. Evermore, Tracy Miller, Sam Medina, Emily D. Haley, 'Big' John McCarthy, J. Patrick McNamara, Jeanine Hill, Hans Marrero, Craig Leydecker, Bliss Kelley, Hyuk-kwon\t Park, Todd Duffee.\n· Guion: Chris Hauty.\n· Productora: Nick Thurlow, Lori Burchfield, Steven A Frankel, Stage 6 Films.",
-        "inicio": 1798065660.0,
-        "fin": 1798071540.0
-      },
-      {
-        "titulo": "Rompiendo las reglas: Rebelión",
-        "descripcion": "· Anya y su hermano Aslan, un boxeador de combates clandestinos, contraen una deuda con un apostador de élite.\n· País: Estados Unidos y Reino Unido\n· Dirección: Kellie Madison.\n· Reparto: Olivia Popica, Michael Bisping, Nitu Chandra, Brooke Johnston, Tommy Bastow, Diana Hoyos, James Faulkner, Hannah Al Rashid.\n· Guion: Audrey Arkins.\n· Música: Ram Khatabakhsh.\n· Producción: Craig Baumgarten.\n· Productora: Mandalay Pictures.",
-        "inicio": 1798071540.0,
-        "fin": 1798076400.0
+        "inicio": 1798065780.0,
+        "fin": 1798076700.0
       },
       {
         "titulo": "Sucias mentiras",
         "descripcion": "· La desaparición de un collar de un millón de dólares pone patas arriba la vida de Josh, un asistente de un productor de cine. Josh ha de averiguar quién de sus compañeros de piso le ha traicionado.\n· País: Estados Unidos\n· Dirección: Jamie Marshall.\n· Reparto: Jesse Medeles, Kevin Porter, Meg Vora, Cher Santiago, Vito D'Amico, Nicolas Charles.\n· Guion: Jamie Marshall, Matthew L Schaffer.\n· Productora: Paula Gregg, Catherine Hardwicke, Carol Ann Shine, Jay Weneta, Marshall Law Entertainment.",
-        "inicio": 1798076400.0,
-        "fin": 1798081020.0
-      },
-      {
-        "titulo": "La partícula de Dios",
-        "descripcion": "· El detective privado de Los Angeles Ned Cruz acepta un trabajo de un nuevo y extraño cliente: un ruso que está desesperado por encontrar a su novia Lexi.\n· País: Estados Unidos\n· Dirección: Tony Krantz.\n· Reparto: Antonio Banderas, Thomas Kretschmann, Sean Cook, William Fichtner, Anthony Holmes, Delroy Lindo.\n· Guion: Erik Jendresen.\n· Música: Johnny Marr.\n· Producción: Erik Jendresen, Tony Krantz, Richard Rionda Del Castro.\n· Productora: North by Northwest Productions, Big Bang Production, Flame Ventures, Anchor Bay Films, Rich Cowan, Richard Salvatore.",
-        "inicio": 1798081020.0,
-        "fin": 1798086660.0
-      },
-      {
-        "titulo": "Gaudí",
-        "descripcion": "· Ficción documental en blanco y negro (35-16mm & vídeo) para televisión sobre la vida y obra del arquitecto Antoni Gaudí que inauguró las emisiones regulares del Canal 33 (Televisió de Catalunya) el 11 de septiembre de 1989.\n· País: España\n· Dirección: Manuel Huerga, Manuel Esteba.\n· Reparto: Aharon Ipalé, Carles Sabater, Elisabeth Escayola, Santi Claramunt, Luis Padrós.\n· Guion: Carles Hac Mor, Dolors Payàs.\n· Productora: La Sept, Virginia Films.",
-        "inicio": 1798086660.0,
-        "fin": 1798090140.0
+        "inicio": 1798076700.0,
+        "fin": 1798090500.0
       },
       {
         "titulo": "El maquinista (Krai)",
         "descripcion": "· En 1945, Ignat, un antiguo héroe de guerra soviético, llega a una pequeña localidad siberiana para trabajar como maquinista. Allí, descubre la pasión de sus habitantes por las carreras de locomotoras.\n· País: Rusia\n· Dirección: Aleksey Uchitel.\n· Reparto: Vladimir Mashkov, Anjorka Strechel, Yuliya Peresild, Sergey Garmash.\n· Guion: Aleksandr Gonorovskiy.\n· Música: David Holmes.\n· Producción: Aleksandr Maksimov, Konstantin Ernst.\n· Productora: Rock Films.",
-        "inicio": 1798090140.0,
-        "fin": 1798097400.0
-      },
-      {
-        "titulo": "Cuéntame cómo pasó T1 E7 · Amistades peligrosas",
-        "descripcion": "· Un amigo de Antonio le deja un paquete para que se lo guarde durante el fin de semana.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
-        "inicio": 1798097400.0,
-        "fin": 1798101000.0
-      },
-      {
-        "titulo": "Cuéntame cómo pasó T1 E8 · Las mejores huelgas de nuestra vida",
-        "descripcion": "· Noviembre de 1968. En el colegio en el que estudia Carlos los niños y las niñas van a compartir clase por primera vez.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
-        "inicio": 1798101000.0,
+        "inicio": 1798090500.0,
         "fin": 1798105800.0
       },
       {
         "titulo": "Colombo T4 E1 · Ejercicio para la fatalidad",
         "descripcion": "· Un entrenador físico asesina a un colega que descubrió irregularidades financieras en su negocio.\n· País: Estados Unidos\n· Dirección: Bernard L. Kowalski.\n· Reparto: Peter Falk, Mel Stevens, Omid Memar, Clark Ross, Hank Robinson, Ed McCready.\n· Guion: Lawrence D. Cohen, Peter S Fischer.\n· Productora: Universal An MCA Company, Edward K Dodds, Roland Kibbee, Dean Hargrove, NBC Universal Television.",
         "inicio": 1798105800.0,
-        "fin": 1798111860.0
+        "fin": 1798111980.0
       },
       {
         "titulo": "Colombo T4 E6 · Un talante mortal",
         "descripcion": "· Un psiquiatra seduce a una paciente adinerada y asesina a su esposo para preservar su reputación.\n· País: Estados Unidos\n· Dirección: Harvey Hart.\n· Reparto: Peter Falk, Glorie Kaufman, Priscilla Barnes, Kathy Speirs, Morris Buchanan, Danny Wells, Vance Davis, Redmond Gleeson, Jack Manning, Ryan MacDonald, William Wintersole, Bruce Kirby, Karen Machon, Stephen Elliott, Lesley Ann Warren, George Hamilton, Fred Draper.\n· Guion: William Link, Peter S Fischer, Richard Levinson.\n· Productora: Edward K Dodds, Everett Chambers, NBC Universal Television.",
-        "inicio": 1798111860.0,
-        "fin": 1798116360.0
+        "inicio": 1798111980.0,
+        "fin": 1798116480.0
       },
       {
         "titulo": "Colombo T5 E1 · La dama olvidada",
         "descripcion": "· Una actriz retirada planea volver a participar en un espectáculo musical, en contra de los deseos de su esposo.\n· País: Estados Unidos\n· Dirección: Harvey Hart.\n· Reparto: Peter Falk, Francine York, Scott Salmon, Donald O'Connor, Alan Copeland, Johnny Carson, Army Archerd, Danny Wells, Jerome Guardino, Ross Elliott, John Payne, Robert F Simon, Linda Gaye Scott, Sam Jaffe, Maurice Evans, Janet Leigh, Harvey Gold, Mike Lally, Fran Scott.\n· Guion: William Link, Richard Levinson, William Driskill.\n· Productora: Universal TV, Everett Chambers, NBC Universal Television.",
-        "inicio": 1798116360.0,
-        "fin": 1798122540.0
+        "inicio": 1798116480.0,
+        "fin": 1798122780.0
       },
       {
         "titulo": "Los visitantes no nacieron ayer",
-        "descripcion": "· Un noble de la Edad Media y su fiel escudero se trasladan por accidente a la época actual. Abrumados por los cambios tecnológicos que ha sufrido el mundo, buscan la manera de volver al pasado.",
-        "inicio": 1798122540.0,
-        "fin": 1798127580.0
+        "descripcion": "· Un noble de la Edad Media y su fiel escudero se trasladan por accidente a la época actual. Abrumados por los cambios tecnológicos que ha sufrido el mundo, buscan la manera de volver al pasado.\n· País: Francia\n· Dirección: Jean-Marie Poiré.\n· Reparto: Thierry Liagre, Anna Gaylor, Eric Averlant, Jean-Pierre Clami, Paul Bandey, David Gabison, Jean Reno, Christian Clavier, Marie-Anne Chazel, Valérie Lemercier, Christian Bujeau, Zuria Vega.\n· Guion: Christian Clavier, Jean-Marie Poiré, Zuria Vega.\n· Música: Eric Levi.\n· Producción: Alain Terzian.\n· Productora: France Télévisions, Alain Poiré, Hervé Bourges, Le Studio Canal+.",
+        "inicio": 1798122780.0,
+        "fin": 1798127820.0
       },
       {
         "titulo": "Cortocircuito 2",
-        "descripcion": "· Número 5, el robot que debido a un accidente comenzó a adquirir dotes humanas, se embarca en una gran aventura cuando decide salir a la calle con la intención de investigar y ampliar sus conocimientos sobre la vida moderna.\n· País: Estados Unidos\n· Dirección: Kenneth Johnson.\n· Reparto: Fisher Stevens, Michael McKean, Dee McCafferty, Tim Blaney, Jack Weston, Cynthia Gibb.\n· Guion: Brent Maddock, S.S. Wilson.\n· Música: Charles Fox.\n· Productora: TriStar Pictures, Turman-Foster Company.",
-        "inicio": 1798127580.0,
-        "fin": 1798134180.0
+        "descripcion": "· Número 5, el robot que debido a un accidente comenzó a adquirir dotes humanas, se embarca en una gran aventura cuando decide salir a la calle con la intención de investigar y ampliar sus conocimientos sobre la vida moderna.\n· País: Estados Unidos\n· Dirección: Kenneth Johnson.\n· Reparto: Fisher Stevens, Michael McKean, Dee McCafferty, Barry Flatman, Tim Blaney, Phillip Jarrett, Jack Weston, Kurt Reis, Garry Robbins, Ric Sarabia, Carlton Watson, Jane Schoettle, Cynthia Gibb.\n· Guion: S. S Wilson, Brent Maddock, S.S. Wilson.\n· Música: Charles Fox.\n· Productora: David Foster, TriStar Pictures, Turman-Foster Company.",
+        "inicio": 1798127820.0,
+        "fin": 1798134660.0
       },
       {
         "titulo": "Los otros dos",
-        "descripcion": "· Allen Gamble y Terry Hoitz son un par de policías de Nueva York que viven a la sombra de los héroes del cuerpo, los superagentes Christopher Danson y P.K. Highsmith.\n· País: Estados Unidos\n· Dirección: Will Ferrell, Adam McKay.\n· Reparto: Will Ferrell, Mark Wahlberg, Samuel L. Jackson, Damon Wayans Jr., Dwayne Johnson, Zach Woods.\n· Guion: Adam McKay, Chris Henchy.\n· Música: Jon Brion.\n· Producción: Jimmy Miller, Will Ferrell, Patrick Crowley, Adam McKay.\n· Productora: Mosaic Media Group, Wintergreen Productions, Gary Sanchez Productions, Columbia Pictures, William M Connor, Kevin J. Messick.",
-        "inicio": 1798134180.0,
-        "fin": 1798140480.0
-      },
-      {
-        "titulo": "El hombre de los puños de hierro",
-        "descripcion": "· Desde su llegada al Pueblo de la Selva, en China, el Herrero se ha visto obligado a elaborar herramientas de destrucción para diferentes facciones. Cuando la guerra estalla, el forastero canaliza una antigua energía para transformarse en un arma humana.\n· País: Estados Unidos y Hong Kong\n· Dirección: RZA.\n· Reparto: Russell Crowe, Cung Le, Lucy Liu, Byron Mann, Masanobu Otsuka, Daniel Wu.\n· Guion: Eli Roth, RZA.\n· Productora: Thomas A. Bliss, Doris Tse, Kristel Laiblin, Arcade Pictures, Iron Fists.",
-        "inicio": 1798140480.0,
-        "fin": 1798146000.0
-      },
-      {
-        "titulo": "Dragonheart 3: La maldición del brujo",
-        "descripcion": "· Cuando un dragón salva la vida del aspirante a caballero Gareth, ambos establecen un profundo vínculo y unen sus fuerzas para derrotar a un brujo malvado y poner fin a su reinado de terror.\n· País: Estados Unidos\n· Dirección: Colin Teague.\n· Reparto: Ozama Oancea, Nadiv Molcho, Roger Ashton-Griffiths, Denis Stefan, Pavel Ulici, Ioan Coman.\n· Guion: Matthew Feitshans.\n· Productora: Raffaella De Laurentiis, Lisa Gooding, Gary Oldroyd, Raffaella Productions.",
-        "inicio": 1798146000.0,
-        "fin": 1798151880.0
+        "descripcion": "· Allen Gamble y Terry Hoitz son un par de policías de Nueva York que viven a la sombra de los héroes del cuerpo, los superagentes Christopher Danson y P.K. Highsmith.\n· País: Estados Unidos\n· Dirección: Will Ferrell, Adam McKay.\n· Reparto: Will Ferrell, Mark Wahlberg, Samuel L. Jackson, Damon Wayans Jr., Dwayne Johnson, Zach Woods.\n· Guion: Adam McKay, Chris Henchy.\n· Música: Jon Brion.\n· Producción: Jimmy Miller, Will Ferrell, Patrick Crowley, Adam McKay.\n· Productora: Mosaic Media Group, Wintergreen Productions, Gary Sanchez Productions, Columbia Pictures, Jimmy Miller, William M Connor.",
+        "inicio": 1798134660.0,
+        "fin": 1798152540.0
       },
       {
         "titulo": "Una noche fuera de control",
-        "descripcion": "· Hace diez años, Jess, Alice, Blair y Frankie, cuatro compañeras de universidad, se prometieron seguir siempre juntas. Ahora, sin prácticamente nada en común, van a volver a verse para celebrar la despedida de soltera de Jess.",
-        "inicio": 1798151880.0,
-        "fin": 1798157460.0
+        "descripcion": "· Hace diez años, Jess, Alice, Blair y Frankie, cuatro compañeras de universidad, se prometieron seguir siempre juntas. Ahora, sin prácticamente nada en común, van a volver a verse para celebrar la despedida de soltera de Jess.\n· País: Estados Unidos\n· Dirección: Lucia Aniello.\n· Reparto: Scarlett Johansson, Kate McKinnon, Devin Ratray, Jillian Bell, Ilana Glazer, Peter Grosz, Zoë Kravitz, Matty Blake, Paul W. Downs, Dorothi Fox, Ty Burrell, Gina Cottone, Demi Moore, Karan Soni, Colton Haynes, Madison Arnold, Carlos Ibarra.\n· Guion: Lucia Aniello, Paul W. Downs.\n· Música: Dominic Lewis.\n· Producción: Lucia Aniello, Paul W. Downs, Dave Becky, Matt Tolmach.\n· Productora: Paulilu Productions, Sony Pictures, Dave Becky, Matt Tolmach, Sony Pictures Entertainment (SPE).",
+        "inicio": 1798152540.0,
+        "fin": 1798158180.0
       },
       {
         "titulo": "Ex Machina",
-        "descripcion": "· Un joven programador llamado Caleb participa en un innovador e inquietante experimento diseñado por el solitario jefe de su compañía.\n· País: Reino Unido\n· Dirección: Alex Garland.\n· Reparto: Domhnall Gleeson, Oscar Isaac, Alicia Vikander, Corey Johnson, Sonoya Mizuno, Claire Selby, Chelsea Li, Tiffany Pisani.\n· Guion: Alex Garland.\n· Música: Ben Salisbury, Geoff Barrow.\n· Producción: Andrew MacDonald, Allon Reich.\n· Productora: DNA Films, Film4.",
-        "inicio": 1798157460.0,
-        "fin": 1798163400.0
+        "descripcion": "· Un joven programador llamado Caleb participa en un innovador e inquietante experimento diseñado por el solitario jefe de su compañía.\n· País: Estados Unidos y Reino Unido\n· Dirección: Alex Garland.\n· Reparto: Domhnall Gleeson, Oscar Isaac, Alicia Vikander, Corey Johnson, Sonoya Mizuno, Claire Selby, Chelsea Li, Tiffany Pisani.\n· Guion: Alex Garland.\n· Música: Ben Salisbury, Geoff Barrow.\n· Producción: Andrew MacDonald, Allon Reich.\n· Productora: DNA Films, Film4.",
+        "inicio": 1798158180.0,
+        "fin": 1798164180.0
       },
       {
         "titulo": "Delete: peligro en la red T1 E1",
-        "descripcion": "· Una reportera y un joven hacker descubren que las máquinas empiezan a actuar por su cuenta. El ser humano ha entregado el control de su vida a la inteligencia artificial y ahora ésta es autónoma.",
-        "inicio": 1798163400.0,
-        "fin": 1798168320.0
+        "descripcion": "· Una reportera y un joven hacker descubren que las máquinas empiezan a actuar por su cuenta. El ser humano ha entregado el control de su vida a la inteligencia artificial y ahora ésta es autónoma.\n· País: Canadá y Estados Unidos\n· Dirección: Steve Barron.\n· Reparto: Keir Gilchrist, Erin Karpluk, Ryan Robbins, Gil Bellows, Madison Bell, Theresa Russell, David Haysom, Jacey Mah, Hiro Kanagawa, Atlin Mitchell, Daniel Bacon, Craig Veroni, Elizabeth Thai.\n· Guion: Joseph Mallozzi, Paul Mullie, Tim Phillips.\n· Productora: Brightlight Pictures Inc, Riley Turner Productions, Jeffrey Scott Simmons, Jonathan Walker, Sonar Entertainment.",
+        "inicio": 1798164180.0,
+        "fin": 1798169100.0
       },
       {
         "titulo": "Delete: peligro en la red T1 E2",
-        "descripcion": "· Una reportera y un joven hacker descubren que las máquinas empiezan a actuar por su cuenta. El ser humano ha entregado el control de su vida a la inteligencia artificial y ahora ésta es autónoma.",
-        "inicio": 1798168320.0,
-        "fin": 1798173180.0
+        "descripcion": "· Una reportera y un joven hacker descubren que las máquinas empiezan a actuar por su cuenta. El ser humano ha entregado el control de su vida a la inteligencia artificial y ahora ésta es autónoma.\n· País: Canadá y Estados Unidos\n· Dirección: Steve Barron.\n· Reparto: Keir Gilchrist, Erin Karpluk, Ryan Robbins, Gil Bellows, Mike Azevedo, Theresa Russell, Elizabeth Thai, David Haysom, Jacey Mah, Hiro Kanagawa, Atlin Mitchell, Daniel Bacon, Craig Veroni.\n· Guion: Joseph Mallozzi, Paul Mullie, Tim Phillips.\n· Productora: Brightlight Pictures Inc, Riley Turner Productions, Shawn Williamson, Jonathan Walker, Sonar Entertainment.",
+        "inicio": 1798169100.0,
+        "fin": 1798173960.0
       },
       {
         "titulo": "Moscow Zero",
         "descripcion": "· El antropólogo ruso Sergei Spassky investiga para la Universidad de Moscú la supuesta sociedad marginal que habita en túneles subterráneos y queda fascinado por las leyendas que circulan sobre él.\n· País: Estados Unidos, España y Reino Unido\n· Dirección: María Lidón, María Lidón (AKA \\.\n· Reparto: Alejandro Martínez, Raquel Pérez, Viktoria Kisternaia, Ludmyla Boychuk, Nelly Borshchovo, Josefa Gil.\n· Guion: Adela Ibañez.\n· Producción: Dolo Magan.\n· Productora: Valentia Pictures, Nephilim Producciones, Televisió de Catalunya (TV3), Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA), Generalitat de Catalunya - Institut Català de les Indústries Culturals, ICF Institut Català de Finances.",
-        "inicio": 1798173180.0,
+        "inicio": 1798173960.0,
         "fin": 1798174800.0
       },
       {
@@ -18101,8 +18047,8 @@
         "fin": 1797960960.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T2 E3 · El cuadro",
+        "descripcion": "· Cuando Tommy y Tuppence visitan a su tía en una residencia, empiezan a desconfiar del comportamiento del personal. Después de una muerte y una desaparición, la señorita Marple comienza a investigar.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy Wilson, Charlie Palmer, Edward Hall, John Strickland, Paul Unwin, Peter Medak, Tom Shankland, Agatha Christie, Nicolas Winding Refn, David Moore.\n· Reparto: Julia McKenzie, Geraldine McEwan, Stephen Churchett, Greg Bennett, Isabella Parriss, Joanna Lumley, Sophia Myles, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1797960960.0,
         "fin": 1797967440.0
       },
@@ -18263,8 +18209,8 @@
         "fin": 1798047360.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T2 E4 · El misterio de Sittaford",
+        "descripcion": "· Clive Trevelyan, miembro del parlamento británico, héroe de guerra y pariente de Winston Churchill, es asesinado después de que en el pasado descubriese una tumba egipcia. Marple investigará el caso.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy Wilson, Charlie Palmer, Edward Hall, John Strickland, Paul Unwin, Peter Medak, Tom Shankland, Agatha Christie, Nicolas Winding Refn, David Moore.\n· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Greg Bennett, Isabella Parriss, Joanna Lumley, Sophia Myles, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798047360.0,
         "fin": 1798053840.0
       },
@@ -18770,25 +18716,25 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1797938700.0,
         "fin": 1797939300.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1797939300.0,
         "fin": 1797940200.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1797940200.0,
         "fin": 1797940800.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1797940800.0,
         "fin": 1797941700.0
       },
@@ -18872,25 +18818,25 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, Hynden Walch, Scott Menville, Khary Payton, Destiny Ochoa.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, John DiMaggio, Hynden Walch, Scott Menville, Khary Payton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
         "inicio": 1797956400.0,
         "fin": 1797957000.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, Hynden Walch, Scott Menville, Khary Payton, Destiny Ochoa.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, John DiMaggio, Hynden Walch, Scott Menville, Khary Payton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
         "inicio": 1797957000.0,
         "fin": 1797957900.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, Hynden Walch, Scott Menville, Khary Payton, Destiny Ochoa.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, John DiMaggio, Hynden Walch, Scott Menville, Khary Payton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
         "inicio": 1797957900.0,
         "fin": 1797958500.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, Hynden Walch, Scott Menville, Khary Payton, Destiny Ochoa.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, John DiMaggio, Hynden Walch, Scott Menville, Khary Payton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
         "inicio": 1797958500.0,
         "fin": 1797959700.0
       },
@@ -19028,13 +18974,13 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, Hynden Walch, Scott Menville, Khary Payton, Destiny Ochoa.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, John DiMaggio, Hynden Walch, Scott Menville, Khary Payton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
         "inicio": 1797983400.0,
         "fin": 1797984000.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, Hynden Walch, Scott Menville, Khary Payton, Destiny Ochoa.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, John DiMaggio, Hynden Walch, Scott Menville, Khary Payton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
         "inicio": 1797984000.0,
         "fin": 1797984600.0
       },
@@ -19334,25 +19280,25 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1798025640.0,
         "fin": 1798026300.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1798026300.0,
         "fin": 1798027020.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1798027020.0,
         "fin": 1798027620.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, Luke Cormican, Ken McIntyre.\n· Reparto: Greg Cipes, John DiMaggio, Scott Menville, Khary Payton, Tara Strong, Hynden Walch, David Kaye, Kari Wahlgren.\n· Guion: Brady Klosterman.\n· Productora: DC Entertainment, Warner Bros. Animation, Peter Rida Michail, Aaron Horvath, Peggy Regan, Michael Jelenic.",
         "inicio": 1798027620.0,
         "fin": 1798028400.0
       },
@@ -19436,25 +19382,25 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, Hynden Walch, Scott Menville, Khary Payton, Destiny Ochoa.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail.\n· Reparto: Tara Strong, Greg Cipes, John DiMaggio, Hynden Walch, Scott Menville, Khary Payton.\n· Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jenny Jaffe, Amy Wolfram, Jeff Prezenkowski.\n· Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan.",
         "inicio": 1798042980.0,
         "fin": 1798043580.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch.\n· Guion: Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798043580.0,
         "fin": 1798044420.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch.\n· Guion: Ben Gruber, Caldwell Tanner.\n· Productora: Cartoon Network Studios, Sam Register, Aaron Horvath, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Ben Gruber, Caldwell Tanner.\n· Productora: Cartoon Network Studios, Michael Jelenic, Sam Register, Aaron Horvath, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798044420.0,
         "fin": 1798045020.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Khary Payton, Hynden Walch.\n· Guion: Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798045020.0,
         "fin": 1798045980.0
       },
@@ -25261,7 +25207,7 @@
         "fin": 1797962100.0
       },
       {
-        "titulo": "DIRECTO Jornada 15: Torrelavega - Barcelona T26/27 · ASOBAL",
+        "titulo": "ASOBAL T26/27 · Jornada 15: Torrelavega - Barcelona",
         "descripcion": "· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.\n· País: España",
         "inicio": 1797962100.0,
         "fin": 1797968400.0
@@ -25465,45 +25411,195 @@
         "fin": 1798088700.0
       },
       {
-        "titulo": "Resúmenes Mundial: México - Ecuador",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: México - Ecuador",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
         "inicio": 1798088700.0,
         "fin": 1798090500.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Francia - Suecia",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
         "inicio": 1798090500.0,
-        "fin": 1798102800.0
+        "fin": 1798092300.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798102800.0,
-        "fin": 1798117200.0
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Costa de Marfil - Noruega",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798092300.0,
+        "fin": 1798094100.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798117200.0,
-        "fin": 1798131600.0
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Inglaterra - RD del Congo",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798094100.0,
+        "fin": 1798095900.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798131600.0,
-        "fin": 1798146000.0
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Bélgica - Senegal",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798095900.0,
+        "fin": 1798097700.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798146000.0,
-        "fin": 1798160400.0
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Estados Unidos - Bosnia y Herzegovina",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798097700.0,
+        "fin": 1798099500.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798160400.0,
+        "titulo": "Informativo Deportes 24H",
+        "descripcion": "· Informativo Deportes 24H.\n· País: España",
+        "inicio": 1798099500.0,
+        "fin": 1798099800.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: España - Austria",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798099800.0,
+        "fin": 1798101600.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Portugal - Croacia",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798101600.0,
+        "fin": 1798103400.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Suiza - Argelia",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798103400.0,
+        "fin": 1798105200.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Argentina - Cabo Verde",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798105200.0,
+        "fin": 1798107000.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Colombia - Ghana",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798107000.0,
+        "fin": 1798108800.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Australia - Egipto",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798108800.0,
+        "fin": 1798110600.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Paraguay - Francia",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798110600.0,
+        "fin": 1798112400.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Canadá - Marruecos",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798112400.0,
+        "fin": 1798114200.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Brasil - Noruega",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798114200.0,
+        "fin": 1798116000.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: México - Inglaterra",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798116000.0,
+        "fin": 1798117800.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Portugal - España",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798117800.0,
+        "fin": 1798119600.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Estados Unidos - Bélgica",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798119600.0,
+        "fin": 1798121400.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Argentina - Egipto",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798121400.0,
+        "fin": 1798123500.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Suiza - Colombia",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798123500.0,
+        "fin": 1798125300.0
+      },
+      {
+        "titulo": "Deportes 1",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1798125300.0,
+        "fin": 1798125600.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Cuartos de final: Francia - Marruecos",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798125600.0,
+        "fin": 1798129200.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Cuartos de final: España - Bélgica",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798129200.0,
+        "fin": 1798132800.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Semifinales: Francia - España",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798132800.0,
+        "fin": 1798136400.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Semifinales: Inglaterra - Argentina",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798136400.0,
+        "fin": 1798140000.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Tercer y cuarto puesto: Francia - Inglaterra",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798140000.0,
+        "fin": 1798143600.0
+      },
+      {
+        "titulo": "Mundial 2026 T2026 · Final: España - Argentina",
+        "descripcion": "· Cita con la historia en Nueva York. España sueña con levantar la copa más bonita, la del Mundial, y añadir así la segunda estrella al escudo. Una finalísima ante Argentina que por primera vez enfrenta a los actuales campeones de Europa y de Sudamérica.\n· País: Estados Unidos y España",
+        "inicio": 1798143600.0,
+        "fin": 1798153200.0
+      },
+      {
+        "titulo": "Deportes 2",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1798153200.0,
+        "fin": 1798153500.0
+      },
+      {
+        "titulo": "Retransmisión deportiva",
+        "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
+        "inicio": 1798153500.0,
+        "fin": 1798164000.0
+      },
+      {
+        "titulo": "Retransmisión deportiva",
+        "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
+        "inicio": 1798164000.0,
+        "fin": 1798167600.0
+      },
+      {
+        "titulo": "Retransmisión deportiva",
+        "descripcion": "· Retransmisión deportiva.\n· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.\n· Dirección: Jeremy Condamine.\n· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.\n· Productora: The Karol Warda World.",
+        "inicio": 1798167600.0,
         "fin": 1798174800.0
       },
       {
