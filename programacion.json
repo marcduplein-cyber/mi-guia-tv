@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798201741.872179,
+  "actualizado": 1798223278.168984,
   "canales": {
     "21 · La 1": [
       {
@@ -30,18 +30,18 @@
         "titulo": "Telepasión 2026: Todo por Telepasión",
         "descripcion": "· Paula Vázquez, Javi Hoyos y Aitor Albizua protagonizan una parodia de ambiciones y lealtades que les lleva hasta el hotel Villa Telepasión, donde se celebra la gran fiesta familiar de la televisión en España.\n· País: España",
         "inicio": 1798194660.0,
-        "fin": 1798198500.0
+        "fin": 1798198440.0
       },
       {
         "titulo": "Viaje al centro de la tele T15 · 70 superestrellas",
         "descripcion": "· Televisión Española recuerda los mejores momentos de la historia del medio televisivo.\n· País: España\n· Presenta: Santiago Segura.",
-        "inicio": 1798198500.0,
-        "fin": 1798206900.0
+        "inicio": 1798198440.0,
+        "fin": 1798206840.0
       },
       {
         "titulo": "Telediario 1",
         "descripcion": "· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.\n· País: España\n· Presenta: Alejandra Herranz.\n· Productora: Televisión Española (TVE).",
-        "inicio": 1798206900.0,
+        "inicio": 1798206840.0,
         "fin": 1798210200.0
       },
       {
@@ -794,30 +794,30 @@
         "titulo": "El día del señor T2026 · Misa de Navidad",
         "descripcion": "· Retransmisiones Santa Misa Católica.\n· País: España",
         "inicio": 1798196400.0,
-        "fin": 1798198200.0
+        "fin": 1798198140.0
       },
       {
         "titulo": "Los conciertos de La 2 T28 · OCRTVE Concierto Navidad - Teatro Monumental",
         "descripcion": "· Desde el Teatro Monumental, concierto a cargo de la Orquesta Sinfónica y Coro RTVE bajo la dirección de Alexandre Bloch.\n· País: España\n· Productora: Emilio Garcia.",
-        "inicio": 1798198200.0,
+        "inicio": 1798198140.0,
         "fin": 1798202400.0
       },
       {
         "titulo": "El cazador T8 E179",
         "descripcion": "· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.\n· País: España\n· Presenta: Rodrigo Vázquez.\n· Productora: Mediacrest, Radio Televisión Española (RTVE).",
         "inicio": 1798202400.0,
-        "fin": 1798205700.0
+        "fin": 1798205880.0
       },
       {
         "titulo": "El cazador T8 E180",
         "descripcion": "· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.\n· País: España\n· Presenta: Rodrigo Vázquez.\n· Productora: Mediacrest, Radio Televisión Española (RTVE).",
-        "inicio": 1798205700.0,
-        "fin": 1798209300.0
+        "inicio": 1798205880.0,
+        "fin": 1798209360.0
       },
       {
         "titulo": "Saber y ganar T30 E691",
         "descripcion": "· Programas ESPECIALES DE NAVIDAD. Segundo de los 14 programas en los que participarán estudiantes de 4o de la ESO.\n· País: España\n· Dirección: Abigail Schaaff.",
-        "inicio": 1798209300.0,
+        "inicio": 1798209360.0,
         "fin": 1798212300.0
       },
       {
@@ -4454,12 +4454,12 @@
         "titulo": "Pazy: Que te recuerden como has vivido",
         "descripcion": "· Pazy: Que te recuerden como has vivido.\n· País: España",
         "inicio": 1798175760.0,
-        "fin": 1798178400.0
+        "fin": 1798176660.0
       },
       {
         "titulo": "Pelopicopata T1",
         "descripcion": "· Docudrama en el que se muestran cuatro historias reales sobre las relaciones entre animales y seres humanos. El espacio cuenta también con una sección en la que personajes famosos presentan a sus mascotas.\n· País: España",
-        "inicio": 1798178400.0,
+        "inicio": 1798176660.0,
         "fin": 1798179540.0
       },
       {
@@ -4472,24 +4472,24 @@
         "titulo": "Nochebuena con tu cara me suena",
         "descripcion": "· Nochebuena con tu cara me suena.\n· País: España",
         "inicio": 1798187400.0,
-        "fin": 1798198200.0
+        "fin": 1798197960.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano",
         "descripcion": "· Espacio en el que Karlos Arguiñano pone en práctica nuevas recetas de cocina.\n· País: España\n· Presenta: Karlos Arguiñano.\n· Productora: Bainet TV.",
-        "inicio": 1798198200.0,
-        "fin": 1798203300.0
+        "inicio": 1798197960.0,
+        "fin": 1798203240.0
       },
       {
         "titulo": "La ruleta de la suerte T2026 E4607",
         "descripcion": "· Concurso en el que los participantes hacen girar una ruleta para obtener premios.\n· País: España",
-        "inicio": 1798203300.0,
-        "fin": 1798207200.0
+        "inicio": 1798203240.0,
+        "fin": 1798207140.0
       },
       {
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
-        "inicio": 1798207200.0,
+        "inicio": 1798207140.0,
         "fin": 1798209900.0
       },
       {
@@ -5440,36 +5440,36 @@
         "titulo": "Viajeros Cuatro: España, sin ir más lejos · Asturias",
         "descripcion": "· El programa se adentra en Asturias de Pelayo Díaz e Isasaweis y Lucía Martiño.\n· País: España\n· Dirección: Nacho Medina.\n· Productora: Mandarina Producciones.",
         "inicio": 1798193820.0,
-        "fin": 1798198500.0
+        "fin": 1798198560.0
       },
       {
         "titulo": "Viajeros Cuatro: Costa de Almería",
         "descripcion": "· Programa que recorre algunos de los lugares más fascinantes del planeta de la mano de sus propios moradores, que compartirán tradiciones, curiosidades y consejos para los futuros turistas.\n· País: España",
-        "inicio": 1798198500.0,
-        "fin": 1798203600.0
+        "inicio": 1798198560.0,
+        "fin": 1798203420.0
       },
       {
         "titulo": "Noticias Cuatro mediodía",
         "descripcion": "· Alba Lago repasa cada sobremesa las últimas noticias que marcan la actualidad informativa mundial. Un análisis con rigor de toda la realidad política, social y cultural.\n· País: España\n· Presenta: Alba Lago.",
-        "inicio": 1798203600.0,
-        "fin": 1798206900.0
+        "inicio": 1798203420.0,
+        "fin": 1798207080.0
       },
       {
         "titulo": "ElDesmarque de Cuatro mediodía. Lunes a viernes",
         "descripcion": "· Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo.\n· País: España\n· Presenta: Manu Carreño.",
-        "inicio": 1798206900.0,
-        "fin": 1798208400.0
+        "inicio": 1798207080.0,
+        "fin": 1798208460.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798208400.0,
-        "fin": 1798209300.0
+        "inicio": 1798208460.0,
+        "fin": 1798209240.0
       },
       {
         "titulo": "El médico",
         "descripcion": "· En la Inglaterra del siglo XI, el joven Rob Cole se queda huérfano al morir su madre víctima de una extraña enfermedad.\n· País: Alemania\n· Dirección: Philipp Stölzl.\n· Reparto: Tom Payne, Ben Kingsley, Stellan Skarsgård, Emma Rigby, Olivier Martinez, Elyas M'Barek, Michael Marcus, Makram Khoury, Stanley Townsend.\n· Guion: Jan Berger.\n· Música: Ingo Frenzel.\n· Producción: Nico Hofmann, Wolf Bauer.\n· Productora: ARD Degeto Film, UFA Cinema, Beta Cinema.",
-        "inicio": 1798209300.0,
+        "inicio": 1798209240.0,
         "fin": 1798219200.0
       },
       {
@@ -6234,36 +6234,36 @@
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1798192140.0,
-        "fin": 1798199400.0
+        "fin": 1798199520.0
       },
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1798199400.0,
-        "fin": 1798203600.0
+        "inicio": 1798199520.0,
+        "fin": 1798203300.0
       },
       {
         "titulo": "laSexta Noticias",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.\n· País: España\n· Presenta: Helena Resano.\n· Dirección: César G. Antón.\n· Productora: Globomedia.",
-        "inicio": 1798203600.0,
-        "fin": 1798207500.0
+        "inicio": 1798203300.0,
+        "fin": 1798207440.0
       },
       {
         "titulo": "laSexta Deportes",
         "descripcion": "· Conducido por José Luis Sánchez, este espacio ofrece la más completa información deportiva.\n· País: España\n· Presenta: Carlota Reig, José Luis Sánchez.",
-        "inicio": 1798207500.0,
-        "fin": 1798208100.0
+        "inicio": 1798207440.0,
+        "fin": 1798208160.0
       },
       {
         "titulo": "laSexta Meteo",
         "descripcion": "· Tras el informativo, \"laSexta Meteo\" ofrecerá al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente de nuestro planeta.\n· País: España\n· Presenta: Isabel Zubiaurre, Francisco Cacho, Joanna Ivars.",
-        "inicio": 1798208100.0,
-        "fin": 1798209000.0
+        "inicio": 1798208160.0,
+        "fin": 1798208940.0
       },
       {
         "titulo": "Atrápame si puedes",
         "descripcion": "· El estafador y maestro del engaño Frank Abagnale Jr. se hace pasar por médico, abogado y piloto de avión antes de cumplir dieciocho años, pero debe ir siempre un paso por delante del agente del FBI que está decidido a llevarle ante la justicia.\n· País: Canadá y Estados Unidos\n· Dirección: Steven Spielberg.\n· Reparto: Leonardo DiCaprio, Tom Hanks, Christopher Walken, Martin Sheen, Nathalie Baye, Amy Adams, James Brolin.\n· Guion: Jeff Nathanson.\n· Música: John Williams.\n· Producción: Steven Spielberg, Walter F. Parkes.\n· Productora: DreamWorks SKG, Amblin Entertainment.",
-        "inicio": 1798209000.0,
+        "inicio": 1798208940.0,
         "fin": 1798218300.0
       },
       {
@@ -29358,24 +29358,24 @@
         "titulo": "Got Talent España T11 E2",
         "descripcion": "· Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.\n· País: España\n· Presenta: Santi Millán.",
         "inicio": 1798188840.0,
-        "fin": 1798202400.0
+        "fin": 1798202340.0
       },
       {
         "titulo": "El precio justo (diario) T3 E65",
         "descripcion": "· Carlos Sobera premia a quien más se aproxime al valor de un artículo.\n· País: España",
-        "inicio": 1798202400.0,
-        "fin": 1798207200.0
+        "inicio": 1798202340.0,
+        "fin": 1798207140.0
       },
       {
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
-        "inicio": 1798207200.0,
-        "fin": 1798209000.0
+        "inicio": 1798207140.0,
+        "fin": 1798209180.0
       },
       {
         "titulo": "ElDesmarque Telecinco fin de semana",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Matías Prats (hijo), Luis García (Presentador).",
-        "inicio": 1798209000.0,
+        "inicio": 1798209180.0,
         "fin": 1798209900.0
       },
       {
