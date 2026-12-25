@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798136795.371793,
+  "actualizado": 1798158588.990362,
   "canales": {
     "21 · La 1": [
       {
@@ -24,48 +24,48 @@
         "titulo": "Telediario 1",
         "descripcion": "· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.\n· País: España\n· Presenta: Alejandra Herranz.\n· Productora: Televisión Española (TVE).",
         "inicio": 1798120500.0,
-        "fin": 1798122900.0
+        "fin": 1798122600.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1798122900.0,
-        "fin": 1798123200.0
+        "inicio": 1798122600.0,
+        "fin": 1798122960.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Información sobre la previsión meteorológica de TVE.\n· País: España\n· Productora: Televisión Española (TVE).",
-        "inicio": 1798123200.0,
-        "fin": 1798123500.0
+        "inicio": 1798122960.0,
+        "fin": 1798123140.0
       },
       {
         "titulo": "Informativo territorial 2",
         "descripcion": "· Espacio de emisión del informativo de cada centro territorial de TVE.\n· País: España",
-        "inicio": 1798123500.0,
-        "fin": 1798124100.0
+        "inicio": 1798123140.0,
+        "fin": 1798123800.0
       },
       {
         "titulo": "Tú a Boston y yo a California",
         "descripcion": "· Dos chicas se conocen en un campamento de verano y, aunque tienen una educación muy diferente, se parecen en todo.\n· País: Estados Unidos\n· Dirección: David Swift.\n· Reparto: Frank De Vol, Nancy Kulp, Linda Watkins, Crahan Denton, Ruth McDevitt, Cathleen Nesbitt, Una Merkel, Maureen O'Hara, Brian Keith, Hayley Mills, Charles Ruggles, Joanna Barnes.\n· Guion: David Swift.\n· Música: Paul J. Smith.\n· Producción: Walt Disney.\n· Productora: Walt Disney, George Golitzen, Walt Disney Productions, Buena Vista Televisión.",
-        "inicio": 1798124100.0,
-        "fin": 1798131300.0
+        "inicio": 1798123800.0,
+        "fin": 1798131360.0
       },
       {
         "titulo": "Valle Salvaje T4 E132",
         "descripcion": "· Braulio intenta convencer a Manuela de que deje de castigarse por el daño causado.\n· País: España\n· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.\n· Productora: Bambú Producciones.",
-        "inicio": 1798131300.0,
+        "inicio": 1798131360.0,
         "fin": 1798134000.0
       },
       {
         "titulo": "La Promesa T1 E976",
         "descripcion": "· El sargento Vargas detiene a Leocadia por la muerte de Trini, pero Máximo intercede.\n· País: España",
         "inicio": 1798134000.0,
-        "fin": 1798137300.0
+        "fin": 1798137780.0
       },
       {
         "titulo": "La Promesa T1 E977",
         "descripcion": "· Máximo exige la verdad a Leocadia, ¿mató ella a Trini?\n· País: España",
-        "inicio": 1798137300.0,
+        "inicio": 1798137780.0,
         "fin": 1798140600.0
       },
       {
@@ -842,42 +842,42 @@
         "titulo": "Saber y ganar T30 E690",
         "descripcion": "· Programas ESPECIALES DE NAVIDAD. Primero de los 14 programas en los que participarán estudiantes de 4o de la ESO.Concursantes: IES ANTONIO MACHADO (SORIA), IES TRES MOLINOS (HUELVA).\n· País: España\n· Dirección: Abigail Schaaff.",
         "inicio": 1798122900.0,
-        "fin": 1798125900.0
+        "fin": 1798125960.0
       },
       {
         "titulo": "El Salvaje Mar Báltico: Entre Dinamarca y Letonia",
         "descripcion": "· El Báltico cobija gran diversidad de fauna en sus aguas y en las costas que baña.\n· País: Alemania\n· Dirección: Christoph Hauschild, Almut Hauschild.\n· Guion: Lothar Frenz.\n· Productora: ARTE, NDR Naturfilm, Studio Hamburg DocLights.",
-        "inicio": 1798125900.0,
+        "inicio": 1798125960.0,
         "fin": 1798129200.0
       },
       {
         "titulo": "Un año cazando en las montañas · Un año en las montañas",
         "descripcion": "· Recorremos la cordillera de los Alpes durante doce meses para conocer la gestión y caza de ungulados en estas cumbres italianas donde rebecos, corzos y venados se esfuerzan en superar serias dificultades como el clima o los depredadores.\n· País: España\n· Dirección: Phil Coles.",
         "inicio": 1798129200.0,
-        "fin": 1798131000.0
+        "fin": 1798131060.0
       },
       {
         "titulo": "La intrépida reina de la noche",
         "descripcion": "· La intrépida reina de la noche -.\n· País: Eslovenia\n· Dirección: Matej Vranic.\n· Reparto: Jure Longyka.\n· Productora: Windrose, Fotokom.",
-        "inicio": 1798131000.0,
-        "fin": 1798132800.0
+        "inicio": 1798131060.0,
+        "fin": 1798132860.0
       },
       {
         "titulo": "Caminando entre dinosaurios · La huérfana Triceratops",
         "descripcion": "· Hace 66 millones de años, una cría de Triceratops tuvo que aprender a sobrevivir sola. Hoy, paleontólogos han descubierto sus fósiles para que podamos revivir los peligros a los que tuvo que enfrentarse, entre ellos al temible T-rex.\n· País: Reino Unido\n· Producción: Kirsty Wilson.",
-        "inicio": 1798132800.0,
-        "fin": 1798135800.0
+        "inicio": 1798132860.0,
+        "fin": 1798135920.0
       },
       {
         "titulo": "Caminando entre dinosaurios · La lucha en el río del Spinosaurus",
         "descripcion": "· En el norte de África, hace cien millones de años, un padre Spinosaurus debe embarcarse en un peligroso viaje para alimentar a sus crías. Para llegar a su destino, debe guiar a su joven familia a través de uno de los entornos más mortíferos.\n· País: Reino Unido\n· Producción: Kirsty Wilson.",
-        "inicio": 1798135800.0,
-        "fin": 1798138800.0
+        "inicio": 1798135920.0,
+        "fin": 1798138980.0
       },
       {
         "titulo": "Los conciertos de La 2 T28 · Concierto Navidad Capilla Palacio Real 2026",
         "descripcion": "· Retransmisión de un concierto de la Orquestra Sinfónica o del Coro de RTVE.\n· País: España\n· Productora: Emilio Garcia.",
-        "inicio": 1798138800.0,
+        "inicio": 1798138980.0,
         "fin": 1798142400.0
       },
       {
@@ -2690,7 +2690,7 @@
       },
       {
         "titulo": "Mr. Bean T1 E7 · Bon Nadal",
-        "descripcion": "· Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar.\n· País: Reino Unido\n· Dirección: John Birkin.\n· Reparto: Jonathan Stratt, Chris Sanders, Lee Barrett, C.J Allen, Teddy, Danielle Kronenberg, Owen Brenman, Rowan Atkinson.\n· Guion: Richard Curtis, Robin Driscoll.\n· Productora: Peter Bennett-Jones, Sue Vertue, Tiger Television, Tiger Aspect.",
+        "descripcion": "· Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar.\n· País: Reino Unido\n· Dirección: John Birkin.\n· Reparto: Jonathan Stratt, Chris Sanders, Lee Barrett, C.J Allen, Teddy, Danielle Kronenberg, Anna-Marie Wayne, Robin Driscoll, Owen Brenman, Rowan Atkinson.\n· Guion: Richard Curtis, Robin Driscoll.\n· Productora: Peter Bennett-Jones, Sue Vertue, Tiger Television, Tiger Aspect.",
         "inicio": 1798544640.0,
         "fin": 1798546800.0
       },
@@ -3342,240 +3342,252 @@
         "titulo": "Plats bruts - Tinc \"touchdown\"",
         "descripcion": "· El David va a fer unes proves per què l'agafin als Barcelona Dragons i, finalment, el fitxen per fer de \"waterboy\". El \"quarterback\" de l'equip es lesiona i el substitueix el David. Aleshores, la iaia pren el rol de \"watergirl\" i, sense adonar-se'n, intoxica tot l'equip.",
         "inicio": 1798220968.0,
-        "fin": 1798228913.0
+        "fin": 1798228925.0
       },
       {
         "titulo": "Concert Oques Grasses al Palau Sant Jordi.¿La gent que estimo¿ - Documental del concert d'Oques Grasses",
         "descripcion": "· Documental de \"La gent que estimo\": el concert del grup Oques Grasses al Palau Sant Jordi celebrat el 23 de gener de 2023.",
-        "inicio": 1798228913.0,
-        "fin": 1798239802.0
+        "inicio": 1798228925.0,
+        "fin": 1798239826.0
       },
       {
         "titulo": "Festival de Màgia de Badalona - Festival de màgia de Badalona 2023 · Els millors documentals d'arreu del món i de producció pròpia",
         "descripcion": "· Gala del XXIII Memorial \"Li Chang.",
-        "inicio": 1798239802.0,
-        "fin": 1798250119.0
+        "inicio": 1798239826.0,
+        "fin": 1798250143.0
       },
       {
         "titulo": "Pel·lícula - L'espia anglès",
         "descripcion": "· L'ESPIA ANGLÈS \"The Courier\" Direcció: Dominic Cooke Guió: Tom O'Connor Producció: 42, SunnyMarch, FilmNation Entertainment Any: 2020 Durada: 111 País: Regne Unit Música: Abel Korzeniowski Fotografia: Sean Bobbitt Intèrprets: Benedict Cumberbatch, Merab Ninidze, Rachel Brosnahan, Jessie Buckley, Angus Wright, Kirill Pirogov, Elina Alminas, Joseph Balderrama, Russell Balogh, Deano Mitchison, Laurel Lefkow, Arthur Wilde, Andrey Kurganov, Željko Ivanek, Anton Lesser, Maria Mironova, Vladimir Chuprikov, Fred Haig, James Schofield Cox, Miles Richardson Durant la Guerra Freda entre els Estats Units i Rússia, l'enginyer Greville Wynne s'infiltra com a espia en el MI6, servei d'intel·ligència britànic. Quan la crisi dels míssils cubans promet inclinar la balança a favor del país soviètic, Wynne començarà a treballar amb la CIA per filtrar informació sobre el pla que tenen en marxa els russos i així evitar una catàstrofe.",
-        "inicio": 1798250119.0,
-        "fin": 1798251692.0
+        "inicio": 1798250143.0,
+        "fin": 1798251716.0
       },
       {
         "titulo": "Plats bruts - Tinc un dia normal",
         "descripcion": "· El López i el David es troben que les seves respectives famílies tenen plans per celebrar el Nadal que no els inclouen a ells. Decideixen que passaran de les festes i que faran que el Nadal sigui un dia normal. Per la seva part, el Ramon i la Mercedes juguen el mateix número de loteria. L'Emma té una feina de missatgeria on ha de repartir regals de Nadal, però com que es posa malalta, demana a la Carbonell que la substitueixi.",
-        "inicio": 1798251692.0,
-        "fin": 1798253365.0
+        "inicio": 1798251716.0,
+        "fin": 1798253389.0
       },
       {
         "titulo": "Plats bruts - Tinc nació",
         "descripcion": "· El David el convoquen a un càsting a Madrid i el Lopes expressa les seves fòbies \"mesetàries\" al respecte. El David marxa a Madrid i el Lopes decideix anar-hi per \"recuperar-lo\". Al cap de poc, els seus prejudicis es converteixen en elogis.",
-        "inicio": 1798253365.0,
-        "fin": 1798254852.0
+        "inicio": 1798253389.0,
+        "fin": 1798254876.0
       },
       {
         "titulo": "Plats bruts - Tinc ritme",
         "descripcion": "· \"Plats bruts\" gira al voltant de la vida de dos personatges amb estils de vida totalment diferents, però amb un denominador comú, el pis on viuen. En Lopes és un locutor de ràdio, té 34 anys, és apàtic, pessimista, hipocondríac i fill de pare solter. El seu company, en David, pertany a l'alta burgesia barcelonina, estudia per a actor a l'Institut del Teatre i sembla el cul d'en Jaumet. Al voltant d'ells hi ha tota una sèrie de personatges del seu entorn laboral o personal, com l'Emma, la veïna \"hippy\" que viu en una caseta de fusta al celobert, la Carbonell, l'assistenta d'en David, dedicada a cuidar-lo, tot i que ell s'ha independitzat de la família; en Ramon, un tècnic de so poc assenyat; la Mercedes, directora malcarada de la ràdio on treballa en Lopes i, finalment, en Pol, un homosexual que treballa de cambrer i que estudia teatre amb en David. Intèrprets (primera temporada): Joel Joan (David Güell), Jordi Sánchez (Josep Lopes), Mònica Glaenzel (Emma), Anna M. Barbany (La Carbonell), Montse Pérez (Mercedes), Pau Durà (Pol), Lluís X. Villanueva (Ramon) Fitxa tècnica Direcció: Oriol Grau, Lluís Manyoses Producció TV3: Montse Polo Producció El Terrat: Xen Subirats Coordinació guions: Joel Joan i Jordi Sánchez Guionistes: Jordi Sánchez, Joel Joan, Sergi Pompermayer, Albert Plans, Mercè Sàrrias, Núria Furió Il.luminació: Martí Cabra Disseny d'espai: Ester Ricart Ambientació: Santi Traïd Música original: Quimi Portet \"Plats bruts\" és una producció de Televisió de Catalunya i El Terrat.",
-        "inicio": 1798254852.0,
-        "fin": 1798256721.0
+        "inicio": 1798254876.0,
+        "fin": 1798256744.0
       },
       {
         "titulo": "Plats bruts - Tinc herbetes",
         "descripcion": "· La iaia no pot dormir i està hiperactiva, així que el Dr. Prim li recepta unes \"herbetes\" de maria. Com que la iaia n'ha de prendre, tots se n'aprofiten. Però el bon rotllo se'ls acaba quan el Lopes s'obsessiona pensant que la \"secreta el persegueix\".",
-        "inicio": 1798256721.0,
-        "fin": 1798258331.0
+        "inicio": 1798256744.0,
+        "fin": 1798258355.0
       },
       {
         "titulo": "Les Feres - Gossos",
         "descripcion": "· En directe des de Manresa.",
-        "inicio": 1798258331.0,
-        "fin": 1798259506.0
+        "inicio": 1798258355.0,
+        "fin": 1798259529.0
       },
       {
         "titulo": "Les Feres - Renaldo & Clara",
         "descripcion": "· En directe des del terrat del Museu de Lleida.",
-        "inicio": 1798259506.0,
-        "fin": 1798260209.0
+        "inicio": 1798259529.0,
+        "fin": 1798260233.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798260209.0,
-        "fin": 1798260524.0
+        "inicio": 1798260233.0,
+        "fin": 1798260547.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798260524.0,
-        "fin": 1798261860.0
+        "inicio": 1798260547.0,
+        "fin": 1798261200.0
+      },
+      {
+        "titulo": "Videoclips - Dem feat. Sílvia Tomàs - Cap destí",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798261200.0,
+        "fin": 1798261442.0
+      },
+      {
+        "titulo": "Videoclips - Land Of Coconuts - Surt del meu cap",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798261442.0,
+        "fin": 1798261646.0
+      },
+      {
+        "titulo": "Videoclips - Malson Atmosfèric - La ciutat",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798261646.0,
+        "fin": 1798261768.0
+      },
+      {
+        "titulo": "Xarxa Natura",
+        "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
+        "inicio": 1798261768.0,
+        "fin": 1798262083.0
       },
       {
         "titulo": "Quèquicom - Abelles: Un negoci a mitges en perill",
         "descripcion": "· Els humans tenim un negoci a mitges amb les abelles. Nosaltres en tenim cura, i elles, a canvi, produeixen mel, pol·len, cera, pròpolis i gelea reial. A més, pol·linitzen les flors dels nostres conreus i permeten que n'obtinguem els fruits.",
-        "inicio": 1798261860.0,
-        "fin": 1798263697.0
+        "inicio": 1798262083.0,
+        "fin": 1798263920.0
       },
       {
         "titulo": "Quèquicom - Que diuen els ocells",
         "descripcion": "· Els ocells xiulen, refilen, xerrotegen, escatainen, cloquegen, claquen, garrulen, parrupen, escotxeguen, esgaripen o ululen. Però què diuen? Paraules d'amor. I aquestes paraules sedueixen tant les femelles com els jurats dels concursos de cant. El baríton Ramon Gener, d'\"Òpera en texans.",
-        "inicio": 1798263697.0,
-        "fin": 1798265586.0
+        "inicio": 1798263920.0,
+        "fin": 1798265810.0
       },
       {
         "titulo": "Quèquicom - El calendari de la fi del món",
         "descripcion": "· És cert que el 21 de desembre del 2012, segons el calendari maia, arribarà la fi del món? Però, i si els càlculs estan equivocats i no som a l'any que creiem? Per què Nadal se celebra la nit més curta de l'any? I com és que no coincideix amb el dia 1 de gener? Per què el dilluns es diu \"dilluns.",
-        "inicio": 1798265586.0,
-        "fin": 1798267399.0
+        "inicio": 1798265810.0,
+        "fin": 1798267623.0
       },
       {
         "titulo": "Quèquicom - qqc i.... l'aigua",
         "descripcion": "· ¿En què gastem la immensa majoria de l'aigua dolça disponible a Catalunya? ¿Per a ús domèstic, per a la indústria o per a l'agricultura? Aquesta és una de les qüestions que resol \"Quèquicom i l'aigua\".",
-        "inicio": 1798267399.0,
-        "fin": 1798271880.0
+        "inicio": 1798267623.0,
+        "fin": 1798272023.0
       },
       {
         "titulo": "La Renaixença - El radar",
         "descripcion": "· En un rànquing d'\"objectes més odiats del món.",
-        "inicio": 1798271880.0,
-        "fin": 1798275000.0
+        "inicio": 1798272023.0,
+        "fin": 1798275100.0
       },
       {
         "titulo": "Res és impossible - Brussel·les · Emissió de",
         "descripcion": "· En aquesta ocasió, Antonio Díaz viatja fins a Brussel·les amb les seves inseparables cartes i la seva extraordinària habilitat per fer-les aparèixer, desaparèixer, moure-les amunt i avall desafiant les lleis elementals de la física o multiplicar-se fins a gairebé l'infinit. Des de la Grand Place o amb l'Atomium de fons, atraparà l'atenció dels vianants per fer-los viure l'experiència de la màgia en viu davant mateix dels seus ulls. El reporter belga més famós de tots els temps, Tintín, també tindrà presència en aquest episodi. Entre un truc de màgia i l'altre, Antonio Díaz ens explicarà les particularitats d'una història d'amor de després de la II Guerra Mundial, en aquells temps sense whatsapp, en què tot era molt més incert.",
-        "inicio": 1798275000.0,
-        "fin": 1798276412.0
+        "inicio": 1798275100.0,
+        "fin": 1798276514.0
       },
       {
         "titulo": "Res és impossible - Lisboa · Emissió de",
         "descripcion": "· Lisboa és especial per a Antonio Díaz perquè coneix una història de superació molt estretament vinculada als fados. Aquesta història ens l'explicarà en aquest capítol i veurem com els fados són els que marquen allò més trist i allò més extraordinari del caràcter portuguès. En el seu recorregut per Lisboa, Antonio Díaz sorprendrà amb la seva màgia les persones que es troba passejant per la plaça do Comércio o per l'Ascensor de Santa Justa. I tampoc no s'escapen dels seus trucs els aficionats al Mundial de futbol o els amants de la gresca nocturna.",
-        "inicio": 1798276412.0,
-        "fin": 1798277899.0
+        "inicio": 1798276514.0,
+        "fin": 1798278002.0
       },
       {
         "titulo": "Res és impossible - Badia del Vallès · Emissió de",
         "descripcion": "· En aquest capítol, l'Antonio Diaz revela com va néixer la seva afició per la màgia. En la visita a la seva localitat natal, Badia del Vallès, es troba amb l'alcaldessa de la ciutat, amb amics de la seva infantesa i amb persones clau en la seva carrera com a mag. La més important de totes és l'Adolfo, el seu mentor i qui li va despertar l'interès pel món de l'il·lusionisme i de la màgia quan era un nen. Aquest és el capítol, doncs, en què l'Antonio Díaz retorna als seus orígens.",
-        "inicio": 1798277899.0,
-        "fin": 1798279430.0
+        "inicio": 1798278002.0,
+        "fin": 1798279533.0
       },
       {
         "titulo": "Res és impossible - Els millors moments · Emissió de",
         "descripcion": "· Recull d'els millors moments de la màgia d'Antonio Díaz en els seus viatges a Roma, Brussel·les, Lisboa i durant la visita a la seva ciutat natal, Badia del Vallès.",
-        "inicio": 1798279430.0,
-        "fin": 1798280941.0
+        "inicio": 1798279533.0,
+        "fin": 1798281048.0
       },
       {
         "titulo": "Res és impossible - Manchester · Emissió de",
         "descripcion": "· Antonio Díaz, el \"mago Pop.",
-        "inicio": 1798280941.0,
-        "fin": 1798282382.0
+        "inicio": 1798281048.0,
+        "fin": 1798282490.0
       },
       {
         "titulo": "Res és impossible - París · Emissió de",
         "descripcion": "· Antonio Díaz viatja a París, ciutat reconeguda mundialment per la torre Eiffel o el Louvre, indrets que visitarem per no perdre l'oportunitat de sorprendre turistes i parisencs mentre esperem trobar-nos amb Alba Guilera, una actriu catalana que viu a París i que actualment treballa al Louvre, perquè ens expliqui per què \"La Gioconda\" és un dels quadres més famosos del món. Al final del viatge l'Antonio sorprendrà l'actriu internacional protagonista de la sèrie \"Crashing.",
-        "inicio": 1798282382.0,
-        "fin": 1798283838.0
+        "inicio": 1798282490.0,
+        "fin": 1798283946.0
       },
       {
         "titulo": "Res és impossible - Amsterdam · Emissió de",
         "descripcion": "· Avui, Antonio Díaz viatja a Amsterdam, la capital dels Països Baixos, una ciutat amb 1.300 ponts i 60 canals en què la bici és referència per entendre un estil de vida. Els parcs, Van Gogh, l'aigua dels canals, les bicis i la seva gent seran la inspiració per tornar a arrencar somriures nerviosos, crits de sorpresa i mirades de fascinació. \\t.",
-        "inicio": 1798283838.0,
-        "fin": 1798285250.0
+        "inicio": 1798283946.0,
+        "fin": 1798285358.0
       },
       {
         "titulo": "Res és impossible - Eivissa · Emissió de",
         "descripcion": "· Aquesta setmana, Antonio Díaz fa una pausa per prendre's unes vacances merescudes. Tindrem temps per gaudir de la companyia de Joaquín, el fantàstic jugador del Betis, i d'Eivissa, dues opcions en què els riures, la desconnexió i la festa estan garantits. Això sí, no hi patiu, que la màgia és farà present a cada pas. \\t.",
-        "inicio": 1798285250.0,
-        "fin": 1798286698.0
+        "inicio": 1798285358.0,
+        "fin": 1798286807.0
       },
       {
         "titulo": "Res és impossible - Els millors moments de l'estiu 2019 · Emissió de",
         "descripcion": "· Aquest estiu Antonio Díaz es queda a casa \"teletreballant\" per a TV3 i ho farà amb 5 programes especials, fets des del jardí de casa. Les nits de dijous, el considerat il·lusionista europeu més taquiller del món, convidarà els espectadors a una gran festa per on aniran desfilant un munt de vells amics, com El Tricicle o els germans Roca, però també moltes cares conegudes a qui l'Antonio encara no coneixia, com la Martina Klein o Laia Sanz. En els nous capítols, de prop d'una hora de durada, a més de la màgia d' El Mago Pop, també tindran cabuda actuacions d'artistes i grups de música: Blaumut, Suu, Txarango...",
-        "inicio": 1798286698.0,
-        "fin": 1798291200.0
+        "inicio": 1798286807.0,
+        "fin": 1798291265.0
       },
       {
         "titulo": "La Renaixença - El croissant",
         "descripcion": "· El croissant és un objecte? Aquest és un bon debat, però també és interessant explicar que els croissants no són francesos, sinó vienesos! Què ho fa que els francesos s'apoderen de tot el que poden (i una mica més)? Ens visita en Jordi Robirosa. S'ha jubilat, però sempre és un bon moment per recordar una trajectòria com la seva. També ens descobreix dues aficions que té i que poca gent coneix. A \"Històries per passejar el gos\" anem amb en Bruto, un gos valencià, fins a la troballa del tresor de Villena, el 1963.",
-        "inicio": 1798291200.0,
-        "fin": 1798291663.0
+        "inicio": 1798291265.0,
+        "fin": 1798291728.0
       },
       {
         "titulo": "Gran! - \"Mar i cel\"",
         "descripcion": "· \"Mar i cel\" és el musical de la companyia Dagoll Dagom que va revolucionar el teatre català amb la seva estrena el 1988. La història d'amor entre Saïd i Blanca, les cançons i l'espectacular escenografia amb un gran vaixell ha captivat a diverses generacions d'espectadors.",
-        "inicio": 1798291663.0,
-        "fin": 1798292160.0
+        "inicio": 1798291728.0,
+        "fin": 1798292245.0
       },
       {
         "titulo": "Quèquicom - La primavera urbana",
         "descripcion": "· La primavera és una explosió de vida al camp. Però sota una mirada atenta, també és una explosió de vida a la ciutat. El reporter Pere Renom es passeja per la ciutat de Barcelona, i hi descobreix una primavera espectacular. Explica la meteorologia, la vegetació i la fauna urbana a la primavera. A plató, el presentador Jaume Vilalta mostra com es mesura la pluja, i quins senyals desencadenen la floració.",
-        "inicio": 1798292160.0,
-        "fin": 1798293936.0
+        "inicio": 1798292245.0,
+        "fin": 1798294022.0
       },
       {
         "titulo": "Quèquicom - El cor recuperar el batec",
         "descripcion": "· \"Quèquicom\" mostrarà la funció del desfibril·lador com a aparell de lluita contra el risc d'un atac de cor, amb el reportatge de Samantha Vall i Dani Vallvé titulat \"Cor: recuperar el batec.",
-        "inicio": 1798293936.0,
-        "fin": 1798299960.0
+        "inicio": 1798294022.0,
+        "fin": 1798300027.0
       },
       {
         "titulo": "Pel·lícula - El mètode Grönholm",
         "descripcion": "· EL MÈTODE GRÖNHOLM Productores: Televisió de Catalunya i Versatil Cinema, amb la col·laboració de Mediapro, 2013 Director: Enric Folch Producció executiva: Elisa Plaza, Jaume Roures i Bernat Elias Guionista: Jordi Galcerán, basat en la seva obra teatral Director de fotografia: Mario Montero Intèrprets: Jordi Boixaderas (Ferran Augé), Lluís Soler (Enric Font), Jordi Diaz (Carles Bueno) i Roser Batalla (Mercè Degas) Els quatre últims aspirants a un càrrec executiu en una multinacional sueca de mobles i bricolatge són reunits per procedir a la fase final del procés de selecció. Estan sols en una sala de reunions de les oficines centrals, els quatre junts, i són observats per psicòlegs de l'empresa a través de càmeres ocultes. Mitjançant sobres els arriben les instruccions d'una sèrie de proves d'enginy i simulació a què s'han de sotmetre per avaluar la seva personalitat. En la primera d'aquestes proves reben l'anunci que un dels candidats presents és en realitat un dels psicòlegs de la pròpia empresa, que està fingint ser un aspirant més, i han de descobrir-ho. A partir d'aquí les sospites se sumen a la pugna per aconseguir aquest fabulós lloc de treball, i el procés es converteix en una lluita a mort, sense pietat, canalitzada per les diferents proves que els van sent propostes, cada vegada més dures, més personals, més cruels ... I també cada vegada més ridícules. Els candidats, disposats a tot, es rebaixaran fins a l'extrem d'acceptar les situacions més grotesques, extravagants i indignes per aconseguir el seu objectiu: el lloc de treball somiat.",
-        "inicio": 1798299960.0,
-        "fin": 1798315200.0
+        "inicio": 1798300027.0,
+        "fin": 1798315299.0
       },
       {
         "titulo": "Pel·lícula - El pregó · Els millors documentals d'arreu del món i de producció pròpia. Els millors documentals d'arreu del món i de producció pròpia",
         "descripcion": "· Van jurar que no es veurien les cares mai més. Però, per una quantitat raonable de diners, faran una excepció. Els germans Osorio, glòries oblidades de la música electrònica dels 90, han tocat fons. Quan els contracten per anar plegats a fer el pregó al seu poble natal, a Proverzo, no s'imaginen el que els ve a sobre. Si en surten amb vida ja serà molt...",
-        "inicio": 1798315200.0,
-        "fin": 1798318560.0
+        "inicio": 1798315299.0,
+        "fin": 1798318779.0
       },
       {
         "titulo": "Festival de Màgia de Badalona - Festival de Màgia de Badalona 2024",
         "descripcion": "· Badalona va obrir les portes del 23 al 25 de febrer a la màgia en un cap de setmana molt especial! Torna el Festival Internacional de Màgia ¿ Memorial Li-Chang al Teatre Zorrilla per presentar-nos els espectacles més sorprenents i fantàstics. El festival comptarà amb la presència de l'alacantí Adrián Carratalá. El mag conduirà les gales aquesta 24a edició acompanyat de Katerina Muzychuk. Tres vegades campió d'Espanya i semifinalista de Got Talent, també ha causat sensació a concursos internacionals com el programa \"Penn and Teller Fool us.",
-        "inicio": 1798318560.0,
-        "fin": 1798345080.0
+        "inicio": 1798318779.0,
+        "fin": 1798345672.0
       },
       {
         "titulo": "Concert Oques Grasses al Palau Sant Jordi.¿La gent que estimo¿ - Documental del concert d'Oques Grasses",
         "descripcion": "· Documental de \"La gent que estimo\": el concert del grup Oques Grasses al Palau Sant Jordi celebrat el 23 de gener de 2023.",
-        "inicio": 1798345080.0,
-        "fin": 1798345440.0
+        "inicio": 1798345672.0,
+        "fin": 1798346007.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798345440.0,
-        "fin": 1798345761.0
+        "inicio": 1798346007.0,
+        "fin": 1798346329.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798345761.0,
-        "fin": 1798346065.0
+        "inicio": 1798346329.0,
+        "fin": 1798346633.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798346065.0,
-        "fin": 1798346370.0
+        "inicio": 1798346633.0,
+        "fin": 1798346938.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798346370.0,
-        "fin": 1798346700.0
-      },
-      {
-        "titulo": "Xarxa Natura",
-        "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798346700.0,
-        "fin": 1798347000.0
-      },
-      {
-        "titulo": "Xarxa Natura",
-        "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798347000.0,
+        "inicio": 1798346938.0,
         "fin": 1798347960.0
       },
       {
@@ -3732,222 +3744,246 @@
         "titulo": "Les Feres - Peret Reyes",
         "descripcion": "· El seu padrí, Peret, el va batejar de manera artística i li va oferir l'oportunitat d'acompanyar-lo com a corista a Eurovisió, l'any 1974. Després, va seguir al seu costat en algunes pel·lícules o, fins i tot, a la clausura dels Jocs Olímpics del 1992. Avui dia, Peret Reyes és una figura molt estimada de la rumba catalana, una veu autoritzada que segueix transmetent la seva passió i coneixement a les noves generacions. Peret Reyes ¿ veu, guitarra i taula Yumitus Giménez ¿ veu i palmes Compay del Río -veu i palmes Sam Mosketón ¿veu i baix \"Bienvenidos\" \"Gitano català\" \"Las mujeres al poder\" \"El poder\" Localització: Casa Almirall, Barcelona Dia: 12 novembre 2024.",
         "inicio": 1798432563.0,
+        "fin": 1798433100.0
+      },
+      {
+        "titulo": "Xarxa Natura",
+        "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
+        "inicio": 1798433100.0,
         "fin": 1798433400.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
         "inicio": 1798433400.0,
-        "fin": 1798434480.0
+        "fin": 1798434000.0
+      },
+      {
+        "titulo": "Videoclips - Marc Xalabarder - Tindràs la meva mà",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798434000.0,
+        "fin": 1798434167.0
+      },
+      {
+        "titulo": "Videoclips - Arc de Triomf - Pols Estel·lar",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798434167.0,
+        "fin": 1798434368.0
+      },
+      {
+        "titulo": "Videoclips - Land Of Coconuts - Surt del meu cap",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798434368.0,
+        "fin": 1798434572.0
       },
       {
         "titulo": "Quèquicom - carregar les piles",
         "descripcion": "· Què tenen en comú una pila elèctrica, una patata i el greix corporal? Són maneres d'emmagatzemar energia. Una travessa pels Pirineus és una situació ideal per entendre com i per què s'emmagatzema l'energia.",
-        "inicio": 1798434480.0,
-        "fin": 1798436107.0
+        "inicio": 1798434572.0,
+        "fin": 1798436200.0
       },
       {
         "titulo": "Quèquicom - Loteria, l'atzar en joc.",
         "descripcion": "· Hi ha administracions de loteria que tenen més sort que d'altres? Un capicua té més probabilitats que un \"número lleig\"? Pot sortir un mateix número cinc anys consecutius?",
-        "inicio": 1798436107.0,
-        "fin": 1798438069.0
+        "inicio": 1798436200.0,
+        "fin": 1798438162.0
       },
       {
         "titulo": "Quèquicom - Quèquicom i... la geologia, 1a part",
         "descripcion": "· El capítol \"Geologia, 1a part\" tracta de roques sedimentàries, formacions rocoses que han quedat després d'haver estat milions d'anys sota l'aigua, tant dolça com salada. Hi apareixen les mines de sal de Súria i Cardona; els diferents tipus de sal que es troben, quin gust té aquesta sal... També s'hi explica com són les galeries d'una mina; que a Catalunya hi ha un diapir únic al món (un diapir és una muntanya de sal en creixement); com es produeix la cristal·lització; què són els ninots de Caldes de Malavella i com s'han format... \"Quèquicom i...\" reuneix tot el coneixement acumulat pel programa sobre una matèria en concret. Cada primer dimecres de mes els espectadors podran aprofundir en un tema específic a partir dels fragments que sobre aquella temàtica s'hagin emès en diversos episodis del programa.",
-        "inicio": 1798438069.0,
-        "fin": 1798439640.0
+        "inicio": 1798438162.0,
+        "fin": 1798439764.0
       },
       {
         "titulo": "El Foraster - Salàs de Pallars",
         "descripcion": "· Salàs de Pallars Aquesta setmana el Foraster visita Salàs de Pallars (378 habitants), al Pallars Jussà, on viurà una de les arribades més mogudes de totes les que ha viscut fins ara. Enxamparà el poble en plena celebració de la fira de bestiar de peu rodó, tot un esdeveniment. Però, menys bestiar, hi veurà de tot. Durant segles aquesta fira ha estat la més important de la península i ara ho commemoren. I, per fer-ho, no es queden curts, el plat fort: \"striptease al Salón.",
-        "inicio": 1798439640.0,
-        "fin": 1798442580.0
+        "inicio": 1798439764.0,
+        "fin": 1798442672.0
       },
       {
         "titulo": "Caçadors de bolets - Castellers",
         "descripcion": "· Cada any, l'inici de la tardor porta implícita una febre malaltissa que afecta gent de totes les edats i condicions: és la febre del bolet. Buscar bolets, coneixe'ls , collir-los, cuinar-los, menjar-se'ls... un costum que es renova de generació en generació i que apassiona per igual gent de camp i gent de ciutat. TV3 s'afegeix a aquesta febre amb l'estrena de la sèrie \"Caçadors de bolets\". L'ou de reig, el cep, el rovelló, els rossinyols, els fredolics, els camagrocs, les llenegues, els carlets, les tòfones... Cada any, milers de catalans surten a la muntanya a buscar aquest aliment natural, són els caçadors de bolets. Homes i dones, gastrònoms, biòlegs, pagesos, professionals urbanites, jubilats, funcionaris, mestresses de casa... tots van a la recerca del bolet per motius ben diferents. TV3 ofereix \"Caçadors de bolets.",
-        "inicio": 1798442580.0,
-        "fin": 1798444156.0
+        "inicio": 1798442672.0,
+        "fin": 1798444248.0
       },
       {
         "titulo": "Caçadors de bolets - Amics del Facebook",
         "descripcion": "· Cada any, l'inici de la tardor porta implícita una febre malaltissa que afecta gent de totes les edats i condicions: és la febre del bolet. Buscar bolets, coneixe'ls , collir-los, cuinar-los, menjar-se'ls... un costum que es renova de generació en generació i que apassiona per igual gent de camp i gent de ciutat. TV3 s'afegeix a aquesta febre amb l'estrena de la sèrie \"Caçadors de bolets\". L'ou de reig, el cep, el rovelló, els rossinyols, els fredolics, els camagrocs, les llenegues, els carlets, les tòfones... Cada any, milers de catalans surten a la muntanya a buscar aquest aliment natural, són els caçadors de bolets. Homes i dones, gastrònoms, biòlegs, pagesos, professionals urbanites, jubilats, funcionaris, mestresses de casa... tots van a la recerca del bolet per motius ben diferents. TV3 ofereix \"Caçadors de bolets.",
-        "inicio": 1798444156.0,
-        "fin": 1798445710.0
+        "inicio": 1798444248.0,
+        "fin": 1798445802.0
       },
       {
         "titulo": "Caçadors de bolets - Instagramers",
         "descripcion": "· És el programa número 103 i pujarem al Pallars Jussà a buscar bolets amb una colla de boletaires instagramers.Un grup d'amics procedents de llocs diversos de Catalunya que, de tant en tant, surten a caçar bolets junts, amb cistell i telèfon mòbil.",
-        "inicio": 1798445710.0,
-        "fin": 1798447338.0
+        "inicio": 1798445802.0,
+        "fin": 1798447431.0
       },
       {
         "titulo": "Caçadors de bolets - Caravanistes",
         "descripcion": "· En aquest capítol anirem fins al Berguedà i acompanyarem un grup de caravanistes, veterans boletaires la majoria, a buscar rovellons, llenegues i camagrocs.",
-        "inicio": 1798447338.0,
-        "fin": 1798448820.0
+        "inicio": 1798447431.0,
+        "fin": 1798448940.0
       },
       {
         "titulo": "This Is Art - Vergonya",
         "descripcion": "· La vergonya té moltes cares i es disfressa de moltes maneres. Per Cyrano de Bergerac, té forma de nas. En el programa d'avui descobrirem que la vergonya, amb la seva capacitat particular per anul·lar la resta d'emocions, ha estat el motor d'una llarga llista d'obres d'art. I ho farem a través de la història del mateix Cyrano. El cèlebre personatge de la literatura universal serà el nostre protagonista; valent amb l'espasa i brillant amb la ploma, però incapaç de declarar l'amor a Roxanne per la vergonya que li provoca el seu nas. Amb Ramon Gener comprovarem les contradiccions que és capaç de generar aquesta emoció en l'art. Per què ens fa vergonya la nuesa, però, en canvi, la veiem com una cosa natural a \"Les senyoretes del carrer d'Avinyó.",
-        "inicio": 1798448820.0,
-        "fin": 1798451700.0
+        "inicio": 1798448940.0,
+        "fin": 1798451796.0
       },
       {
         "titulo": "Òpera en texans - Rigoletto",
         "descripcion": "· Ja la tenim aquí. \"La donna è mobile\". El \"hit\" més famós de tota la història de la música, de 400 anys d'òpera. \"Òpera en texans\" munta un karaoke popular al parc de la Ciutadella. També presenta la versió sorprenent que n'han fet els Pepet i Marieta. Però \"Rigoletto\" és molt més que \"La donna è mobile\". És un drama colossal, el drama d'un pare esguerrat que fa tot el possible per defensar la seva filla. Una òpera magnífica que obliga Verdi a transformar la manera d'escriure les òperes.",
-        "inicio": 1798451700.0,
-        "fin": 1798453380.0
+        "inicio": 1798451796.0,
+        "fin": 1798453502.0
       },
       {
         "titulo": "QuèQui - Tinc gana o m'ho sembla?",
         "descripcion": "· L'obesitat és una malaltia crònica que ha esdevingut epidèmia. Descobrirem un nou medicament per combatre-la i parlarem de gana i sacietat amb el cuiner Arnau París.",
-        "inicio": 1798453380.0,
-        "fin": 1798455660.0
+        "inicio": 1798453502.0,
+        "fin": 1798455723.0
       },
       {
         "titulo": "Quan arribin els marcians - Les noves vedets i T de Teatre · Un espai setmanal on reflexionar i fer-se preguntes per tal d'entendre i explicar la condició humana a través de la cultura",
         "descripcion": "· Les vedets del S.XXI i Marta Pérez i Mamen Duch, membres de la companyia T de Teatre, a qui podem veure al Teatre Poliorama amb \"T'estimo si he begut.",
-        "inicio": 1798455660.0,
-        "fin": 1798457520.0
+        "inicio": 1798455723.0,
+        "fin": 1798457549.0
       },
       {
         "titulo": "Il·luminats - Ens guarim la infoxicació digital en un sanatori amb Íngrid Guardiola · Un programa cultural de llibertat creativa que convida l'espectador a un viatge singular",
         "descripcion": "· Jordi Lara ha ingressat en un sanatori per guarir-se d'infoxicació digital, Íngrid Guardiola l'acompanya.",
-        "inicio": 1798457520.0,
-        "fin": 1798459920.0
+        "inicio": 1798457549.0,
+        "fin": 1798459892.0
       },
       {
         "titulo": "Animals arquitectes - Bosch Capdeferro",
         "descripcion": "· Gironins de soca-rel, entenen l'arquitectura com un acte d'humilitat i d'amor cap al món.",
-        "inicio": 1798459920.0,
-        "fin": 1798461873.0
+        "inicio": 1798459892.0,
+        "fin": 1798461846.0
       },
       {
         "titulo": "Animals arquitectes - Aulets",
         "descripcion": "· Des de Mallorca fan una arquitectura de gran sensibilitat que reivindica l'ecologia i les tradicions de l'illa.",
-        "inicio": 1798461873.0,
-        "fin": 1798469400.0
+        "inicio": 1798461846.0,
+        "fin": 1798469433.0
       },
       {
         "titulo": "La Renaixença - La gomina · Trobar objectes antics que amaguen grans històries personals",
         "descripcion": "· En Peyu s'ha enfadat per l'objecte de què parlem avui: la gomina. Diu que és una falta de respecte cap a ell i cap a totes les persones calbes de Catalunya. L'Àlex ha proposat de canviar-ho per la pinta. Però no: dediquem el capítol a la gomina. Ens visita una de les veus de Catalunya: en Lluís Soler. L'única persona a qui la gent saluda pel carrer dient-li \"violador\" de manera afectuosa. A \"Històries per passejar el gos\" portem a la Pua per la mort del mag Chung Ling Soo.",
-        "inicio": 1798469400.0,
-        "fin": 1798473000.0
+        "inicio": 1798469433.0,
+        "fin": 1798472994.0
       },
       {
         "titulo": "Quèquicom - Tonyina, devorador devorat",
         "descripcion": "· És bo menjar tonyina? Té Anisakis? Conté uns nivells de mercuri tolerables? Està encara a la vora de l'extinció? Ara hi ha granges d'engreix. Com s'ho fan per pescar-les vives? La tonyina és un Fórmula 1 submarí. Accelera de 0 a 70 km/h en un no res i neda 200 quilòmetres al dia. És un producte de luxe. Tot i que té traces de mercuri, la seva carn és tan apreciada que la sobrepesca ha estat a gairebé a punt d'acabar amb l'espècie. Però gràcies a les restriccions, la situació sembla millorar. Anem a pescar tonyines amb una biòloga per posar-los sensors. Així s'obtenen dades sobre el comportament i la població en la Mediterrània. Georgina Pujol busseja entre tonyines de 200 kg en una gàbia d'engreix de l'empresa Balfegó. Com que és un gran depredador, aquest peix acumula metalls pesants. El Laboratori de Toxicologia de la Universitat Rovira i Virgili, analitza els nivells de mercuri de la Georgina i li expliquen quins efectes té aquest metall en el cos.",
-        "inicio": 1798473000.0,
-        "fin": 1798474884.0
+        "inicio": 1798472994.0,
+        "fin": 1798474879.0
       },
       {
         "titulo": "Quèquicom - TN: imatge virtual, contingut real",
         "descripcion": "· Us imagineu un plató d'informatius tan gran com un camp de futbol? En què puguin aparèixer virtualment els corresponsals davant del presentador? Trenta anys després del primer \"Telenotícies Vespre.",
-        "inicio": 1798474884.0,
-        "fin": 1798476727.0
+        "inicio": 1798474879.0,
+        "fin": 1798476723.0
       },
       {
         "titulo": "Quèquicom - QQC i ... la física",
         "descripcion": "· El grec Arquimedes de Siracusa va fer nombroses aportacions al món de la ciència. Una de les més conegudes és el principi que porta el seu nom, que podem experimentar, per exemple, en inflar els pulmons quan ens banyem en una piscina. Arquimedes també va descriure el sistema de palanca, en què el repartiment dels pesos és determinant: explicarem com funciona en el cas dels castells o de la bicicleta. Per tot això i molt més, Arquimedes és considerat un dels matemàtics més importants de la història.",
-        "inicio": 1798476727.0,
-        "fin": 1798478640.0
+        "inicio": 1798476723.0,
+        "fin": 1798478585.0
       },
       {
         "titulo": "This Is Art - Alegria",
         "descripcion": "· En aquesta nova entrega de \"This is Art\" tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, \"This is Art\" vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.",
-        "inicio": 1798478640.0,
-        "fin": 1798481640.0
+        "inicio": 1798478585.0,
+        "fin": 1798481612.0
       },
       {
         "titulo": "Gran! - \"Bola de Drac\"",
         "descripcion": "· A partir de la recerca de set boles màgiques que permeten invocar un drac que concedeix desitjos, el dibuixant i guionista Akira Toriyama va concebre l'any 1984 \"Bola de drac.",
-        "inicio": 1798481640.0,
-        "fin": 1798482250.0
+        "inicio": 1798481612.0,
+        "fin": 1798482223.0
       },
       {
         "titulo": "Gran! - \"Mar i cel\"",
         "descripcion": "· \"Mar i cel\" és el musical de la companyia Dagoll Dagom que va revolucionar el teatre català amb la seva estrena el 1988. La història d'amor entre Saïd i Blanca, les cançons i l'espectacular escenografia amb un gran vaixell ha captivat a diverses generacions d'espectadors.",
-        "inicio": 1798482250.0,
-        "fin": 1798482720.0
+        "inicio": 1798482223.0,
+        "fin": 1798482740.0
       },
       {
         "titulo": "Tot torna - 1985",
         "descripcion": "· Sinopsi global Tot torna.",
-        "inicio": 1798482720.0,
-        "fin": 1798484435.0
+        "inicio": 1798482740.0,
+        "fin": 1798484455.0
       },
       {
         "titulo": "Tot torna - 1999",
         "descripcion": "· Repassem el 1999, l'any que el planeta entra en psicosi per l'arribada del canvi de mil·lenni mentre Catalunya queda inundada d'aigua i de Furbys. A més, Van Gaal perd els nervis i dues creacions catalanes ho revolucionen tot: el \"come kaca\" i \"Plats bruts\".",
-        "inicio": 1798484435.0,
-        "fin": 1798486215.0
+        "inicio": 1798484455.0,
+        "fin": 1798486236.0
       },
       {
         "titulo": "Tot torna - 2004",
         "descripcion": "· Repassem el 2004, l'any que Joan Clos balla al ritme de Carlinhos Brown per l'arribada del Fòrum de les Cultures. Carod-Rovira negocia amb ETA, Zapatero guanya les eleccions després de l'11M i Leo Messi debuta coincidint amb la retirada de Maradona (el de la Rambla).",
-        "inicio": 1798486215.0,
-        "fin": 1798488000.0
+        "inicio": 1798486236.0,
+        "fin": 1798488106.0
       },
       {
         "titulo": "Jet lag - The End",
         "descripcion": "· La relació entre la Sílvia i la Sofia passa per una greu crisi...El Santi confessa a la Carla que ja se sent preparat per mantenir relacions sexuals. La Carla s'angoixa: Anirà bé? Estaran a l'altura? Les expectatives es compliran?!!! L'Esther vol que l'Andreu parli d'home a home amb el seu fill de sis anys, el Josep Maria, i li expliqui tot el referent al despertar sexual.",
-        "inicio": 1798488000.0,
-        "fin": 1798489884.0
+        "inicio": 1798488106.0,
+        "fin": 1798490117.0
       },
       {
         "titulo": "Jet lag - Projeccions",
         "descripcion": "· Tots, excepte la Carla, decideixen passar el cap de setmana junts amb les criatures a la muntanya però la seva intenció es veu frustrada per culpa del mal temps que farà que l'hagin de passar igualment junts però a casa. Les diferents maneres d'educar i les projeccions de cada família sobre els fills farà que el cap de setmana no sigui tan plàcid com havien previst. La Carla es prepara un càsting per una pel·lícula amb l'ajuda de la Diana.",
-        "inicio": 1798489884.0,
-        "fin": 1798500240.0
+        "inicio": 1798490117.0,
+        "fin": 1798500552.0
       },
       {
         "titulo": "La Renaixença - El trepant",
         "descripcion": "· El trepant, la perforadora, \"la Makita.",
-        "inicio": 1798500240.0,
-        "fin": 1798502037.0
+        "inicio": 1798500552.0,
+        "fin": 1798502319.0
       },
       {
         "titulo": "El món de Pepe Rubianes - L'últim viatge",
         "descripcion": "· En aquest episodi, descobrirem nous viatges que inspiraven l'impuls creatiu de Rubianes més enllà del teatre. Viatjarem a Granada per fer el recorregut del seu admirat Lorca, el veurem en la seva faceta documentalista per la seva estimada Kenya, i anirem fins a Etiòpia, el país que va inspirar el seu darrer xou. Tot això abans del seu últim viatge, el de les cendres, que van quedar repartides entre els països que van marcar la seva vida.",
-        "inicio": 1798502037.0,
-        "fin": 1798503960.0
+        "inicio": 1798502319.0,
+        "fin": 1798504199.0
       },
       {
         "titulo": "Els habitants de la fi del món - Noruega",
         "descripcion": "· Ben Fogle visita una illa remota de Noruega on viuen l'Elena i la seva parella Frode, que hi han construït el seu somni durant 20 anys. Allà descobreix les dificultats extremes de viure-hi i participa en la construcció d'un hostal, comprovant que és un dels llocs més durs del món per aixecar-lo.",
-        "inicio": 1798503960.0,
-        "fin": 1798506639.0
+        "inicio": 1798504199.0,
+        "fin": 1798506845.0
       },
       {
         "titulo": "Els habitants de la fi del món - Portugal",
         "descripcion": "· Ben Fogle visita el centre de Portugal, on en Luke i la Sarah, una parella maltesa, han deixat les seves carreres per viure en una granja abandonada. Malgrat les dificultats, tiren endavant amb creativitat i amb el suport d'una comunitat autosuficient.",
-        "inicio": 1798506639.0,
-        "fin": 1798517400.0
+        "inicio": 1798506845.0,
+        "fin": 1798517359.0
       },
       {
         "titulo": "L'última filla",
         "descripcion": "· Els primers records de la Brenda són de créixer en una família d'acollida blanca i amorosa, abans que la segrestessin sobtadament i la tornessin amb la seva família aborigen. L'última filla és un documental sobre el viatge de la Brenda per descobrir la veritat sobre el seu passat i reconciliar les dues cares de la seva família.",
-        "inicio": 1798517400.0,
-        "fin": 1798518565.0
+        "inicio": 1798517359.0,
+        "fin": 1798518521.0
       },
       {
         "titulo": "Les Feres - Ginestà",
         "descripcion": "· En directe des del mercat de Sant Andreu, Barcelona.",
-        "inicio": 1798518565.0,
-        "fin": 1798519560.0
+        "inicio": 1798518521.0,
+        "fin": 1798519463.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798519560.0,
-        "fin": 1798519800.0
+        "inicio": 1798519463.0,
+        "fin": 1798519783.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798519800.0,
+        "inicio": 1798519783.0,
         "fin": 1798520760.0
       },
       {
@@ -4496,42 +4532,42 @@
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
         "inicio": 1798120680.0,
-        "fin": 1798122600.0
+        "fin": 1798122480.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1798122600.0,
-        "fin": 1798122900.0
+        "inicio": 1798122480.0,
+        "fin": 1798122960.0
       },
       {
         "titulo": "Al detalle T1 E367",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1798122900.0,
-        "fin": 1798123200.0
+        "inicio": 1798122960.0,
+        "fin": 1798123800.0
       },
       {
         "titulo": "Tu tiempo con Roberto Brasero",
         "descripcion": "· Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Roberto Brasero.",
-        "inicio": 1798123200.0,
-        "fin": 1798123500.0
+        "inicio": 1798123800.0,
+        "fin": 1798124160.0
       },
       {
         "titulo": "Sueños de libertad T1 E717",
         "descripcion": "· Begoña Montes es una mujer atrapada en un matrimonio abusivo que busca la libertad para ella y su hijastra. Pero la España de 1958 no promete grandes oportunidades para una mujer sola.\n· País: España",
-        "inicio": 1798123500.0,
+        "inicio": 1798124160.0,
         "fin": 1798128000.0
       },
       {
         "titulo": "Y ahora, Sonsoles T5 E1060",
         "descripcion": "· Programa de actualidad en directo presentado por Sonsoles Ónega. Contará con los mejores invitados y colaboradores en plató para comentar las noticias y sucesos más relevantes de cada día.\n· País: España",
         "inicio": 1798128000.0,
-        "fin": 1798137000.0
+        "fin": 1798136700.0
       },
       {
         "titulo": "Pasapalabra T5 E1680",
         "descripcion": "· Concurso de habilidad lingüística entre dos equipos formados por famosos y concursantes.\n· País: España",
-        "inicio": 1798137000.0,
+        "inicio": 1798136700.0,
         "fin": 1798140600.0
       },
       {
@@ -5494,24 +5530,24 @@
         "titulo": "ElDesmarque de Cuatro mediodía. Lunes a viernes",
         "descripcion": "· Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, \"El Desmarque de Cuatro\" ofrece imágenes curiosas del universo deportivo.\n· País: España\n· Presenta: Manu Carreño.",
         "inicio": 1798120560.0,
-        "fin": 1798121400.0
+        "fin": 1798121640.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798121400.0,
-        "fin": 1798122600.0
+        "inicio": 1798121640.0,
+        "fin": 1798122720.0
       },
       {
         "titulo": "Todo es mentira T11 E102",
         "descripcion": "· Espacio que analiza las noticias falsas y los bulos que inundan las páginas de los diarios y las redes sociales. Risto Mejide y su equipo ponen humor a este ácido análisis de la actualidad.\n· País: España",
-        "inicio": 1798122600.0,
-        "fin": 1798135200.0
+        "inicio": 1798122720.0,
+        "fin": 1798135140.0
       },
       {
         "titulo": "Lo sabe, no lo sabe T2 E19",
         "descripcion": "· Xuso Jones recorre la geografía española para hacer participar a la ciudadanía en un concurso de preguntas, en el que pueden ganar hasta 50.000 euros.\n· País: España\n· Presenta: Xuso Jones.\n· Productora: Mediaset España.",
-        "inicio": 1798135200.0,
+        "inicio": 1798135140.0,
         "fin": 1798138800.0
       },
       {
@@ -6288,12 +6324,12 @@
         "titulo": "laSexta Noticias",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.\n· País: España\n· Presenta: Helena Resano.\n· Dirección: César G. Antón.\n· Productora: Globomedia.",
         "inicio": 1798118640.0,
-        "fin": 1798121400.0
+        "fin": 1798121220.0
       },
       {
         "titulo": "laSexta Deportes",
         "descripcion": "· Conducido por José Luis Sánchez, este espacio ofrece la más completa información deportiva.\n· País: España\n· Presenta: Carlota Reig, José Luis Sánchez.",
-        "inicio": 1798121400.0,
+        "inicio": 1798121220.0,
         "fin": 1798122000.0
       },
       {
@@ -6306,12 +6342,12 @@
         "titulo": "Zapeando T14 E3257",
         "descripcion": "· Espacio que comenta con humor la actualidad televisiva.\n· País: España",
         "inicio": 1798122600.0,
-        "fin": 1798128000.0
+        "fin": 1798128060.0
       },
       {
         "titulo": "Dune",
         "descripcion": "· La historia de Paul Atreides, un joven brillante que ha nacido con un destino más grande que él mismo. En esta epopeya, deberá viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su gente.\n· País: Canadá y Estados Unidos\n· Dirección: Denis Villeneuve.\n· Reparto: Timothée Chalamet, Rebecca Ferguson, Zendaya, Oscar Isaac, Javier Bardem, Josh Brolin, Jason Momoa, Stellan Skarsgård, Dave Bautista, Charlotte Rampling, Stephen McKinley Henderson.\n· Guion: Denis Villeneuve, Jon Spaihts, Eric Roth.\n· Música: Hans Zimmer.\n· Producción: Denis Villeneuve, Cale Boyter, Joseph M Caracciolo Jr, Mary Parent.\n· Productora: Warner Bros, Legendary Entertainment, Villeneuve Films.",
-        "inicio": 1798128000.0,
+        "inicio": 1798128060.0,
         "fin": 1798138800.0
       },
       {
@@ -18965,8 +19001,8 @@
         "fin": 1798134300.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T3 E2 · Inocencia trágica",
+        "descripcion": "· Después del asesinato de Racherl Argyle, su hijo es acusado y ahorcado. Pero años después, un extraño personaje aparece para convencer a la familia de que el ejecutado era inocente.\n· País: Reino Unido, Estados Unidos\n· Dirección: Agatha Christie, Dan Zeff, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall, Peter Medak.\n· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Martine McCutcheon, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798134300.0,
         "fin": 1798140360.0
       },
@@ -19127,8 +19163,8 @@
         "fin": 1798220820.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T3 E1 · En el Hotel Bertram",
+        "descripcion": "· Mientras la señorita Marple pasa unas vacaciones en el Hotel Bertram, una de las doncellas aparece estrangulada en el tejado. Con la ayuda de otra mujer del servicio deberá investigar el asesinato.\n· País: Reino Unido, Estados Unidos\n· Dirección: Agatha Christie, Dan Zeff, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall, Peter Medak.\n· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Martine McCutcheon, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798220820.0,
         "fin": 1798226460.0
       },
@@ -27916,7 +27952,7 @@
       },
       {
         "titulo": "Liga Prime Futsal T26/27 · Jornada 14: Barcelona - Inter",
-        "descripcion": "· Penúltima jornada del Torneig d'Obertura. Amb una victòria, els blaugranes tindrien assegurada la segona posició que dona accés directe als play-offs pel títol de Lliga.\n· País: España",
+        "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final.\n· País: España",
         "inicio": 1798390500.0,
         "fin": 1798397100.0
       },
@@ -27964,7 +28000,7 @@
       },
       {
         "titulo": "Liga Prime Futsal T26/27 · Jornada 14: Barcelona - Inter",
-        "descripcion": "· Penúltima jornada del Torneig d'Obertura. Amb una victòria, els blaugranes tindrien assegurada la segona posició que dona accés directe als play-offs pel títol de Lliga.\n· País: España",
+        "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final.\n· País: España",
         "inicio": 1798423200.0,
         "fin": 1798428600.0
       },
@@ -28226,7 +28262,7 @@
       },
       {
         "titulo": "Relaciones asesinas con Faith Jenkins E5",
-        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Reparto: Kenzie Klem.\n· Productora: Mary Bissell, Michelle Lafitte.",
+        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Presenta: Faith Jenkins.\n· Dirección: Thomai Hatsios.\n· Reparto: McCayleigh Daniels, Kenzie Klem, Joy Risker.\n· Productora: Brad Bernstein, Mary Bissell, Texas Crew Productions, Michelle Lafitte.",
         "inicio": 1798170480.0,
         "fin": 1798173240.0
       },
@@ -28250,19 +28286,19 @@
       },
       {
         "titulo": "Abuelas asesinas E4",
-        "descripcion": "· Abuelas asesinas.\n· País: Estados Unidos\n· Dirección: Christopher Mitchell.\n· Reparto: Marc Cataldi, Andrew D Erath.\n· Productora: Julie Insogna, Seth Jarrett.",
+        "descripcion": "· Abuelas asesinas.\n· País: Estados Unidos\n· Presenta: June Squibb.\n· Dirección: Christopher Mitchell.\n· Reparto: Marc Cataldi, Andrew D Erath, Keith Karfve, John Meacham, Kirsten Snowden, Stuart Tomlinson, Nice Vance, Jeff Weekley.\n· Productora: Josh Bingham, Julie Insogna, Seth Jarrett.",
         "inicio": 1798179720.0,
         "fin": 1798182120.0
       },
       {
         "titulo": "Abuelas asesinas E5",
-        "descripcion": "· Abuelas asesinas.\n· País: Estados Unidos\n· Dirección: Christopher Mitchell.\n· Reparto: Andrew D Erath.\n· Productora: Julie Insogna, Seth Jarrett.",
+        "descripcion": "· Abuelas asesinas.\n· País: Estados Unidos\n· Presenta: June Squibb.\n· Dirección: Christopher Mitchell.\n· Reparto: Andrew D Erath, Jeff Weekley, Valorie Crumbley, Christopher Pelant, William Kyzer Cooper, Dustin Bolt, Rosie Gaytan, Jerry Hobbs.\n· Productora: Josh Bingham, Julie Insogna, Seth Jarrett.",
         "inicio": 1798182120.0,
         "fin": 1798184580.0
       },
       {
         "titulo": "Abuelas asesinas E6",
-        "descripcion": "· Abuelas asesinas.\n· País: Estados Unidos\n· Dirección: Christopher Mitchell.\n· Productora: Julie Insogna, Seth Jarrett.",
+        "descripcion": "· Abuelas asesinas.\n· País: Estados Unidos\n· Presenta: June Squibb.\n· Dirección: Christopher Mitchell.\n· Reparto: Heidi Dunkleman, Jay Kelsey, Jason Lene, Terry Quillen, Tina Radtke, Courtney Vance, Larry Logston, Anthony McDowell.\n· Productora: Josh Bingham, Julie Insogna, Seth Jarrett.",
         "inicio": 1798184580.0,
         "fin": 1798187520.0
       },
@@ -28346,25 +28382,25 @@
       },
       {
         "titulo": "Relaciones asesinas con Faith Jenkins E5",
-        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Reparto: Kenzie Klem.\n· Productora: Mary Bissell, Michelle Lafitte.",
+        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Presenta: Faith Jenkins.\n· Dirección: Thomai Hatsios.\n· Reparto: McCayleigh Daniels, Kenzie Klem, Joy Risker.\n· Productora: Brad Bernstein, Mary Bissell, Texas Crew Productions, Michelle Lafitte.",
         "inicio": 1798229280.0,
         "fin": 1798232700.0
       },
       {
         "titulo": "Relaciones asesinas con Faith Jenkins E6",
-        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Productora: Mary Bissell.",
+        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Dirección: Thomai Hatsios.\n· Reparto: James Douglas Dillon, Matthew E Montoya, Christopher Sprague.\n· Productora: Brad Bernstein, Mary Bissell, Faith Jenkins.",
         "inicio": 1798232700.0,
         "fin": 1798236180.0
       },
       {
         "titulo": "Relaciones asesinas con Faith Jenkins E7",
-        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Guion: Mary Bissell.",
+        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Dirección: Thomai Hatsios.\n· Reparto: Stacey A Sheffield, Faith Jenkins, Sasha Amalia West.\n· Guion: Brad Bernstein, Mary Bissell, Michael Hacker.\n· Productora: Faith in Justice Productions.",
         "inicio": 1798236180.0,
         "fin": 1798239540.0
       },
       {
         "titulo": "Relaciones asesinas con Faith Jenkins E8",
-        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Guion: Mary Bissell.\n· Productora: Michelle Lafitte.",
+        "descripcion": "· Relaciones asesinas con Faith Jenkins.\n· País: Estados Unidos\n· Dirección: Thomai Hatsios.\n· Reparto: Jon Bureman, James Douglas Dillon, J.J Fernandez, Zachary Colmenero, Shiloh Taylor, Faith Jenkins.\n· Guion: Brad Bernstein, Mary Bissell, Michael Hacker.\n· Productora: Texas Crew Productions, Michelle Lafitte.",
         "inicio": 1798239540.0,
         "fin": 1798242900.0
       },
@@ -29220,36 +29256,36 @@
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1798120560.0,
-        "fin": 1798122900.0
+        "fin": 1798123020.0
       },
       {
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
-        "inicio": 1798122900.0,
-        "fin": 1798123500.0
+        "inicio": 1798123020.0,
+        "fin": 1798123800.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798123500.0,
-        "fin": 1798123800.0
+        "inicio": 1798123800.0,
+        "fin": 1798124340.0
       },
       {
         "titulo": "La tarde se mueve T1 E56",
         "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España",
-        "inicio": 1798123800.0,
+        "inicio": 1798124340.0,
         "fin": 1798133400.0
       },
       {
         "titulo": "Rueda la Letra T1 E92",
         "descripcion": "· Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.\n· País: España",
         "inicio": 1798133400.0,
-        "fin": 1798137000.0
+        "fin": 1798136700.0
       },
       {
         "titulo": "¡Allá tú! Diarios T5 E56",
         "descripcion": "· Regreso del mítico concurso que pone a prueba la capacidad de negociación de los concursantes. Pone a prueba la capacidad de negociación, intuición y templanza a la hora de tomar decisiones de 22 concursantes en cada programa.\n· País: España",
-        "inicio": 1798137000.0,
+        "inicio": 1798136700.0,
         "fin": 1798141500.0
       },
       {
