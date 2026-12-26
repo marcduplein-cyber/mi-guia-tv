@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798223278.168984,
+  "actualizado": 1798244899.824782,
   "canales": {
     "21 · La 1": [
       {
@@ -42,30 +42,30 @@
         "titulo": "Telediario 1",
         "descripcion": "· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.\n· País: España\n· Presenta: Alejandra Herranz.\n· Productora: Televisión Española (TVE).",
         "inicio": 1798206840.0,
-        "fin": 1798210200.0
+        "fin": 1798210080.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1798210200.0,
+        "inicio": 1798210080.0,
         "fin": 1798210500.0
       },
       {
         "titulo": "El rey león",
         "descripcion": "· Ha nacido Simba, un cachorro de león destinado a ser monarca de todo cuanto se puede contemplar desde la Roca del Rey. Cuando el pequeño es presentado a los habitantes del reino, el rey Mufasa nota una importante ausencia: su envidioso hermano Scar.\n· País: Estados Unidos, Reino Unido y República Sudafricana\n· Dirección: Jon Favreau.\n· Guion: Jeff Nathanson.\n· Música: Hans Zimmer.\n· Producción: Jon Favreau, Karen Gilchrist, Jeffrey Silver.\n· Productora: Walt Disney Pictures, Fairview Entertainment.",
         "inicio": 1798210500.0,
-        "fin": 1798217100.0
+        "fin": 1798216920.0
       },
       {
         "titulo": "Las crónicas de Blancanieves: El cazador y la reina del hielo · Las crónicas de Blancanieves: El Cazador y la Reina del Hielo",
         "descripcion": "· Un cazador y una guerrera, que desafían un decreto contra el amor, luchan contra una reina del hielo y su malvada hermana resucitada.\n· País: China, Estados Unidos y Reino Unido\n· Dirección: Cedric Nicolas-Troyan.\n· Reparto: Chris Hemsworth, Charlize Theron, Emily Blunt, Nick Frost, Sam Claflin, Jessica Chastain, Liam Neeson.\n· Guion: Evan Spiliotopoulos, Craig Mazin, Evan Daugherty.\n· Música: James Newton Howard.\n· Producción: Joe Roth.\n· Productora: Roth Films, Universal Pictures, Perfect World Pictures.",
-        "inicio": 1798217100.0,
-        "fin": 1798223100.0
+        "inicio": 1798216920.0,
+        "fin": 1798223160.0
       },
       {
         "titulo": "Ahora los padres son ellos",
         "descripcion": "· Mientras dos clanes acuden al cumpleaños de los jóvenes gemelos, el pluriempleo de Greg Focker en una empresa farmacéutica amenaza con hacer fracasar su posición de confianza con Jack, su estirado suegro.\n· País: Estados Unidos\n· Dirección: Paul Weitz.\n· Reparto: Robert De Niro, Ben Stiller, Owen Wilson, Blythe Danner, Teri Polo, Barbra Streisand, Dustin Hoffman, Jessica Alba, Harvey Keitel, Laura Dern.\n· Guion: John Hamburg, Larry Stuckey.\n· Música: Stephen Trask.\n· Producción: Robert De Niro, John Hamburg, Jay Roach, Jane Rosenthal.\n· Productora: Universal Pictures, DreamWorks SKG.",
-        "inicio": 1798223100.0,
+        "inicio": 1798223160.0,
         "fin": 1798228500.0
       },
       {
@@ -818,36 +818,36 @@
         "titulo": "Saber y ganar T30 E691",
         "descripcion": "· Programas ESPECIALES DE NAVIDAD. Segundo de los 14 programas en los que participarán estudiantes de 4o de la ESO.\n· País: España\n· Dirección: Abigail Schaaff.",
         "inicio": 1798209360.0,
-        "fin": 1798212300.0
+        "fin": 1798212480.0
       },
       {
         "titulo": "El Salvaje Mar Báltico: Entre Estonia y Finlandia",
         "descripcion": "· El litoral que se extiende desde Estonia a Finlandia comprende decenas de miles de islas, la isla sueca de Gotland y el mar del archipiélago finlandés, de playas pedregosas y llanas y de altos acantilados de piedra caliza.\n· País: Alemania\n· Dirección: Christoph Hauschild, Almut Hauschild.\n· Guion: Lothar Frenz.\n· Productora: Westdeutscher Rundfunk (WDR), NDR Naturfilm, Studio Hamburg DocLights.",
-        "inicio": 1798212300.0,
-        "fin": 1798215600.0
+        "inicio": 1798212480.0,
+        "fin": 1798215720.0
       },
       {
         "titulo": "Un año cazando en las montañas E2",
         "descripcion": "· El verano es corto en la montaña y el invierno se acerca, y solo los más duros tienen la determinación para soportarlo.\n· País: España\n· Dirección: Phil Coles.",
-        "inicio": 1798215600.0,
-        "fin": 1798217100.0
+        "inicio": 1798215720.0,
+        "fin": 1798217400.0
       },
       {
         "titulo": "La Costa Quebrada: Naturaleza entre las mareas",
         "descripcion": "· Este documental recorre la belleza indómita de La Costa Quebrada, un tramo escarpado de la costa cantábrica del norte de España.\n· País: España",
-        "inicio": 1798217100.0,
-        "fin": 1798218900.0
+        "inicio": 1798217400.0,
+        "fin": 1798219020.0
       },
       {
         "titulo": "Caminando entre dinosaurios · Los hermanos Utahraptor",
         "descripcion": "· Utah, hace 130 millones de años, una manada de dinosaurios lucha por alcanzar la edad adulta, perseguidos por un grupo de Utahraptors, uno de los mayores depredadores. Una lucha a vida o muerte que culmina en un enfrentamiento final.\n· País: Reino Unido\n· Producción: Kirsty Wilson.",
-        "inicio": 1798218900.0,
-        "fin": 1798221900.0
+        "inicio": 1798219020.0,
+        "fin": 1798222020.0
       },
       {
         "titulo": "Caminando entre dinosaurios · La manada de Albertosaurus",
         "descripcion": "· Hace 71 millones de años vivió un Albertosaurus adolescente. Debía ganarse su lugar en una manada feroz y letal o morir de hambre. Hoy, paleontólogos del oeste de Canadá están desenterrando sus restos, lo que nos permite imaginar su historia.\n· País: Reino Unido\n· Producción: Kirsty Wilson.",
-        "inicio": 1798221900.0,
+        "inicio": 1798222020.0,
         "fin": 1798224900.0
       },
       {
@@ -4490,12 +4490,12 @@
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
         "inicio": 1798207140.0,
-        "fin": 1798209900.0
+        "fin": 1798209120.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1798209900.0,
+        "inicio": 1798209120.0,
         "fin": 1798210200.0
       },
       {
@@ -4508,24 +4508,24 @@
         "titulo": "Tu tiempo con Roberto Brasero",
         "descripcion": "· Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Roberto Brasero.",
         "inicio": 1798210500.0,
-        "fin": 1798210800.0
+        "fin": 1798210740.0
       },
       {
         "titulo": "Padre no hay más que uno 3",
         "descripcion": "· Se acercan las Navidades y la familia de \"Padre no hay más que uno\" se enfrenta a nuevas y divertidas peripecias. Los niños rompen accidentalmente una figurilla del Belén de colección de su padre y deben conseguir por todos los medios una igual.\n· País: España\n· Dirección: Santiago Segura.\n· Reparto: Santiago Segura, Toni Acosta, Martina Valeria de Antioquía, Calma Segura, Luna Fulgencio, Carlos González Morollón.\n· Guion: Marta González de Vega, Santiago Segura.\n· Productora: Atresmedia Cine, Atresmedia, Bowfinger International Pictures, Padre no hay más que uno 3, Sony Pictures International Productions.",
-        "inicio": 1798210800.0,
-        "fin": 1798217700.0
+        "inicio": 1798210740.0,
+        "fin": 1798217820.0
       },
       {
         "titulo": "Héroes de barrio",
         "descripcion": "· Paula tiene 9 años y sueña con ser futbolista. Cuando el equipo en el que juega está en quiebra, su padre Luis le promete hablar con el jugador del Betis Joaquín. El sueño de Paula está en juego, ahora toca hacer lo imposible por no defraudarla.\n· País: España\n· Dirección: Ángeles Reiné.\n· Reparto: Antonio Pagudo, Luna Fulgencio, Alex O'Dogherty, Lisi Linder, Jesús Olmedo.\n· Guion: Antonio Prieto, Ángeles Reiné.\n· Música: Alfonso Casado.\n· Producción: Eduardo Campoy, Eduardo Galdo.\n· Productora: Galdo Media, Spal Films, S.L.",
-        "inicio": 1798217700.0,
-        "fin": 1798223100.0
+        "inicio": 1798217820.0,
+        "fin": 1798223220.0
       },
       {
         "titulo": "Paris, vino y romances",
         "descripcion": "· Isabelle se ha quedado a cargo del viñedo de su padre, y está dispuesta a conseguir el prestigio que merecen sus vinos. Su primer paso es irse a París, a participar en un famoso concurso enólogo.\n· País: Bulgaria y Estados Unidos\n· Dirección: Alex Zamm.\n· Reparto: Maxim De Villiers, Marianne Stanicheva, Irini Jambonas, Pavel Douglas, Bogdana Kotareva, Rob Kelty, Kitodar Todorov, Lolita Davidovich, Dan Jeannotte, Roxanne McKee, Jen Lilley, Michael Xavier.\n· Guion: Alex Wright, Joelle Sellner.\n· Productora: Dynamic Television, Phillip J. Roth, BUFO.",
-        "inicio": 1798223100.0,
+        "inicio": 1798223220.0,
         "fin": 1798228800.0
       },
       {
@@ -5470,12 +5470,12 @@
         "titulo": "El médico",
         "descripcion": "· En la Inglaterra del siglo XI, el joven Rob Cole se queda huérfano al morir su madre víctima de una extraña enfermedad.\n· País: Alemania\n· Dirección: Philipp Stölzl.\n· Reparto: Tom Payne, Ben Kingsley, Stellan Skarsgård, Emma Rigby, Olivier Martinez, Elyas M'Barek, Michael Marcus, Makram Khoury, Stanley Townsend.\n· Guion: Jan Berger.\n· Música: Ingo Frenzel.\n· Producción: Nico Hofmann, Wolf Bauer.\n· Productora: ARD Degeto Film, UFA Cinema, Beta Cinema.",
         "inicio": 1798209240.0,
-        "fin": 1798219200.0
+        "fin": 1798219560.0
       },
       {
         "titulo": "El Rey Escorpión · El rey Escorpión",
         "descripcion": "· El líder de un grupo de mercenarios del desierto es contratado para asesinar a un tirano despiadado y a su brujo vidente.\n· País: Alemania, Bélgica y Estados Unidos\n· Dirección: Chuck Russell.\n· Reparto: Dwayne Johnson, Steven Brand, Michael Clarke Duncan, Kelly Hu, Nick Hermz, Te'Amir Sweeney, Yuki Tokuhiro, Tutu Sweeney, Angelica Castro, Sonia Vera, K.D Aubert, Sylvester Stallone, Branscombe Richmond, Peter Facinelli, Bernard Hill, Grant Heslov.\n· Guion: Jonathan Hales, William Osborne, Stephen Sommers, David Hayter.\n· Música: John Debney.\n· Producción: Stephen Sommers, James Jacks, Sean Daniel, Kevin Misher.\n· Productora: Richard Luke Rothschild, Josh McLaglen, Michael Tronick.",
-        "inicio": 1798219200.0,
+        "inicio": 1798219560.0,
         "fin": 1798225200.0
       },
       {
@@ -13862,7 +13862,7 @@
       },
       {
         "titulo": "Batalla de restaurantes",
-        "descripcion": "· Descubre el mejor entretenimiento en Movistar Plus. Disfruta de talk shows en vivo, late nights y programas divertidos. ¡Únete hoy y empieza a reír!",
+        "descripcion": "· Alberto Chicote recorre diversas ciudades para descubrir los mejores locales. El cocinero mostrará cómo cuatro restaurantes de una misma ciudad y especializados en el mismo plato local, se enfrentarán para obtener un premio de 10.000 euros.\n· País: España\n· Presenta: Alberto Chicote.",
         "inicio": 1798312500.0,
         "fin": 1798319100.0
       },
@@ -29376,18 +29376,18 @@
         "titulo": "ElDesmarque Telecinco fin de semana",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Matías Prats (hijo), Luis García (Presentador).",
         "inicio": 1798209180.0,
-        "fin": 1798209900.0
+        "fin": 1798210020.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798209900.0,
-        "fin": 1798210800.0
+        "inicio": 1798210020.0,
+        "fin": 1798210740.0
       },
       {
         "titulo": "Fiesta T7 E45",
         "descripcion": "· Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.\n· País: España",
-        "inicio": 1798210800.0,
+        "inicio": 1798210740.0,
         "fin": 1798228800.0
       },
       {
