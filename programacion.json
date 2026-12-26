@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798287964.118471,
+  "actualizado": 1798309298.800315,
   "canales": {
     "21 · La 1": [
       {
@@ -24,18 +24,18 @@
         "titulo": "Viaje al centro de la tele T10 · Pioneras de la tele",
         "descripcion": "· Un viaje en el recuerdo de las mujeres que aportaron su trabajo, su talento y su determinación para hacer una televisión cada vez más moderna, divertida y pegada a la realidad.\n· País: España\n· Presenta: Santiago Segura.\n· Dirección: Pedro Santos.\n· Productora: Carmen Ortiz.",
         "inicio": 1798279260.0,
-        "fin": 1798282800.0
+        "fin": 1798282980.0
       },
       {
         "titulo": "Viaje al centro de la tele T8 · 70 y Pop",
         "descripcion": "· Viaje musical alrededor de las canciones que encabezaron las listas de éxitos en los 70.\n· País: España\n· Dirección: Pedro Santos.",
-        "inicio": 1798282800.0,
-        "fin": 1798286700.0
+        "inicio": 1798282980.0,
+        "fin": 1798286640.0
       },
       {
         "titulo": "D Corazón T4 E301",
         "descripcion": "· Anne Igartiburu y Javi Hoyos hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.\n· País: España\n· Dirección: Eric Trenkamp.",
-        "inicio": 1798286700.0,
+        "inicio": 1798286640.0,
         "fin": 1798293300.0
       },
       {
@@ -818,42 +818,42 @@
         "titulo": "Reduce tu huella T1 · Bienvenido Mr. Chip",
         "descripcion": "· Adela Úcar, viaja por España con el objetivo de crear conciencia medioambiental y mostrar ejemplos de sostenibilidad y respeto a la naturaleza.\n· País: España\n· Dirección: Nahúm Varas.\n· Productora: Matias Venables.",
         "inicio": 1798279200.0,
-        "fin": 1798282500.0
+        "fin": 1798282440.0
       },
       {
         "titulo": "Reduce tu huella T1 · Menos es más",
         "descripcion": "· Adela Úcar, viaja por España con el objetivo de crear conciencia medioambiental y mostrar ejemplos de sostenibilidad y respeto a la naturaleza.\n· País: España\n· Dirección: Nahúm Varas.",
-        "inicio": 1798282500.0,
-        "fin": 1798285800.0
+        "inicio": 1798282440.0,
+        "fin": 1798285980.0
       },
       {
         "titulo": "Página 2 T20 · Especial Navidad",
         "descripcion": "· Página Dos propone un especial navideño, con Carmen Posadas y su Licencia para espiar y Paula Hawkins con su Punto ciego como platos fuertes.\n· País: España",
-        "inicio": 1798285800.0,
-        "fin": 1798287600.0
+        "inicio": 1798285980.0,
+        "fin": 1798287840.0
       },
       {
         "titulo": "París, el misterio del palacio desaparecido",
         "descripcion": "· París, el misterio del palacio desaparecido -.\n· País: Francia\n· Dirección: Stéphane Jacques.\n· Productora: CAPA, France Télévisions, Histoire TV.",
-        "inicio": 1798287600.0,
-        "fin": 1798290900.0
+        "inicio": 1798287840.0,
+        "fin": 1798290960.0
       },
       {
         "titulo": "Jara y sedal T35 · Artemisan, la ciencia al servicio de la caza",
         "descripcion": "· Hoy conoceremos la labor de la fundación Artemisan que convierte en ciencia los datos de miles de cazadores, acerca el campo a la sociedad y lleva el furtivismo a los tribunales.\n· País: España",
-        "inicio": 1798290900.0,
-        "fin": 1798292700.0
+        "inicio": 1798290960.0,
+        "fin": 1798292760.0
       },
       {
         "titulo": "Saber y ganar fin de semana T16 E505",
         "descripcion": "· Programa concurso en el que seis participantes demuestran sus conocimientos y su agilidad mental.",
-        "inicio": 1798292700.0,
-        "fin": 1798295400.0
+        "inicio": 1798292760.0,
+        "fin": 1798295640.0
       },
       {
         "titulo": "Saber y ganar fin de semana T16 E579",
         "descripcion": "· Programa especial de navidad con la participación de diferentes estudiantes de cuarto de la eso.\n· Presenta: Rodrigo Vázquez.",
-        "inicio": 1798295400.0,
+        "inicio": 1798295640.0,
         "fin": 1798298400.0
       },
       {
@@ -4430,30 +4430,30 @@
         "titulo": "La Voz Kids: Grandes momentos T6 E5",
         "descripcion": "· Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.\n· País: España",
         "inicio": 1798278600.0,
-        "fin": 1798286100.0
+        "fin": 1798285860.0
       },
       {
         "titulo": "Cocina abierta de Karlos Arguiñano T16",
         "descripcion": "· Disfruta de los programas al completo de Karlos Arguiñano en ATRESplayer. Menús diarios, trucos de cocina, postres con Eva Arguiñano y la innovación de Joseba Arguiñano.\n· País: España\n· Presenta: Karlos Arguiñano.\n· Productora: Bainet TV.",
-        "inicio": 1798286100.0,
-        "fin": 1798287900.0
+        "inicio": 1798285860.0,
+        "fin": 1798287720.0
       },
       {
         "titulo": "Cocina abierta de Joseba Arguiñano T1",
         "descripcion": "· Joseba Arguiñano abre las puertas de su cocina. Junto a diferentes invitados, el cocinero comparte recetas y conversaciones entre fogones.\n· País: España\n· Presenta: Joseba Arguiñano.",
-        "inicio": 1798287900.0,
-        "fin": 1798289700.0
+        "inicio": 1798287720.0,
+        "fin": 1798289580.0
       },
       {
         "titulo": "La ruleta de la suerte T2026 E4612",
         "descripcion": "· Concurso en el que los participantes hacen girar una ruleta para obtener premios.\n· País: España",
-        "inicio": 1798289700.0,
-        "fin": 1798293600.0
+        "inicio": 1798289580.0,
+        "fin": 1798293540.0
       },
       {
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
-        "inicio": 1798293600.0,
+        "inicio": 1798293540.0,
         "fin": 1798296300.0
       },
       {
@@ -5362,30 +5362,30 @@
         "titulo": "Viajeros Cuatro: Mallorca",
         "descripcion": "· \"Viajeros Cuatro\" inicia en Mallorca su ruta por España de la mano de Ricky Merino, el youtuber Miquel Montoro y La Terremoto de Alcorcón.\n· País: España",
         "inicio": 1798279560.0,
-        "fin": 1798284900.0
+        "fin": 1798284960.0
       },
       {
         "titulo": "Viajeros Cuatro: Puerto Rico",
         "descripcion": "· En pleno Caribe, en las Antillas Mayores, se encuentra Puerto Rico, una isla vibrante y llena de historia y cultura. Actualmente, es un territorio de Estados Unidos con estatus de autogobierno y se la conoce como la isla del encanto.\n· País: España",
-        "inicio": 1798284900.0,
-        "fin": 1798290000.0
+        "inicio": 1798284960.0,
+        "fin": 1798289820.0
       },
       {
         "titulo": "Noticias Cuatro fin de semana",
         "descripcion": "· Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.\n· País: España\n· Presenta: Roberto Arce, Diego Arce, Marta Reyero.",
-        "inicio": 1798290000.0,
-        "fin": 1798293300.0
+        "inicio": 1798289820.0,
+        "fin": 1798293480.0
       },
       {
         "titulo": "ElDesmarque de Cuatro mediodía fin de semana",
         "descripcion": "· Espacio que repasa la actualidad futbolística.\n· País: España",
-        "inicio": 1798293300.0,
-        "fin": 1798295100.0
+        "inicio": 1798293480.0,
+        "fin": 1798295280.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798295100.0,
+        "inicio": 1798295280.0,
         "fin": 1798296000.0
       },
       {
@@ -6156,42 +6156,42 @@
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1798278360.0,
-        "fin": 1798282800.0
+        "fin": 1798282560.0
       },
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
-        "inicio": 1798282800.0,
+        "inicio": 1798282560.0,
         "fin": 1798286100.0
       },
       {
         "titulo": "Equipo de investigación",
         "descripcion": "· Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.\n· País: España\n· Presenta: Glòria Serra.\n· Productora: Antena 3 Televisión.",
         "inicio": 1798286100.0,
-        "fin": 1798290000.0
+        "fin": 1798289700.0
       },
       {
         "titulo": "laSexta Noticias Fin de Semana",
         "descripcion": "· Informativo que resume lo más destacado del día de la mano de Ana Cuesta.\n· País: España\n· Dirección: César G. Antón.",
-        "inicio": 1798290000.0,
-        "fin": 1798293900.0
+        "inicio": 1798289700.0,
+        "fin": 1798293780.0
       },
       {
         "titulo": "laSexta Deportes Fin de Semana",
         "descripcion": "· Un espacio que recoge toda la actualidad deportiva de cada jornada. El programa, presentado porÓscar Rincón, ofrece la más completa información del fútbol, el mejor baloncesto nacional e internacional y la Fórmula 1.\n· País: España\n· Presenta: María Martínez, Óscar Rincón.",
-        "inicio": 1798293900.0,
+        "inicio": 1798293780.0,
         "fin": 1798294500.0
       },
       {
         "titulo": "laSexta Meteo",
         "descripcion": "· Tras el informativo, \"laSexta Meteo\" ofrecerá al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente de nuestro planeta.\n· País: España\n· Presenta: Isabel Zubiaurre, Francisco Cacho, Joanna Ivars.",
         "inicio": 1798294500.0,
-        "fin": 1798295400.0
+        "fin": 1798295340.0
       },
       {
         "titulo": "Aquaman",
         "descripcion": "· Tras descubrir que es el legítimo heredero del reino submarino de Atlantis, Arthur Curry deberá liderar a su pueblo y convertirse en un héroe para el mundo, tanto en la tierra como en los mares.\n· País: Australia y Estados Unidos\n· Dirección: James Wan.\n· Reparto: Jason Momoa, Amber Heard, Willem Dafoe, Nicole Kidman, Patrick Wilson, Dolph Lundgren, Yahya Abdul-Mateen.\n· Guion: David Leslie Johnson-McGoldrick, Will Beall, Dominique Swain.\n· Música: Rupert Gregson-Williams.\n· Producción: Rob Cowan, Peter Safran.\n· Productora: DC Comics, DC Entertainment, The Safran Company, Warner Bros, Panoramic Pictures.",
-        "inicio": 1798295400.0,
+        "inicio": 1798295340.0,
         "fin": 1798304700.0
       },
       {
@@ -8320,203 +8320,131 @@
         "titulo": "Neox Kidz",
         "descripcion": "· Programa infantil y juvenil que estrena las mejores series nacionales e internacionales.\n· País: España",
         "inicio": 1798347600.0,
-        "fin": 1798363500.0
+        "fin": 1798362000.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798363500.0,
+        "titulo": "Neox Kidz",
+        "descripcion": "· Programa infantil y juvenil que estrena las mejores series nacionales e internacionales.\n· País: España",
+        "inicio": 1798362000.0,
         "fin": 1798365600.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "titulo": "Friends T6 E12 · El del chiste",
+        "descripcion": "· A Chandler le molesta que una revista masculina publique el dibujo de Ross dado que ambos dicen haber inventado el chiste. Monica y Rachel no llevan bien la sinceridad de Phoebe. Joey acepta con desgana un trabajo como camarero en Central Perk.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
         "inicio": 1798365600.0,
-        "fin": 1798367760.0
+        "fin": 1798367100.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798367760.0,
-        "fin": 1798369920.0
+        "titulo": "Friends T6 E13 · El de la hermana de Rachel",
+        "descripcion": "· Rachel trata de intentar ayudar a la mimada de su hermana pequeña, Jill, a ser más independiente pero no cuenta con que esta tontee con Ross. Monica no quiere admitir que está enferma y trata constantemente de seducir a Chandler.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798367100.0,
+        "fin": 1798368600.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798369920.0,
-        "fin": 1798372080.0
+        "titulo": "Friends T6 E14 · En el que Chandler no puede llorar",
+        "descripcion": "· Molesta porque Rachel interfiera en su relación con Ross, Jill decide seducirlo. Cuando Joey descubre que la gente cree que Phoebe es una estrella del porno alquila \"Buffy cazavampiros\" y el grupo descubre que se trata de Úrsula.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798368600.0,
+        "fin": 1798370100.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798372080.0,
-        "fin": 1798374240.0
+        "titulo": "Friends T6 E15 · El de lo que podría haber sido (Parte 1)",
+        "descripcion": "· Los amigos fantasean con cómo sería si Rachel y Ross siguieran casados con sus exparejas que no los querían, Monica fuera una virgen gorda, el pobre Chandler trabajara para Joey que sería una estrella de cine y Phoebe fuera corredora de bolsa.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798370100.0,
+        "fin": 1798371600.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798374240.0,
-        "fin": 1798376400.0
+        "titulo": "Friends T6 E16 · El de lo que podría haber sido (Parte 2)",
+        "descripcion": "· En la fantasía especulativa del grupo, Ross hace un trío con su mujer y su amiga y lo dejan de lado. Chandler y Mónica se ayudan mutuamente en su soledad. Rachel descubre la verdad sobre su marido.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798371600.0,
+        "fin": 1798373100.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798376400.0,
+        "titulo": "Friends T6 E17 · El del unagi",
+        "descripcion": "· Chandler y Mónica acuerdan darse regalos hechos por ellos por sus seis meses juntos pero ninguno de los dos prepara nada. Ross trata de enseñarle artes marciales a Rachel y Phoebe. Joey contrata a un imitador.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry, Elliott Gould.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798373100.0,
+        "fin": 1798374600.0
+      },
+      {
+        "titulo": "Los Simpson T32 E22 · El último Barfighter",
+        "descripcion": "· Después de que Moe rompe su regla más sagrada, una sociedad secreta de camareros busca la venganza final contra Homer y sus amigos.\n· País: Estados Unidos\n· Dirección: Mike B Anderson, Timothy Bailey.\n· Reparto: Cesar Mazariegos, Ian McShane, Chris Edgerly, Harry Shearer, Yeardley Smith, Tress MacNeille, Grey Griffin.\n· Guion: Dan Vebber.\n· Productora: 20th Century Fox Television, Gracie Films, Klasky-Csupo, Universal Network Television, Film Roman Productions, Sam Simon, Mike Scully, Matt Selman, The Curiosity Company, Richard K Chung, Tom Gammill, Max Pross.",
+        "inicio": 1798374600.0,
+        "fin": 1798376220.0
+      },
+      {
+        "titulo": "Los Simpson T32 E21 · El agente de A.B.U.E.L.O",
+        "descripcion": "· Un agente secreto británico llega a Springfield en busca de un espía ruso.\n· País: Estados Unidos\n· Dirección: Michael Polcino, Bob Anderson, Mike B Anderson.\n· Reparto: Hank Azaria.\n· Guion: Carolyn Omine.\n· Productora: 20th Century Fox Television, Gracie Films, Klasky-Csupo, Universal Network Television, Film Roman Productions, 20th Television, Al Jean, Matt Selman, James L. Brooks, The Curiosity Company.",
+        "inicio": 1798376220.0,
         "fin": 1798377900.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
+        "titulo": "Los Simpson T32 E19 · Pánico en las calles de Springfield",
+        "descripcion": "· Lisa tiene un nuevo amigo imaginario: una cantante británica deprimida de la década de 1980. Mientras tanto, Homer se convierte en un camionero.\n· País: Estados Unidos\n· Dirección: Mike B Anderson, Matthew Nastuk.\n· Reparto: Chris Edgerly, Yeardley Smith, Hank Azaria, Harry Shearer, Tress MacNeille.\n· Guion: Tim Long.\n· Productora: 20th Century Fox Television, Gracie Films, Klasky-Csupo, Universal Network Television, Film Roman Productions, James L. Brooks, Matt Selman, Denise Sirkot, Mike Scully, The Curiosity Company, Richard Sakai, Felicia Nalivansky-Caplan, Max Pross, Brian J Kaufman.",
         "inicio": 1798377900.0,
-        "fin": 1798379400.0
+        "fin": 1798379520.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798379400.0,
-        "fin": 1798380900.0
+        "titulo": "Los Simpson T32 E17 · Mujeres sin cortar",
+        "descripcion": "· Nos enteramos de que la esposa del jefe Wiggum es más de lo que parece. Mientras tanto, Marge participa en un robo de joyas.\n· País: Estados Unidos\n· Dirección: Mike B Anderson, Chris Clements.\n· Reparto: Natasha Rothwell, Megan Mullally, Hank Azaria, Harry Shearer, Joe Mantegna, Tress MacNeille.\n· Guion: Christine Nangle.\n· Productora: 20th Century Fox Television, Gracie Films, Klasky-Csupo, Universal Network Television, Film Roman Productions, Richard Sakai, Felicia Nalivansky-Caplan, Sam Simon, Mike Scully, Denise Sirkot, Matt Selman, The Curiosity Company, Max Pross.",
+        "inicio": 1798379520.0,
+        "fin": 1798381200.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798380900.0,
-        "fin": 1798382400.0
+        "titulo": "Harry Potter y la cámara secreta",
+        "descripcion": "· Harry Potter y sus amigos, Ron Weasley y Hermione Granger, se enfrentan a nuevos desafíos durante su segundo año en el Colegio Hogwarts de Magia y Hechicería mientras intentan descubrir una fuerza oscura que aterroriza a la escuela.\n· País: Alemania, Estados Unidos y Reino Unido\n· Dirección: Chris Columbus.\n· Reparto: Daniel Radcliffe, Emma Watson, Rupert Grint, Richard Harris, Maggie Smith, Robbie Coltrane, Kenneth Branagh, Alan Rickman, Tom Felton, Jason Isaacs, Richard Griffiths, Fiona Shaw.\n· Guion: Steven Kloves.\n· Música: John Williams.\n· Producción: David Heyman.\n· Productora: Warner Bros, Heyday Films, MIRACLE Productions GmbH & Co. KG, 1492 Pictures.",
+        "inicio": 1798381200.0,
+        "fin": 1798392000.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798382400.0,
-        "fin": 1798383900.0
+        "titulo": "Victor Frankenstein",
+        "descripcion": "· Un joven payaso jorobado es descubierto por un estudiante de medicina conocido como Victor Frankensteni, quien queda fascinado por sus conocimientos sobre medicina. Ambos escapan del circo y comienzan a trabajar en un novedoso experimento.\n· País: Canadá, Estados Unidos y Reino Unido\n· Dirección: Paul McGuigan.\n· Reparto: Daniel Radcliffe, James McAvoy, Jessica Brown Findlay, Charles Dance, Andrew Scott, Mark Gatiss.\n· Guion: Max Landis.\n· Música: Craig Armstrong.\n· Producción: John Davis.\n· Productora: Twentieth Century-Fox Film Corporation, Davis Entertainment, Moving Picture Company (MPC).",
+        "inicio": 1798392000.0,
+        "fin": 1798399200.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798383900.0,
-        "fin": 1798385400.0
+        "titulo": "Yo, Frankenstein",
+        "descripcion": "· Doscientos años después de su creación, la criatura del Dr. Frankenstein, Adam, aún camina sobre la tierra. Sin embargo, cuando se ve en medio de una guerra, Adam descubre que tiene la clave que podría destruir a la especie humana.\n· País: Australia y Estados Unidos\n· Dirección: Stuart Beattie.\n· Reparto: Aaron Eckhart, Bill Nighy, Yvonne Strahovski, Miranda Otto, Jai Courtney, Socratis Otto, Aden Young, Deniz Akdeniz, Kevin Grevioux, Steve Mouzakis, Virginie Le Brun, Robbie Clissold, Yasca Sinigaglia, Nicole Downes, Bryce Hardy.\n· Guion: Stuart Beattie, Kevin Grevioux.\n· Música: Johnny Klimek, Reinhold Heil.\n· Producción: Sidney Kimmel, Gary Lucchesi, Andrew Mason, Tom Rosenberg.\n· Productora: Lionsgate Films, Lakeshore Entertainment, Hopscotch Features, Lionsgate.",
+        "inicio": 1798399200.0,
+        "fin": 1798405800.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798385400.0,
-        "fin": 1798386780.0
+        "titulo": "El mosquetero",
+        "descripcion": "· D'Artagnan sale de Gascogne para emprender una doble misión: unirse a los Mosqueteros y buscar al asesino de sus padres.\n· País: Alemania, Estados Unidos, Luxemburgo y Reino Unido\n· Dirección: Peter Hyams.\n· Reparto: Catherine Deneuve, Mena Suvari, Stephen Rea, Tim Roth, Justin Chambers.\n· Guion: Gene Quintano.\n· Música: David Arnold.\n· Producción: Moshe Diamant.\n· Productora: Tri Pictures.",
+        "inicio": 1798405800.0,
+        "fin": 1798414200.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798386780.0,
-        "fin": 1798388220.0
+        "titulo": "Solomon Kane",
+        "descripcion": "· En el convulso siglo XVI, el brutal capitán Solomon Kane y sus hombres luchan por Inglaterra. En el norte de África, Kane decide asaltar un castillo, pero su misión da un fatídico giro cuando sus hombres comienzan a morir a manos de demoníacas criaturas.\n· País: Francia, Reino Unido y República Checa\n· Dirección: Michael J. Bassett, M.J. Bassett.\n· Reparto: James Purefoy, Max von Sydow, Rachel Hurd-Wood, Isabel Bassett, Pete Postlethwaite, Andrew Whitlaw, Patrick Hurd-Wood, Alice Krige, Lucas Stone, Jason Flemyng, Philip Winchester, Anthony Wilks, Mackenzie Crook, Matthew Stirling.\n· Guion: Michael J. Bassett.\n· Música: Klaus Badelt.\n· Producción: Paul Berrow, Samuel Hadida.\n· Productora: Davis-Films, International Production Company, Wandering Star Pictures, Czech Anglo Productions.",
+        "inicio": 1798414200.0,
+        "fin": 1798419900.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798388220.0,
-        "fin": 1798389660.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798389660.0,
-        "fin": 1798391100.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798391100.0,
-        "fin": 1798392540.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798392540.0,
-        "fin": 1798393980.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798393980.0,
-        "fin": 1798395420.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798395420.0,
-        "fin": 1798396860.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798396860.0,
-        "fin": 1798398300.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798398300.0,
-        "fin": 1798399740.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798399740.0,
-        "fin": 1798401180.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798401180.0,
-        "fin": 1798402620.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798402620.0,
-        "fin": 1798404060.0
-      },
-      {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798404060.0,
-        "fin": 1798405500.0
-      },
-      {
-        "titulo": "Cine",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798405500.0,
-        "fin": 1798413600.0
-      },
-      {
-        "titulo": "Cine",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798413600.0,
-        "fin": 1798419600.0
-      },
-      {
-        "titulo": "Cine",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798419600.0,
+        "titulo": "Detective Knight: última misión",
+        "descripcion": "· El detective Knight se tendrá que enfrentar a Dezi, un paramédico desequilibrado cuyo anhelo siempre ha sido convertirse en policía, antes de que ponga en peligro a la ciudad de Los Ángeles el Día de la Independencia.\n· País: Estados Unidos\n· Dirección: Edward Drake.\n· Reparto: Bruce Willis, Dina Meyer, Jack Kilmer, Willow Shields, Bernie Gewissler, Natalie Jaramillo.\n· Guion: Corey Large.\n· Música: Scott Currie.\n· Productora: Bondlt Media Capital, Buffalo 8 Productions, Lionsgate, Matthew Helderman, Ali Jazayeri, Robert Dean.",
+        "inicio": 1798419900.0,
         "fin": 1798425000.0
       },
       {
         "titulo": "Campeonato Europeo de Póquer",
         "descripcion": "· Emisión de las partidas más emocionantes del Campeonato Europeo de Póquer que enfrenta a los jugadores más selectos y expertos del panorama internacional de este deporte.\n· País: Francia",
         "inicio": 1798425000.0,
-        "fin": 1798426800.0
+        "fin": 1798427100.0
+      },
+      {
+        "titulo": "La Noche de Casino Pause & Play",
+        "descripcion": "· El programa trae cada día toda la emoción de los juegos de casino.\n· País: España",
+        "inicio": 1798427100.0,
+        "fin": 1798428300.0
       },
       {
         "titulo": "Sportium Game Show",
         "descripcion": "· Espacio conducido por Sofía Del Prado que repasa las mejores apuestas y cuotas deportivas.\n· País: España\n· Presenta: Gemma Manzanero, Marc Vila, Sofía del Prado.",
-        "inicio": 1798426800.0,
-        "fin": 1798429200.0
-      },
-      {
-        "titulo": "Atresmúsica",
-        "descripcion": "· Rocío Santos es la cara de este programa que se mueve al ritmo de la información musical. Además, este espacio repasa la agenda de los mejores espectáculos en directo, de las giras más destacadas y de los últimos lanzamientos.\n· País: España",
-        "inicio": 1798429200.0,
+        "inicio": 1798428300.0,
         "fin": 1798430100.0
       },
       {
-        "titulo": "Espacios musicales",
-        "descripcion": "· Emisión de videoclips y piezas musicales.\n· País: España",
+        "titulo": "Galería del coleccionista",
+        "descripcion": "· Espacio comercial.\n· País: España",
         "inicio": 1798430100.0,
         "fin": 1798434000.0
       },
@@ -8524,204 +8452,222 @@
         "titulo": "Neox Kidz",
         "descripcion": "· Programa infantil y juvenil que estrena las mejores series nacionales e internacionales.\n· País: España",
         "inicio": 1798434000.0,
-        "fin": 1798449900.0
+        "fin": 1798448400.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798449900.0,
-        "fin": 1798452000.0
+        "titulo": "Neox Kidz",
+        "descripcion": "· Programa infantil y juvenil que estrena las mejores series nacionales e internacionales.\n· País: España",
+        "inicio": 1798448400.0,
+        "fin": 1798451700.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798452000.0,
-        "fin": 1798454160.0
+        "titulo": "Friends T6 E15 · El de lo que podría haber sido (Parte 1)",
+        "descripcion": "· Los amigos fantasean con cómo sería si Rachel y Ross siguieran casados con sus exparejas que no los querían, Monica fuera una virgen gorda, el pobre Chandler trabajara para Joey que sería una estrella de cine y Phoebe fuera corredora de bolsa.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798451700.0,
+        "fin": 1798453200.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798454160.0,
-        "fin": 1798456320.0
+        "titulo": "Friends T6 E16 · El de lo que podría haber sido (Parte 2)",
+        "descripcion": "· En la fantasía especulativa del grupo, Ross hace un trío con su mujer y su amiga y lo dejan de lado. Chandler y Mónica se ayudan mutuamente en su soledad. Rachel descubre la verdad sobre su marido.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798453200.0,
+        "fin": 1798454700.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798456320.0,
-        "fin": 1798458480.0
+        "titulo": "Friends T6 E17 · El del unagi",
+        "descripcion": "· Chandler y Mónica acuerdan darse regalos hechos por ellos por sus seis meses juntos pero ninguno de los dos prepara nada. Ross trata de enseñarle artes marciales a Rachel y Phoebe. Joey contrata a un imitador.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry, Elliott Gould.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798454700.0,
+        "fin": 1798456200.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798458480.0,
-        "fin": 1798460640.0
+        "titulo": "Friends T6 E18 · El de cuando Ross sale con una estudiante",
+        "descripcion": "· Cuando parte del apartamento se quema, Rache y Phoebe deben decidir si vivir temporalmente con Joey o con Mónica. Ross se mete en un lío por salir con una alumna. Chandler trata de dar un empujón a la carrera de Joey.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry, Elliott Gould.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798456200.0,
+        "fin": 1798457700.0
       },
       {
-        "titulo": "Friends T3",
-        "descripcion": "· Friends es una sofisticada comedia centrada en las vidas de un grupo de amigos en Nueva York.\n· País: Estados Unidos\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
-        "inicio": 1798460640.0,
-        "fin": 1798462800.0
+        "titulo": "Friends T6 E19 · El del frigorífico de Joey",
+        "descripcion": "· Ross se preocupa cuando su alumna y novia se va de vacaciones con sus amigos fiesteros. Rachel necesita una cita para un baile. La nevera de Joey se rompe.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry, Elliott Gould.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798457700.0,
+        "fin": 1798459200.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798462800.0,
-        "fin": 1798464300.0
+        "titulo": "Friends T6 E20 · El de Mac y C.H.E.S.S.E",
+        "descripcion": "· En este episodio compuesto principalmente por escenas de episodios anteriores Joey se presenta a un papel importante en una serie pero Chandler casi lo tira todo por la borda porque se olvida de un mensaje.\n· País: Estados Unidos\n· Dirección: Kevin S. Bright.\n· Reparto: Jennifer Aniston, David Schwimmer, Courteney Cox, Matt LeBlanc, Lisa Kudrow, Matthew Perry, Elliott Gould.\n· Música: Michael Skloff.\n· Productora: Warner Bros. Television, Bright/Kauffman/Crane Productions.",
+        "inicio": 1798459200.0,
+        "fin": 1798460700.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798464300.0,
-        "fin": 1798465800.0
+        "titulo": "Los Simpson T37 E8 · El día de la (re)venta",
+        "descripcion": "· Un misterioso comprador agota las entradas del concierto de \"k-pop\" al que Lisa quiere ir.\n· País: Estados Unidos\n· Dirección: Mike B Anderson.\n· Reparto: Hank Azaria, Harry Shearer, Tress MacNeille, Chris Edgerly.\n· Productora: Gracie Films, James L. Brooks, 20th Television Animation, Matt Groening.",
+        "inicio": 1798460700.0,
+        "fin": 1798462200.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798465800.0,
-        "fin": 1798467300.0
+        "titulo": "Los Simpson T34 E1 · Habeas tortuga",
+        "descripcion": "· Después de quedar en evidencia en otra reunión del pueblo, Homer busca la aceptación en un grupo de internet que investiga la desaparición de una tortuga, pero que acaba encontrando algo mucho más siniestro.\n· País: Estados Unidos\n· Dirección: Matthew Faughnan, Mike B Anderson.\n· Guion: Broti Gupta.\n· Productora: Matt Groening, 20th Television, Brian J Kaufman, James L. Brooks, Richard Sakai, Al Jean, John Frink, 20th Television Animation, Felicia Nalivansky-Caplan, Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
+        "inicio": 1798462200.0,
+        "fin": 1798463760.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798467300.0,
-        "fin": 1798468800.0
+        "titulo": "Los Simpson T34 E9 · Cuando Nelson conoció a Lisa",
+        "descripcion": "· La historia sobre el futuro de la que no o yo creo que no, pero que puede que sí pareja con menos suerte de Springfield.\n· País: Estados Unidos\n· Dirección: Mike B Anderson, Steven Dean Moore.\n· Reparto: Natasha Lyonne, Yeardley Smith, Harry Shearer.\n· Guion: Ryan Koh.\n· Productora: Al Jean, Matt Selman, Denise Sirkot, Jessica Conrad, Felicia Nalivansky-Caplan, Brian J Kaufman, Broti Gupta, Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
+        "inicio": 1798463760.0,
+        "fin": 1798465320.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798468800.0,
-        "fin": 1798470300.0
+        "titulo": "Los Simpson T34 E14 · Carl Carlson cabalga de nuevo",
+        "descripcion": "· Carl se enamora de una bella mujer negra y quiere descubrir las raíces de su propia identidad buscando el origen de una misteriosa hebilla de rodeo.\n· País: Estados Unidos\n· Dirección: Mike B Anderson, Michael Polcino.\n· Guion: Loni Steele Sosthand.\n· Productora: David Mirkin, Mike Reiss, Matt Groening, Matt Selman, Felicia Nalivansky-Caplan, Brian J Kaufman, Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
+        "inicio": 1798465320.0,
+        "fin": 1798466880.0
       },
       {
-        "titulo": "Los Simpson",
-        "descripcion": "· Los Simpson son una familia media americana políticamente incorrecta que vive en la ficticia ciudad de Springfield.\n· País: Estados Unidos\n· Productora: Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
-        "inicio": 1798470300.0,
-        "fin": 1798471800.0
+        "titulo": "Los Simpson T35 E1 · La acera de Homer",
+        "descripcion": "· Homer se siente inútil y se ofrece voluntario para ayudar a cruzar la calle a los niños.\n· País: Estados Unidos\n· Dirección: Mike B Anderson, Steven Dean Moore.\n· Reparto: Michael Rapaport.\n· Guion: Cesar Mazariegos.\n· Productora: James L. Brooks, Felicia Nalivansky-Caplan, Brian J Kaufman, Klasky-Csupo, Gracie Films, 20th Century Fox Television, Universal Network Television, Film Roman Productions.",
+        "inicio": 1798466880.0,
+        "fin": 1798468440.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798471800.0,
-        "fin": 1798473180.0
+        "titulo": "Los Simpson T35 E6 · Marge a la plancha",
+        "descripcion": "· Marge se viene abajo cuando Bart y Lisa le hacen un regalo de cumpleaños penoso. Ellos tendrán que indagar en el pasado de su madre para demostrar que la conocen de verdad. Homer se convierte en alarmista del barrio.\n· País: Estados Unidos\n· Dirección: Matthew Faughnan, Mike B Anderson.\n· Guion: Mike Scully.\n· Productora: Gracie Films, Universal Network Television, Film Roman Productions, 20th Century Fox Television, Klasky-Csupo, Al Jean, Matt Groening, John Frink, Jessica Conrad, Felicia Nalivansky-Caplan, Brian J Kaufman.",
+        "inicio": 1798468440.0,
+        "fin": 1798470000.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798473180.0,
-        "fin": 1798474620.0
+        "titulo": "Big Bang T6 E8 · La peculiaridad del 43",
+        "descripcion": "· Howard y Raj intentan descubrir por qué Sheldon desaparece todos los días a las 14:45 mientras que Leonard y Penny se las ven con los celos en su relación.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798470000.0,
+        "fin": 1798471440.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798474620.0,
-        "fin": 1798476060.0
+        "titulo": "Big Bang T6 E9 · Escalada por la plaza de aparcamiento",
+        "descripcion": "· La Universidad reasigna la plaza de parquin (que no usa) de Sheldon y se la dan a Howard. La batalla por el terreno afectará a toda la pandilla.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798471440.0,
+        "fin": 1798472880.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798476060.0,
-        "fin": 1798477500.0
+        "titulo": "Big Bang T6 E10 · Extirpando las entrañas de un pez",
+        "descripcion": "· Sheldon cuida a Amy porque ha caído enferma. A su vez, Howard intenta hacer migas con su suegro cuando se van de pesca.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions, CBS Television.",
+        "inicio": 1798472880.0,
+        "fin": 1798474320.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798477500.0,
-        "fin": 1798478940.0
+        "titulo": "Big Bang T6 E11 · La simulación Santa Claus",
+        "descripcion": "· Sheldon recuerda algunos sucesos navideños mientras juega a Dungeons & Dragons. Penny, Bernadette y Amy intentan encontrar el regalo perfecto para Raj, que se ha unido a la noche de chicas.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798474320.0,
+        "fin": 1798475760.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798478940.0,
-        "fin": 1798480380.0
+        "titulo": "Big Bang T6 E23 · El potencial del conjuro de amor",
+        "descripcion": "· Las chicas se quedan sin viaje a Las Vegas y los chicos las invitan a jugar con ellos a Dungeons & Dragons, haciendo que la relación de Sheldon y Amy de un giro inesperado. Raj y Lucy tienen una cita un tanto incómoda.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798475760.0,
+        "fin": 1798477260.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798480380.0,
-        "fin": 1798481820.0
+        "titulo": "Big Bang T6 E24 · La reacción de la despedida",
+        "descripcion": "· Sheldon se pone celoso y Penny está echa un lío porque a Leonard le han ofrecido un trabajo increíble en el extranjero. Raj lleva al límite su relación con Lucy al final de la sexta temporada.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798477260.0,
+        "fin": 1798478700.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798481820.0,
-        "fin": 1798483260.0
+        "titulo": "Big Bang T7 E1 · La insuficiencia Hofstadter",
+        "descripcion": "· Al principio de la séptima temporada, Sheldon y Penny empiezan a llevarse mejor, pero los sentimientos de Sheldon son destruidos cuando Leonard vuelve del Mar del Norte.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions, CBS Television.",
+        "inicio": 1798478700.0,
+        "fin": 1798480140.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798483260.0,
-        "fin": 1798484700.0
+        "titulo": "Big Bang T7 E2 · La verificación del engaño",
+        "descripcion": "· Consuelan a Raj por lo de su ex-novia y la relación de Howard con su madre pone en peligro su masculinidad.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798480140.0,
+        "fin": 1798481580.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798484700.0,
-        "fin": 1798486140.0
+        "titulo": "Big Bang T7 E3 · El vórtex de la yincana",
+        "descripcion": "· El grupo compite en una encarnizada búsqueda diseñada por Raj que pone a prueba sus conocimientos científicos y lo bien que se desenvuelven. La competición sacará lo mejor y lo peor de todos.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik.\n· Productora: Warner Bros. Television, Chuck Lorre Productions, CBS Television.",
+        "inicio": 1798481580.0,
+        "fin": 1798483080.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798486140.0,
-        "fin": 1798487580.0
+        "titulo": "Big Bang T7 E4 · La minimización del arca perdida",
+        "descripcion": "· Amy se carga una de las películas favoritas de Sheldon (En búsqueda del arca perdida) y este se pone a la defensiva y busca venganza.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798483080.0,
+        "fin": 1798484520.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798487580.0,
-        "fin": 1798489020.0
+        "titulo": "Big Bang T7 E5 · La proximidad del lugar de trabajo",
+        "descripcion": "· Sheldon ha de decidir cuánto “tiempo con Amy” es demasiado cuando esta acepta un trabajo en su universidad, lo que pone a prueba su relación. Howard acaba durmiendo en el sofá de Raj después de una pelea con Bernadette.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798484520.0,
+        "fin": 1798485960.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798489020.0,
-        "fin": 1798490460.0
+        "titulo": "Big Bang T7 E6 · La resonancia del romance",
+        "descripcion": "· El último descubrimiento científico de Sheldon le hace sentir como un fracasado y cree que esto lo atormentará hasta el fin de los días. A su vez, el trato romántico que Howard le da a Bernadette hace que Penny se acerque más a Leonard.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions, CBS Television.",
+        "inicio": 1798485960.0,
+        "fin": 1798487400.0
       },
       {
-        "titulo": "Big Bang T1",
-        "descripcion": "· Leonard y Sheldon son dos físicos brillantes, de esos superdotados que comprenden el funcionamiento del universo.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
-        "inicio": 1798490460.0,
+        "titulo": "Big Bang T7 E7 · El protón desplazado",
+        "descripcion": "· Sheldon se siente despreciado cuando el profesor Protón le pide consejo a Leonard en vez de a él, así que intenta vengarse haciéndose amigo Bill, el presentador rival. A su vez, Raj se pone celoso porque Howard pasa la noche con las chicas.\n· País: Estados Unidos\n· Reparto: Jim Parsons, Johnny Galecki, Kaley Cuoco, Simon Helberg, Kunal Nayyar, Melissa Rauch, Mayim Bialik, Jonathan Galecki.\n· Productora: Warner Bros. Television, Chuck Lorre Productions.",
+        "inicio": 1798487400.0,
+        "fin": 1798488900.0
+      },
+      {
+        "titulo": "Navy: Investigación Criminal T23 E18 · Malas Impresiones",
+        "descripcion": "· El equipo del NCIS debe ayudar a uno de los suyos, acusado de asesinato, mientras descubre una conspiración que podría poner en riesgo la seguridad nacional.\n· País: Estados Unidos\n· Dirección: James Whitmore Jr..\n· Reparto: Sasha Alexander, Michael Weatherly, Noah Bean, Josh Banday, Pauley Perrette, Geoffrey Arend, Briana Venskus, David McCallum, Judson Mills, Sean Murray, Benito Martínez, Yevgeniy Kartashov, Sanjit De Silva, Rachel Coopes.\n· Guion: Marco Schnabel.\n· Productora: Mark Harmon, CBS Paramount Network Television, Paramount Network Television Productions, CBS Studios, José Clemente Hernandez, Belisarius Productions.",
+        "inicio": 1798488900.0,
         "fin": 1798491900.0
       },
       {
-        "titulo": "Cine",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Navy: Investigación Criminal T23 E19 · Pacto con el Diablo",
+        "descripcion": "· Mientras un acuerdo secreto de inmunidad amenaza con dejar en libertad a un hombre, Parker lucha por mantener el caso abierto. Además, la llegada de su hermana reabre viejas heridas.\n· País: Estados Unidos\n· Dirección: Diana Valentine.\n· Reparto: Sasha Alexander, Michael Weatherly, Pauley Perrette, David McCallum, Rocky Carroll, Diona Reasonover, Sean Murray, Gary Cole, Sarah McLean, Katrina Law, Jolene Kay, Wilmer Valderrama, Daniel Alatorre, Joel Johnstone, Kimberly Guevara, Corey Brill.\n· Guion: Andrew Bartels.\n· Productora: Mark Harmon, CBS Paramount Network Television, Paramount Network Television Productions, Steven D. Binder, José Clemente Hernandez, Donald P. Bellisario, CBS Studios, Belisarius Productions, Christopher J Waild.",
         "inicio": 1798491900.0,
-        "fin": 1798500000.0
+        "fin": 1798494960.0
       },
       {
-        "titulo": "Cine",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798500000.0,
-        "fin": 1798506000.0
+        "titulo": "Navy: Investigación Criminal T23 E20 · Hijos e Hijas",
+        "descripcion": "· Un año después de un atentado mortal, una nueva explosión demuestra que no fue obra de un solo culpable y obliga al equipo a reabrir el caso.\n· País: Estados Unidos\n· Dirección: José Clemente Hernandez.\n· Reparto: Sasha Alexander, Wilmer Valderrama, Michael Weatherly, Pauley Perrette, Baker Chase Powell, Alex Lizotte, David McCallum, Boise Holmes, Chance O'Sullivan, Sean Murray, Josh Keeler, Geri Courtney-Austein, Patrick Keleher, Seamus Dever.\n· Guion: Christopher J Waild.\n· Productora: Mark Harmon, CBS Paramount Network Television, Paramount Network Television Productions, CBS Studios, Belisarius Productions, Chas Floyd Johnson, Steven D. Binder, Justin Kilmer.",
+        "inicio": 1798494960.0,
+        "fin": 1798498020.0
       },
       {
-        "titulo": "Cine",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798506000.0,
-        "fin": 1798511400.0
+        "titulo": "Navy: Investigación Criminal T22 E19 · Diferencias irreconciliables",
+        "descripcion": "· La carrera y la credibilidad de McGee están en juego cuando investiga al subdirector por corrupción.\n· País: Estados Unidos\n· Dirección: Michael Zinberg.\n· Reparto: Sean Murray, Wilmer Valderrama, Katrina Law, Brian Dietzen, Diona Reasonover, Rocky Carroll, Gary Cole, Seamus Dever, Nanrisa Lee.\n· Guion: Christopher J Waild.\n· Productora: Belisarius Productions, CBS Studios, Justin Kilmer.",
+        "inicio": 1798498020.0,
+        "fin": 1798501080.0
+      },
+      {
+        "titulo": "Navy: Investigación Criminal T22 E20 · Nexus",
+        "descripcion": "· El equipo investiga una peligrosa conexión entre el cártel Nexus y la antigua némesis de Parker. Además, descubre un complot de alto riesgo relacionado con material nuclear robado.\n· País: Estados Unidos\n· Dirección: José Clemente Hernandez.\n· Reparto: Wilmer Valderrama, Vincent Lionetti, Frank Trigg, Jason Pierce, Gichi Gamba, Aric Hendrix, Chris Webster, Debra Christofferson.\n· Guion: Marco Schnabel.\n· Productora: Mark Harmon, CBS Studios, Donald P. Bellisario, Belisarius Productions.",
+        "inicio": 1798501080.0,
+        "fin": 1798504140.0
+      },
+      {
+        "titulo": "Navy: Investigación Criminal T23 E4 · Perdidas",
+        "descripcion": "· El equipo investiga a un marine estadounidense que presumiblementete secuestró a la mujer de un hombre poderoso.\n· País: Estados Unidos\n· Dirección: Rocky Carroll, Tawnia McKiernan.\n· Reparto: Sasha Alexander, Michael Weatherly, Pauley Perrette, Zane Holtz, Michael Buie, David McCallum.\n· Guion: Scott Williams, Amy Rutberg.\n· Productora: Mark Harmon, CBS Paramount Network Television, Paramount Network Television Productions, Mark R Schilz, José Clemente Hernandez, Avery C. Drewe.",
+        "inicio": 1798504140.0,
+        "fin": 1798507200.0
       },
       {
         "titulo": "Campeonato Europeo de Póquer",
         "descripcion": "· Emisión de las partidas más emocionantes del Campeonato Europeo de Póquer que enfrenta a los jugadores más selectos y expertos del panorama internacional de este deporte.\n· País: Francia",
-        "inicio": 1798511400.0,
-        "fin": 1798513200.0
+        "inicio": 1798507200.0,
+        "fin": 1798509000.0
+      },
+      {
+        "titulo": "La Noche de Casino Pause & Play",
+        "descripcion": "· El programa trae cada día toda la emoción de los juegos de casino.\n· País: España",
+        "inicio": 1798509000.0,
+        "fin": 1798510200.0
       },
       {
         "titulo": "Sportium Game Show",
         "descripcion": "· Espacio conducido por Sofía Del Prado que repasa las mejores apuestas y cuotas deportivas.\n· País: España\n· Presenta: Gemma Manzanero, Marc Vila, Sofía del Prado.",
-        "inicio": 1798513200.0,
-        "fin": 1798515600.0
+        "inicio": 1798510200.0,
+        "fin": 1798512600.0
       },
       {
-        "titulo": "Atresmúsica",
-        "descripcion": "· Rocío Santos es la cara de este programa que se mueve al ritmo de la información musical. Además, este espacio repasa la agenda de los mejores espectáculos en directo, de las giras más destacadas y de los últimos lanzamientos.\n· País: España",
-        "inicio": 1798515600.0,
-        "fin": 1798516500.0
-      },
-      {
-        "titulo": "Espacios musicales",
-        "descripcion": "· Emisión de videoclips y piezas musicales.\n· País: España",
-        "inicio": 1798516500.0,
+        "titulo": "Galería del coleccionista",
+        "descripcion": "· Espacio comercial.\n· País: España",
+        "inicio": 1798512600.0,
         "fin": 1798520400.0
       },
       {
@@ -26623,13 +26569,13 @@
         "fin": 1798287900.0
       },
       {
-        "titulo": "DIRECTO Gavere T26/27 · Copa del mundo de ciclocrós F",
+        "titulo": "Copa del mundo de ciclocrós F T26/27 · Gavere",
         "descripcion": "· La sexta ronda de la Copa del mundo de ciclocrós se disputa en Gavere. El circuito belga es uno de los trazados más exigentes del calendario por su dureza física y sus largas ascensiones en barro. Lucinda Brand se impuso en la edición de 2025.\n· País: Bélgica",
         "inicio": 1798287900.0,
         "fin": 1798293300.0
       },
       {
-        "titulo": "Gavere T26/27 · Copa del mundo de ciclocrós M",
+        "titulo": "Copa del mundo de ciclocrós M T26/27 · Gavere",
         "descripcion": "· La sexta ronda de la Copa del mundo de ciclocrós se disputa en Gavere.\n· País: Bélgica",
         "inicio": 1798293300.0,
         "fin": 1798299000.0
@@ -29004,12 +28950,12 @@
         "titulo": "Got Talent España T11 E4",
         "descripcion": "· Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.\n· País: España\n· Presenta: Santi Millán.",
         "inicio": 1798281360.0,
-        "fin": 1798293600.0
+        "fin": 1798293540.0
       },
       {
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
-        "inicio": 1798293600.0,
+        "inicio": 1798293540.0,
         "fin": 1798295400.0
       },
       {
