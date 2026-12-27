@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798309298.800315,
+  "actualizado": 1798331076.27617,
   "canales": {
     "21 · La 1": [
       {
@@ -42,36 +42,36 @@
         "titulo": "Telediario 1 Fin de Semana",
         "descripcion": "· Noticiario del fin de semana, que pone especial énfasis en los acontecimientos deportivos.\n· País: España\n· Presenta: Marc Sala, Lourdes Maldonado.\n· Productora: Televisión Española (TVE).",
         "inicio": 1798293300.0,
-        "fin": 1798296300.0
+        "fin": 1798296120.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1798296300.0,
-        "fin": 1798296600.0
+        "inicio": 1798296120.0,
+        "fin": 1798296540.0
       },
       {
         "titulo": "La suerte en tus manos",
         "descripcion": "· Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.\n· País: España\n· Presenta: Silvia Salgado.\n· Productora: Televisión Española (TVE).",
-        "inicio": 1798296600.0,
+        "inicio": 1798296540.0,
         "fin": 1798296900.0
       },
       {
         "titulo": "Solo en casa",
         "descripcion": "· Cuando los McCallister se marchan a París para pasar las vacaciones de Navidad, se olvidan de embarcar un pequeño detalle: su hijo Kevin.\n· País: Estados Unidos\n· Dirección: Chris Columbus.\n· Reparto: Macaulay Culkin, Joe Pesci, Daniel Stern, John Heard, Roberts Blossom, Catherine O'Hara.\n· Guion: John Hughes.\n· Música: John Williams.\n· Producción: John Hughes.\n· Productora: Twentieth Century Fox, Hughes Entertainment.",
         "inicio": 1798296900.0,
-        "fin": 1798302600.0
+        "fin": 1798302840.0
       },
       {
         "titulo": "Solo en casa 2: Perdido en Nueva York",
         "descripcion": "· Kevin tiene que volver a apañárselas él solito cuando se pierde en las calles de Nueva York durante unas vacaciones navideñas.\n· País: Estados Unidos\n· Dirección: Chris Columbus.\n· Reparto: Macaulay Culkin, Joe Pesci, Patricia Devereux, Daniel Stern, Bob Eubanks, Catherine O'Hara, Monica Devereux, Clare Hoak, Leigh Zimmerman, Rob Schneider, Dana Ivey, Tim Curry, John Heard, Brenda Fricker, Devin Ratray.\n· Guion: John Hughes.\n· Música: John Williams.\n· Producción: John Hughes.\n· Productora: Duncan Henderson, Mark Radcliffe, Twentieth Century Fox.",
-        "inicio": 1798302600.0,
-        "fin": 1798309500.0
+        "inicio": 1798302840.0,
+        "fin": 1798309680.0
       },
       {
         "titulo": "Cosas nuestras T1 E25",
         "descripcion": "· Programa de entretenimiento para los fines de semana.\n· País: España",
-        "inicio": 1798309500.0,
+        "inicio": 1798309680.0,
         "fin": 1798314900.0
       },
       {
@@ -854,30 +854,30 @@
         "titulo": "Saber y ganar fin de semana T16 E579",
         "descripcion": "· Programa especial de navidad con la participación de diferentes estudiantes de cuarto de la eso.\n· Presenta: Rodrigo Vázquez.",
         "inicio": 1798295640.0,
-        "fin": 1798298400.0
+        "fin": 1798298640.0
       },
       {
         "titulo": "Los osos polares",
         "descripcion": "· Tenemos una relación compleja con los osos polares. Una de las criaturas más queridas del mundo, las vemos como lindas y divertidas pero al mismo tiempo como peligrosos depredadores superiores.\n· País: Estados Unidos\n· Dirección: Phil Coles.\n· Productora: Doclights I, NDR Naturalfilm.",
-        "inicio": 1798298400.0,
-        "fin": 1798301700.0
+        "inicio": 1798298640.0,
+        "fin": 1798301820.0
       },
       {
         "titulo": "Planeta helado II: Tierras heladas",
         "descripcion": "· En el extremo norte del planeta se encuentra el hábitat terrestre más grande de la tierra, hogar de bosques nevados. Son tierras de extremos que llevan a los animales al límite: los inviernos son tan fríos que gran parte del suelo permanece congelado.\n· País: Reino Unido\n· Presenta: David Attenborough.\n· Producción: Elizabeth White.",
-        "inicio": 1798301700.0,
-        "fin": 1798304700.0
+        "inicio": 1798301820.0,
+        "fin": 1798304880.0
       },
       {
         "titulo": "Cine de barrio: Se armó el belén",
         "descripcion": "· Programa de entrevistas y reportajes previo a la emisión de la película para su contextualización.\n· País: España\n· Dirección: Gustavo Jiménez Vera.\n· Productora: Lorena Barrio.",
-        "inicio": 1798304700.0,
-        "fin": 1798305600.0
+        "inicio": 1798304880.0,
+        "fin": 1798305780.0
       },
       {
         "titulo": "¡! · Se armó el belén",
         "descripcion": "· Un cura anticuado lucha por atraer feligreses en Madrid, pero sus intentos modernos fracasan pese a la ayuda de un joven sacerdote.\n· País: España\n· Dirección: José Luis Sáenz de Heredia.\n· Reparto: Paco Martínez Soria, Germán Cobos, Iran Eory, Julia Caba Alba, Rafael López Somoza, Manuel Toscano, Javier Loyola, Erasmo Pascual, Manuel Alexandre, Fernando Nogueras.\n· Guion: Rafael J. Salvia, José Luis Sáenz de Heredia.\n· Música: Ángel Arteaga.\n· Producción: Andrés Velasco.\n· Productora: Hidalgo Producciones Cinematográficas, S.A., Andrés Velasco.",
-        "inicio": 1798305600.0,
+        "inicio": 1798305780.0,
         "fin": 1798311600.0
       },
       {
@@ -4454,42 +4454,42 @@
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
         "inicio": 1798293540.0,
-        "fin": 1798296300.0
+        "fin": 1798295640.0
       },
       {
         "titulo": "Deportes fin de semana",
         "descripcion": "· Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1798296300.0,
-        "fin": 1798296600.0
+        "inicio": 1798295640.0,
+        "fin": 1798296000.0
       },
       {
         "titulo": "Al detalle T1 E370",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1798296600.0,
-        "fin": 1798296900.0
+        "inicio": 1798296000.0,
+        "fin": 1798296120.0
       },
       {
         "titulo": "Tu tiempo fin de semana",
         "descripcion": "· Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Himar González.",
-        "inicio": 1798296900.0,
-        "fin": 1798297200.0
+        "inicio": 1798296120.0,
+        "fin": 1798297140.0
       },
       {
         "titulo": "Las mentiras de mi marido",
         "descripcion": "· Con ganas de volver al trabajo, Carnie contrata a Matt, el hijo de un vecino, para que cuide a su hijo de dos años, a pesar de la reticencia de su esposo Nick. Y pronto se revela un secreto.\n· País: Estados Unidos\n· Dirección: Ben Meyerson.\n· Reparto: Nicole Marie Sisinni, Paul Shearman, Ben VanderMey, Vidyullekha Raman, Daniel Di Amante, Lindsey Greer, Lucas Moss, Nancy Harding, Mike Boland, Nicole Marie Johnson, Yousef Abu-Taleb, Johnathon Gorman.\n· Guion: Jon Gilbert.\n· Productora: RNR Media, Danny Roth, Sebastian Battro.",
-        "inicio": 1798297200.0,
-        "fin": 1798303500.0
+        "inicio": 1798297140.0,
+        "fin": 1798303680.0
       },
       {
         "titulo": "Todos contra ella",
         "descripcion": "· Después de la muerte de su joven amante, Hélène Dewallon, la esposa de un candidato político comienza a ser chantajeada por una señora de la limpieza llamada Alice Mercier.\n· País: Francia\n· Dirección: Gabriel Le Bomin.\n· Reparto: Astrid Whettnall, Sophie Quinton, Patrick Timsit, Aurélia Petit, Nicolas Robin.\n· Guion: Gabriel Le Bomin, Gilles Taurand.\n· Productora: CALT Productions.",
-        "inicio": 1798303500.0,
-        "fin": 1798309500.0
+        "inicio": 1798303680.0,
+        "fin": 1798309560.0
       },
       {
         "titulo": "Engañada en la red",
         "descripcion": "· Una madre sospecha que su hija chatea con un desconocido. Su preocupación aumenta cuando descubre que este misterioso hombre no es un estudiante como le ha hecho creer, sino que se trata de un preso.\n· País: Canadá\n· Dirección: Curtis Crawford.\n· Reparto: Alexandra Paul, Tracy Spiridakos, Stephen MacDonald, Jon Cor, Daniel Simpson, Thea Gill, Aphra Williams, Pavel Lubanski, Paul Finnigan, Kathleen Perron, Jamie Sloan.\n· Guion: Christine Conradt.\n· Producción: Tom Berry, Pierre David, Robert Menzies, Donald Osborne.\n· Productora: Imagination Worldwide, Cinthia Burke, Zed Filmworks, Robert Menzies.",
-        "inicio": 1798309500.0,
+        "inicio": 1798309560.0,
         "fin": 1798315200.0
       },
       {
@@ -6192,18 +6192,18 @@
         "titulo": "Aquaman",
         "descripcion": "· Tras descubrir que es el legítimo heredero del reino submarino de Atlantis, Arthur Curry deberá liderar a su pueblo y convertirse en un héroe para el mundo, tanto en la tierra como en los mares.\n· País: Australia y Estados Unidos\n· Dirección: James Wan.\n· Reparto: Jason Momoa, Amber Heard, Willem Dafoe, Nicole Kidman, Patrick Wilson, Dolph Lundgren, Yahya Abdul-Mateen.\n· Guion: David Leslie Johnson-McGoldrick, Will Beall, Dominique Swain.\n· Música: Rupert Gregson-Williams.\n· Producción: Rob Cowan, Peter Safran.\n· Productora: DC Comics, DC Entertainment, The Safran Company, Warner Bros, Panoramic Pictures.",
         "inicio": 1798295340.0,
-        "fin": 1798304700.0
+        "fin": 1798304640.0
       },
       {
         "titulo": "Vuelo al límite",
         "descripcion": "· Doug White vuela junto con su familia en un avión privado pilotado por un único piloto. Cuando este último muere, Doug se verá obligado a tomar el mando y pilotar el avión hasta hacerlo aterrizar.\n· País: Estados Unidos\n· Dirección: Sean McNamara.\n· Reparto: Dennis Quaid, Heather Graham, Jesse Metcalfe, Abigail Rhyne, Jessi Case, Rocky Myers, Selena Anduze.\n· Guion: Brian Egeston.\n· Música: Brandon Roberts.\n· Producción: Autumn Bailey, Roma Downey.\n· Productora: Autumn Bailey Entertainment, LightWorkers Media.",
-        "inicio": 1798304700.0,
-        "fin": 1798311600.0
+        "inicio": 1798304640.0,
+        "fin": 1798311540.0
       },
       {
         "titulo": "laSexta Noticias Fin de Semana",
         "descripcion": "· Informativo que resume lo más destacado del día de la mano de Ana Cuesta.\n· País: España\n· Dirección: César G. Antón.",
-        "inicio": 1798311600.0,
+        "inicio": 1798311540.0,
         "fin": 1798315500.0
       },
       {
@@ -17539,7 +17539,7 @@
         "fin": 1798390080.0
       },
       {
-        "titulo": "El pueblo T1",
+        "titulo": "El pueblo",
         "descripcion": "· Un grupo de urbanitas decide instalarse en una aldea semi abandonada de Castilla con el sueño de disfrutar de una mayor calidad de vida. Sin embargo, su adaptación al entorno y sus relaciones con sus nuevos vecinos no son tan fáciles como esperaban.\n· País: España\n· Reparto: Santi Millán, Carlos Areces, Ingrid Rubio, Norma Ruiz, María Hervás, Elisa Drabben, Empar Ferrer.\n· Productora: Contubernio, Mediaset España.",
         "inicio": 1798390080.0,
         "fin": 1798395180.0
@@ -18683,14 +18683,14 @@
         "fin": 1798294740.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T1 E3 · El tren de las 4:50 de Paddington",
+        "descripcion": "· La señora McGillicuddy es testigo de cómo una mujer es estrangulada mientras va en tren. Puesto que la policía no la cree, la astuta Miss Marple será la encargada de buscar al culpable del crimen.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy ilson, Edward Hall, Charlie Palmer, John Strickland, Agatha Christie, Andy Wilson, Peter Medak, Nicolas Winding Refn, David Moore.\n· Reparto: Greg Bennett, Geraldine McEwan, Julia McKenzie, Isabella Parriss, Stephen Churchett, Joanna Lumley, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798294740.0,
         "fin": 1798300560.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T1 E4 · Un asesinato anunciado",
+        "descripcion": "· Los tranquilos vecinos de Chipping Cleghorn son sorprendidos por un escrito aparecido en un periódico local que anuncia un asesinato en el pueblo el viernes siguiente a las seis y media de la tarde.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy ilson, Edward Hall, Charlie Palmer, John Strickland, Agatha Christie, Andy Wilson, Peter Medak, Nicolas Winding Refn, David Moore.\n· Reparto: Greg Bennett, Geraldine McEwan, Julia McKenzie, Isabella Parriss, Stephen Churchett, Joanna Lumley, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798300560.0,
         "fin": 1798306620.0
       },
@@ -18827,8 +18827,8 @@
         "fin": 1798386780.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T2 E2 · El caso de los anónimos",
+        "descripcion": "· El veterano de guerra Jerry Burton y su hermana se mudan a un pueblecito buscando tranquilidad. No obstante, un escándalo sacude la convivencia: alguien está enviando cartas envenenadas a los vecinos.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy Wilson, Charlie Palmer, Edward Hall, John Strickland, Paul Unwin, Peter Medak, Tom Shankland, Agatha Christie, Nicolas Winding Refn, David Moore.\n· Reparto: Julia McKenzie, Geraldine McEwan, Stephen Churchett, Greg Bennett, Isabella Parriss, Joanna Lumley, Sophia Myles, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798386780.0,
         "fin": 1798392960.0
       },
@@ -18846,7 +18846,7 @@
       },
       {
         "titulo": "Los asesinatos de Midsomer T18 E5 · Santos y pecadores",
-        "descripcion": "· El descubrimiento de los huesos de un santo en una excavación arqueológica causa revuelo en Midsomer Cicely. Cuando el líder de la excavación es asesinado, Barnaby y Nelson descubren que no solo hay esqueletos enterrados.\n· País: Reino Unido, Estados Unidos\n· Dirección: Moira Armstrong, Peter Cregeen, Charles Palmer, Jennie Darnell, Christine Lalla, Gill Wilkinson, David Tucker, Toby Frow, Baz Taylor, Roberto Bangura, Leon Lopez, Paul Gibson, Simon Langton, Luke Watson, Jeremy Silberston, Nick Laughland, Sarah Hellings, Peter Smith, Richard Holthouse, Matt Carter, Audrey Cooke, Renny Rye, Renny Pye, Alex Pillai.\n· Reparto: John Nettles, Daniel Casey, Jane Wymark, Laura Howard, Jason Hughes, Neil Dudgeon, Barry Jackson, Fiona Dolman, Nick Hendrix, Annette Badland, Gwilym Lee, Manjinder Virk, Emma Cunniffe, Navin Chowdhry, Ralf Little, Stefano Braschi, Kingsley Ben-Adir, Tamzin Malleson, Jonathan Aris, Malcolm Sinclair, Julia Sawalha, Edward MacLiam, Jukua Sawalha, Kim Vithana, Gabrielle Lloyd, Pippa Nixon, Aden Gillett, Ruth Sheen, Dan Casey, John Hopkins.\n· Música: Jim Parker.\n· Producción: Caroline Graham, Anthony Horowitz, Douglas Watkinson.",
+        "descripcion": "· El descubrimiento de los huesos de un santo en una excavación arqueológica causa un revuelo en el pueblo de Midsomer Cicely. Pero cuando el líder de la excavación es asesinado, Barnaby y Nelson se dan cuenta de que no hay solo esqueletos enterrados.\n· País: Reino Unido, Estados Unidos\n· Dirección: Moira Armstrong, Peter Cregeen, Charles Palmer, Jennie Darnell, Christine Lalla, Gill Wilkinson, David Tucker, Toby Frow, Baz Taylor, Roberto Bangura, Leon Lopez, Paul Gibson, Simon Langton, Luke Watson, Jeremy Silberston, Nick Laughland, Sarah Hellings, Peter Smith, Richard Holthouse, Matt Carter, Audrey Cooke, Renny Rye, Renny Pye, Alex Pillai.\n· Reparto: John Nettles, Daniel Casey, Jane Wymark, Laura Howard, Jason Hughes, Neil Dudgeon, Barry Jackson, Fiona Dolman, Nick Hendrix, Annette Badland, Gwilym Lee, Manjinder Virk, Emma Cunniffe, Navin Chowdhry, Ralf Little, Stefano Braschi, Kingsley Ben-Adir, Tamzin Malleson, Jonathan Aris, Malcolm Sinclair, Julia Sawalha, Edward MacLiam, Jukua Sawalha, Kim Vithana, Gabrielle Lloyd, Pippa Nixon, Aden Gillett, Ruth Sheen, Dan Casey, John Hopkins.\n· Música: Jim Parker.\n· Producción: Caroline Graham, Anthony Horowitz, Douglas Watkinson.",
         "inicio": 1798405200.0,
         "fin": 1798411080.0
       },
@@ -28956,18 +28956,18 @@
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1798293540.0,
-        "fin": 1798295400.0
+        "fin": 1798295640.0
       },
       {
         "titulo": "ElDesmarque Telecinco fin de semana",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Matías Prats (hijo), Luis García (Presentador).",
-        "inicio": 1798295400.0,
-        "fin": 1798296300.0
+        "inicio": 1798295640.0,
+        "fin": 1798296420.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798296300.0,
+        "inicio": 1798296420.0,
         "fin": 1798297200.0
       },
       {
