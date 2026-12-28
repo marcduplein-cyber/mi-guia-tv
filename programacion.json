@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798395755.816975,
+  "actualizado": 1798417715.040762,
   "canales": {
     "21 · La 1": [
       {
@@ -30,36 +30,36 @@
         "titulo": "Telediario 1 Fin de Semana",
         "descripcion": "· Noticiario del fin de semana, que pone especial énfasis en los acontecimientos deportivos.\n· País: España\n· Presenta: Marc Sala, Lourdes Maldonado.\n· Productora: Televisión Española (TVE).",
         "inicio": 1798379700.0,
-        "fin": 1798382700.0
+        "fin": 1798382520.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1798382700.0,
-        "fin": 1798383000.0
+        "inicio": 1798382520.0,
+        "fin": 1798382880.0
       },
       {
         "titulo": "La suerte en tus manos",
         "descripcion": "· Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.\n· País: España\n· Presenta: Silvia Salgado.\n· Productora: Televisión Española (TVE).",
-        "inicio": 1798383000.0,
+        "inicio": 1798382880.0,
         "fin": 1798383300.0
       },
       {
         "titulo": "Intocable",
         "descripcion": "· Philippe, un aristócrata que se quedó tetrapléjico tras un trágico accidente, busca un asistente personal que lo ayude en el día a día. Durante el proceso de selección y valoración de candidatos, aparece en escena un joven de barrio con mucho desparpajo.\n· País: Francia\n· Dirección: Éric Toledano, Olivier Nakache.\n· Reparto: François Cluzet, Omar Sy, Anne Le Ny, Audrey Fleurot, Clotilde Mollet, Alba Gaïa Bellugi, Cyril Mendy, Salimata Kamate.\n· Guion: Éric Toledano, Olivier Nakache.\n· Música: Ludovico Einaudi.\n· Producción: Nicolas Duval-Adassovsky, Yann Zenou, Laurent Zeitoun.\n· Productora: Gaumont, Quad Productions, TF1 Films Production.",
         "inicio": 1798383300.0,
-        "fin": 1798389600.0
+        "fin": 1798389780.0
       },
       {
         "titulo": "Las últimas vacaciones",
         "descripcion": "· Una mujer, a la que diagnostican una enfermedad terminal y tres meses de vida, decide irse de este mundo a lo grande.\n· País: Estados Unidos\n· Dirección: Wayne Wang.\n· Reparto: Queen Latifah, LL Cool J, Timothy Hutton, Gérard Depardieu, Jessie Terrebonne, Donna Denley, Maria Mason, Lana Likic, Camille Hunt, John Wilmot, Vladimír Kulhavý, Giancarlo Esposito, Alicia Witt.\n· Guion: J.B Priestley, Jeffrey Price, Peter S. Seaman.\n· Música: George Fenton.\n· Producción: Jack Rapke, Laurence Mark.\n· Productora: Laurence Mark Productions, Stillking Films, Paramount Pictures, ImageMovers, Last Holiday Productions.",
-        "inicio": 1798389600.0,
-        "fin": 1798395900.0
+        "inicio": 1798389780.0,
+        "fin": 1798396200.0
       },
       {
         "titulo": "Cosas nuestras T1 E26",
         "descripcion": "· Programa de entretenimiento para los fines de semana.\n· País: España",
-        "inicio": 1798395900.0,
+        "inicio": 1798396200.0,
         "fin": 1798400100.0
       },
       {
@@ -878,36 +878,36 @@
         "titulo": "Saber y ganar fin de semana T16 E580",
         "descripcion": "· Programa especial de navidad con la participación de diferentes estudiantes de cuarto de la eso.\n· Presenta: Rodrigo Vázquez.",
         "inicio": 1798382100.0,
-        "fin": 1798384800.0
+        "fin": 1798384920.0
       },
       {
         "titulo": "La Antártida desde el aire",
         "descripcion": "· En el fin del mundo existe un lugar de un aislamiento salvaje: la Antártida. Su inmensidad y sus extremos desafían cualquier descripción. Pocos lugares cautivan nuestra imaginación como el gran continente blanco.\n· País: Alemania y Reino Unido\n· Dirección: Tuan Lam.",
-        "inicio": 1798384800.0,
-        "fin": 1798389900.0
+        "inicio": 1798384920.0,
+        "fin": 1798390200.0
       },
       {
         "titulo": "De tapas por España T3 · Lugo. Descubre La Belleza Del Verde Paisaje Gallego",
         "descripcion": "· Lugo tiene entre sus iconos la muralla romana del siglo III d.n.e.\n· País: España",
-        "inicio": 1798389900.0,
-        "fin": 1798393500.0
+        "inicio": 1798390200.0,
+        "fin": 1798393620.0
       },
       {
         "titulo": "Beatus Ille T3 · Fuentidueña",
         "descripcion": "· Fuentidueña de Tajo es una población de la Comunidad de Madrid con algo más de 2000 habitantes. Su cercanía a la capital posibilita a sus habitantes trabajo y estudios, aunque muchos terminan por quedarse en Madrid.\n· País: España",
-        "inicio": 1798393500.0,
-        "fin": 1798395000.0
+        "inicio": 1798393620.0,
+        "fin": 1798395300.0
       },
       {
         "titulo": "Arqueomanía: Los apóstoles de Occidente",
         "descripcion": "· Éste es el relato de la llegada de los primeros cristianos a la Península Ibérica partiendo de la arqueología y de las fuentes escritas.\n· País: España\n· Dirección: Manuel Navarro Espinosa.",
-        "inicio": 1798395000.0,
-        "fin": 1798396800.0
+        "inicio": 1798395300.0,
+        "fin": 1798397100.0
       },
       {
         "titulo": "Las revoluciones que cambiaron la historia · La revuelta decembrista",
         "descripcion": "· Desde el nacimiento de un antiguo imperio hasta su sangrienta caída, la resistencia y la rebelión dan forma al mundo.\n· País: Canadá y Reino Unido\n· Dirección: Daniel Oron.\n· Productora: Go Button Media.",
-        "inicio": 1798396800.0,
+        "inicio": 1798397100.0,
         "fin": 1798400100.0
       },
       {
@@ -4412,42 +4412,42 @@
         "titulo": "Antena 3 Noticias mediodía (Fin de semana)",
         "descripcion": "· Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.\n· País: España\n· Presenta: Matías Prats, Mónica Carrillo.",
         "inicio": 1798379940.0,
-        "fin": 1798382700.0
+        "fin": 1798381980.0
       },
       {
         "titulo": "Deportes fin de semana",
         "descripcion": "· Edición de fin de semana de la información deportiva de la mano de Alba Dueñas, Angie Rigueiro y Rocío Martínez . Un repaso de lo más importante acontecido en el mundo del deporte con especial atención en las competiciones nacionales.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1798382700.0,
-        "fin": 1798383000.0
+        "inicio": 1798381980.0,
+        "fin": 1798382340.0
       },
       {
         "titulo": "Al detalle T1 E372",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
-        "inicio": 1798383000.0,
-        "fin": 1798383300.0
+        "inicio": 1798382340.0,
+        "fin": 1798382460.0
       },
       {
         "titulo": "Tu tiempo fin de semana",
         "descripcion": "· Espacio de fin de semana presentado por Himar González que ofrece al espectador una información meteorológica cercana y directa. Además, informa de todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Himar González.",
-        "inicio": 1798383300.0,
+        "inicio": 1798382460.0,
         "fin": 1798383600.0
       },
       {
         "titulo": "Una mentira olvidada",
         "descripcion": "· Seis días antes de su boda, Agata aparece muerta en extrañas circunstancias en la orilla del río por donde corría a diario. su prometido declara que el día anterior, la fallecida le dejó un mensaje.\n· País: Bélgica y Francia\n· Dirección: Éric Duret.\n· Reparto: Florence Pernel, Léa Miguel, Melodie Raymond Dejoie, Daisy Miotello, Martin Therain, Théo Frilet, Marine Godon, Sara Martins, Vincent Gatinaud, Alban Aumard, Marie-Philomène Nga, Thierry Desroses, Robert Rousselle, Antoine Duléry, Antonin Dufeutrelle, Isabelle Tanakil.\n· Guion: Armelle Patron, Emmanuel Patron.\n· Productora: PM SA, Centre national du cinéma et de l'image animée (CNC), Région Nouvelle-Aquitaine, Sylvain Goldberg, TV5Monde, Serge de Poucques.",
         "inicio": 1798383600.0,
-        "fin": 1798390800.0
+        "fin": 1798390740.0
       },
       {
         "titulo": "La decisión de una madre",
         "descripcion": "· Sophie Serrano es la madre de Manon, una niña repudiada por su padre por tener el convencimiento de que no es hija suya. Una prueba de paternidad revela que ninguno de los dos son los progenitores.\n· País: Francia\n· Dirección: Agnès Obadia.\n· Reparto: Julie De Bona, Sonia Rolland, Stephan Guérin-Tillié, Charline Balu Emane, Patrick Descamps, Anne Le Ny.\n· Guion: Solen Roy-Pagenault.\n· Productora: En Voiture Simone.",
-        "inicio": 1798390800.0,
-        "fin": 1798396200.0
+        "inicio": 1798390740.0,
+        "fin": 1798396260.0
       },
       {
         "titulo": "La amante del pastor",
         "descripcion": "· Una mujer con problemas económicos conoce a un amable caballero y empiezan a salir, pero tras la gentileza se esconde un hombre perverso. Pronto, una amiga le reconoce como el pastor de su iglesia.\n· País: Estados Unidos\n· Dirección: Michelle Mower.\n· Reparto: Sarah Lancaster, Drew Waters, Natalia Cigliuti, Eleese Lester, Logan Lindholm.\n· Guion: Kevin Dean, Michelle Mower.\n· Productora: Triple Cross Productions, Reel One Entertainment.",
-        "inicio": 1798396200.0,
+        "inicio": 1798396260.0,
         "fin": 1798401600.0
       },
       {
@@ -6174,12 +6174,12 @@
         "titulo": "Guerra Mundial Z",
         "descripcion": "· Un virus letal, que se transmite mediante un simple mordisco, está convirtiendo a los seres humanos en algo irreconocible, inconsciente y feroz. Un antiguo investigador de la ONU se ve obligado a intervenir para frenar lo que podría ser el fin del mundo.\n· País: Estados Unidos\n· Dirección: Marc Forster.\n· Reparto: Brad Pitt, Mireille Enos, Daniella Kertesz, James Badge Dale, Matthew Fox, David Morse.\n· Guion: Matthew Michael Carnahan, Drew Goddard, Damon Lindelof.\n· Música: Marco Beltrami.\n· Producción: Ian Bryce, Dede Gardner, Jeremy Kleiner, Brad Pitt.\n· Productora: Paramount Pictures, Skydance Media, Plan B Entertainment, 2DUX², Apparatus Productions, Latina Pictures.",
         "inicio": 1798381800.0,
-        "fin": 1798389600.0
+        "fin": 1798389540.0
       },
       {
         "titulo": "Terminator: Génesis",
         "descripcion": "· Los Ángeles, 2029. John Connor, líder de la resistencia humana contra las máquinas que se han apoderado de la Tierra, prepara la ofensiva definitiva contra Skynet. Junto a él lucha su mano derecha, el sargento Kyle Reese.\n· País: Canadá y Estados Unidos\n· Dirección: Alan Taylor.\n· Reparto: Arnold Schwarzenegger, Jason Clarke, Emilia Clarke, Jai Courtney, Lee Byung-hun, J.K. Simmons, Dayo Okeniyi, Sandrine Holt, Matt Smith.\n· Guion: Patrick Lussier, Laeta Kalogridis.\n· Música: Lorne Balfe.\n· Producción: David Ellison, Dana Goldberg.\n· Productora: Paramount Pictures, Skydance Productions.",
-        "inicio": 1798389600.0,
+        "inicio": 1798389540.0,
         "fin": 1798398000.0
       },
       {
@@ -18695,8 +18695,8 @@
         "fin": 1798386780.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T2 E2 · El caso de los anónimos",
+        "descripcion": "· El veterano de guerra Jerry Burton y su hermana se mudan a un pueblecito buscando tranquilidad. No obstante, un escándalo sacude la convivencia: alguien está enviando cartas envenenadas a los vecinos.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy Wilson, Charlie Palmer, Edward Hall, John Strickland, Paul Unwin, Peter Medak, Tom Shankland, Agatha Christie, Nicolas Winding Refn, David Moore.\n· Reparto: Julia McKenzie, Geraldine McEwan, Stephen Churchett, Greg Bennett, Isabella Parriss, Joanna Lumley, Sophia Myles, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798386780.0,
         "fin": 1798392960.0
       },
@@ -18851,8 +18851,8 @@
         "fin": 1798479660.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T3 E3 · Hacia cero",
+        "descripcion": "· La señorita Marple ha visitado a Camilla, una amiga de la infancia que está acompañada de invitados. Cuando ella y uno de sus amigos aparecen muertos, Marple debe iniciar una investigación.\n· País: Reino Unido, Estados Unidos\n· Dirección: Agatha Christie, Dan Zeff, David Grindley, Peter Medak, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall.\n· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Martine McCutcheon, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798479660.0,
         "fin": 1798485900.0
       },
@@ -26335,7 +26335,7 @@
         "fin": 1798366560.0
       },
       {
-        "titulo": "DIRECTO Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798366560.0,
         "fin": 1798368120.0
@@ -26389,61 +26389,61 @@
         "fin": 1798388700.0
       },
       {
-        "titulo": "Fase de grupos: Juventus - Villarreal T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Juventus - Villarreal",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798388700.0,
         "fin": 1798390800.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Inter T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 14: Barcelona - Inter",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final.\n· País: España",
         "inicio": 1798390800.0,
         "fin": 1798399020.0
       },
       {
-        "titulo": "Fase de grupos: Real Madrid - Tenerife T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Tenerife",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798399020.0,
         "fin": 1798400280.0
       },
       {
-        "titulo": "Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798400280.0,
         "fin": 1798403160.0
       },
       {
-        "titulo": "Fase de grupos: Sevilla - PSG T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Sevilla - PSG",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798403160.0,
         "fin": 1798404660.0
       },
       {
-        "titulo": "Fase de grupos: Espanyol - Elche T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Espanyol - Elche",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798404660.0,
         "fin": 1798406220.0
       },
       {
-        "titulo": "Fase de grupos: Atlético de Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Atlético de Madrid - Borussia Dortmund",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798406220.0,
         "fin": 1798407780.0
       },
       {
-        "titulo": "Fase de grupos: Betis - Las Palmas T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Betis - Las Palmas",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798407780.0,
         "fin": 1798409340.0
       },
       {
-        "titulo": "Fase de grupos: Real Madrid - Tenerife T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Tenerife",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798409340.0,
         "fin": 1798410840.0
       },
       {
-        "titulo": "Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798410840.0,
         "fin": 1798412400.0
@@ -26667,7 +26667,7 @@
         "fin": 1798390500.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Inter T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 14: Barcelona - Inter",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final.\n· País: España",
         "inicio": 1798390500.0,
         "fin": 1798397100.0
@@ -26685,7 +26685,7 @@
         "fin": 1798399800.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Real Madrid T26/27 · Liga Endesa",
+        "titulo": "Liga Endesa T26/27 · Jornada 14: Barcelona - Real Madrid",
         "descripcion": "· La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.\n· País: España",
         "inicio": 1798399800.0,
         "fin": 1798410600.0
@@ -26709,13 +26709,13 @@
         "fin": 1798417200.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Real Madrid T26/27 · Liga Endesa",
+        "titulo": "Liga Endesa T26/27 · Jornada 14: Barcelona - Real Madrid",
         "descripcion": "· La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.\n· País: España",
         "inicio": 1798417200.0,
         "fin": 1798423200.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Inter T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 14: Barcelona - Inter",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final.\n· País: España",
         "inicio": 1798423200.0,
         "fin": 1798428600.0
@@ -26763,7 +26763,7 @@
         "fin": 1798443000.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Inter T26/27 · Liga Prime Futsal",
+        "titulo": "Liga Prime Futsal T26/27 · Jornada 14: Barcelona - Inter",
         "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato. La competición de los 16 mejores clubes del país se divide ahora en dos torneos independientes: Apertura y Clausura, cuyas clasificaciones darán acceso al playoff final.\n· País: España",
         "inicio": 1798443000.0,
         "fin": 1798448400.0
@@ -26799,7 +26799,7 @@
         "fin": 1798458900.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Real Madrid T26/27 · Liga Endesa",
+        "titulo": "Liga Endesa T26/27 · Jornada 14: Barcelona - Real Madrid",
         "descripcion": "· La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.\n· País: España",
         "inicio": 1798458900.0,
         "fin": 1798464900.0
@@ -26907,7 +26907,7 @@
         "fin": 1798506600.0
       },
       {
-        "titulo": "DIRECTO Jornada 14: Barcelona - Real Madrid T26/27 · Liga Endesa",
+        "titulo": "Liga Endesa T26/27 · Jornada 14: Barcelona - Real Madrid",
         "descripcion": "· La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.\n· País: España",
         "inicio": 1798506600.0,
         "fin": 1798512600.0
@@ -28248,24 +28248,24 @@
         "titulo": "Informativos Telecinco Fin de Semana",
         "descripcion": "· Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.\n· País: España\n· Presenta: Roberto Arce, María Casado, Laila Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1798379940.0,
-        "fin": 1798381800.0
+        "fin": 1798381860.0
       },
       {
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
-        "inicio": 1798381800.0,
-        "fin": 1798382700.0
+        "inicio": 1798381860.0,
+        "fin": 1798382760.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798382700.0,
-        "fin": 1798383600.0
+        "inicio": 1798382760.0,
+        "fin": 1798383540.0
       },
       {
         "titulo": "Fiesta T7 E47",
         "descripcion": "· Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.\n· País: España",
-        "inicio": 1798383600.0,
+        "inicio": 1798383540.0,
         "fin": 1798398000.0
       },
       {
