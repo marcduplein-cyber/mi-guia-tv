@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798482672.6447,
+  "actualizado": 1798505671.00607,
   "canales": {
     "21 · La 1": [
       {
@@ -24,48 +24,48 @@
         "titulo": "Telediario 1",
         "descripcion": "· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.\n· País: España\n· Presenta: Alejandra Herranz.\n· Productora: Televisión Española (TVE).",
         "inicio": 1798466100.0,
-        "fin": 1798468200.0
+        "fin": 1798468260.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
-        "inicio": 1798468200.0,
-        "fin": 1798468500.0
+        "inicio": 1798468260.0,
+        "fin": 1798468620.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Información sobre la previsión meteorológica de TVE.\n· País: España\n· Productora: Televisión Española (TVE).",
-        "inicio": 1798468500.0,
+        "inicio": 1798468620.0,
         "fin": 1798468800.0
       },
       {
         "titulo": "Informativo territorial 2",
         "descripcion": "· Espacio de emisión del informativo de cada centro territorial de TVE.\n· País: España",
         "inicio": 1798468800.0,
-        "fin": 1798469400.0
+        "fin": 1798469460.0
       },
       {
         "titulo": "Directo al grano T3 E255",
         "descripcion": "· Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.\n· País: España",
-        "inicio": 1798469400.0,
-        "fin": 1798476600.0
+        "inicio": 1798469460.0,
+        "fin": 1798476900.0
       },
       {
         "titulo": "Valle Salvaje T4 E133",
         "descripcion": "· Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.\n· País: España\n· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.\n· Productora: Bambú Producciones.",
-        "inicio": 1798476600.0,
+        "inicio": 1798476900.0,
         "fin": 1798479600.0
       },
       {
         "titulo": "La Promesa T1 E978",
         "descripcion": "· En 1913, una mujer, una venganza y una gran historia de amor.\n· País: España",
         "inicio": 1798479600.0,
-        "fin": 1798483500.0
+        "fin": 1798483620.0
       },
       {
         "titulo": "Malas lenguas T3 E529",
         "descripcion": "· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.\n· País: España",
-        "inicio": 1798483500.0,
+        "inicio": 1798483620.0,
         "fin": 1798485900.0
       },
       {
@@ -147,7 +147,7 @@
         "fin": 1798562700.0
       },
       {
-        "titulo": "Valle Salvaje T4",
+        "titulo": "Valle Salvaje",
         "descripcion": "· Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.\n· País: España\n· Dirección: Miguel Conde.\n· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marco Pernas, Sabela Arán, Marina Sabadell, Mari Paz Sayago, Miren Arrieta, Chechu Salgado.\n· Productora: Bambú Producciones, Radio Televisión Española (RTVE).",
         "inicio": 1798562700.0,
         "fin": 1798565700.0
@@ -830,36 +830,36 @@
         "titulo": "El cazador T8 E182",
         "descripcion": "· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.\n· País: España\n· Presenta: Rodrigo Vázquez.\n· Productora: Mediacrest, Radio Televisión Española (RTVE).",
         "inicio": 1798465080.0,
-        "fin": 1798468500.0
+        "fin": 1798468620.0
       },
       {
         "titulo": "Saber y ganar T30 E692",
         "descripcion": "· Programas ESPECIALES DE NAVIDAD. Quinto de los 14 programas en los que participarán estudiantes de 4o de la ESO.\n· País: España\n· Dirección: Abigail Schaaff.",
-        "inicio": 1798468500.0,
-        "fin": 1798471500.0
+        "inicio": 1798468620.0,
+        "fin": 1798471800.0
       },
       {
         "titulo": "El Salvaje Mar Báltico: Entre Finlandia y Suecia",
         "descripcion": "· En el norte del mar Báltico, entre Finlandia y Suecia, se sitúa un laberinto de islas bañadas por aguas tan bajas en sal que hasta los lucios viven allí. Es el golfo de Botnia, al sur de Laponia, que en invierno se cubre de un manto de hielo.\n· País: Alemania\n· Dirección: Christoph Hauschild, Almut Hauschild.\n· Guion: Lothar Frenz.\n· Productora: NDR Naturfilm, Studio Hamburg DocLights.",
-        "inicio": 1798471500.0,
-        "fin": 1798474800.0
+        "inicio": 1798471800.0,
+        "fin": 1798474980.0
       },
       {
         "titulo": "Un año en la selva",
         "descripcion": "· Aunque pueda parecer inmutable, la selva cambia a lo largo del año. En el Amazonas, las fuertes lluvias inundan el bosque mientras las águilas arpías soportan semanas de aguaceros para proteger sus nidos. AUDIODESC.\n· Dirección: Phil Coles.",
-        "inicio": 1798474800.0,
-        "fin": 1798476300.0
+        "inicio": 1798474980.0,
+        "fin": 1798476720.0
       },
       {
         "titulo": "Malas lenguas T3 E529",
         "descripcion": "· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.\n· País: España",
-        "inicio": 1798476300.0,
-        "fin": 1798483500.0
+        "inicio": 1798476720.0,
+        "fin": 1798483620.0
       },
       {
         "titulo": "Trivial Pursuit T1 E52",
         "descripcion": "· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.\n· País: España\n· Presenta: Egoitz Txurruka.\n· Productora: Radio Televisión Española (RTVE), Patricia Flores.",
-        "inicio": 1798483500.0,
+        "inicio": 1798483620.0,
         "fin": 1798486200.0
       },
       {
@@ -2074,24 +2074,24 @@
         "titulo": "Notícies 3CatInfo",
         "descripcion": "· Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.\n· País: España",
         "inicio": 1798455600.0,
-        "fin": 1798456800.0
+        "fin": 1798457100.0
       },
       {
         "titulo": "Mr. Bean T1 E1 · Qui dies passa anys empeny",
         "descripcion": "· D'aparença extravagant, maldestre, tossut, de poques paraules, sorprenent i amb la curiosa habilitat de posar-se sempre en problemes, els gags de Mr. Bean s'han convertit en un dels productes més exportables de l'humor britànic.\n· País: Reino Unido\n· Dirección: John Howard Davies.\n· Reparto: Richard Briers, Paul Bown, Roger Sloman, Howard Goodall, Rudolph Walker, Nick Hancock, Rowan Atkinson.\n· Guion: Ben Elton, Richard Curtis.\n· Productora: Thames Television, Tiger Television, Tiger Aspect.",
-        "inicio": 1798456800.0,
-        "fin": 1798458300.0
+        "inicio": 1798457100.0,
+        "fin": 1798458600.0
       },
       {
         "titulo": "Mr. Bean T1 E2 · El retorn del senyor Bean",
         "descripcion": "· D'aparença extravagant, maldestre, tossut, de poques paraules, sorprenent i amb la curiosa habilitat de posar-se sempre en problemes, els gags de Mr. Bean s'han convertit en un dels productes més exportables de l'humor britànic.\n· País: Reino Unido\n· Dirección: John Howard Davies.\n· Reparto: Roger Lloyd-Pack, Robin Driscoll, William Vandyck, Tina Maskell, Dave O'Higgins, Steve McNicholas, Matilda Ziegler, Rowan Atkinson.\n· Guion: Richard Curtis.\n· Productora: Tiger Television, Tiger Aspect.",
-        "inicio": 1798458300.0,
-        "fin": 1798460400.0
+        "inicio": 1798458600.0,
+        "fin": 1798460640.0
       },
       {
         "titulo": "Gent de primera T1 · L'excel·lència és el camí",
         "descripcion": "· Un programa setmanal de reportatges dedicat a les persones que treballen, innoven i emprenen en el sector primari català.\n· País: España",
-        "inicio": 1798460400.0,
+        "inicio": 1798460640.0,
         "fin": 1798462800.0
       },
       {
@@ -2104,42 +2104,42 @@
         "titulo": "Telenotícies migdia",
         "descripcion": "· Informatiu diari que inclou els esdeveniments més destacats de l'actualitat, recollits pels serveis informatius de TVC, amb el suport de les cròniques i les connexions amb els corresponsals i enviats especials arreu del món.\n· País: España\n· Presenta: Ramon Pellicer, Xavi Coral, Raquel Sans, Carles Prats, Ariadna Oltra, Cristina Riba.\n· Productora: TVC Televisió de Catalunya.",
         "inicio": 1798464600.0,
-        "fin": 1798468500.0
+        "fin": 1798468440.0
       },
       {
         "titulo": "El tiempo de la felicidad T1 E1 · Episodi 1",
         "descripcion": "· El día de Nochebuena, Phillips Petroleum, una empresa estadounidense, logra encontrar el yacimiento petrolífero más grande de la historia. La vida en Stavanger, va a dar un giro de 180 grados.\n· País: Bélgica y Noruega\n· Dirección: Petter Næss, Pål Jackman.\n· Reparto: Anne Regine Ellingsæter, Gerald Pettersen, Thomas Bechmann, Eystein Enoksen, Nikolai Holmen, Christina Askeland, Tony Elmquist, Tiril Pharo.\n· Productora: Lunanime, Maipo Film, Synnøve Hørsdal.",
-        "inicio": 1798468500.0,
-        "fin": 1798471200.0
+        "inicio": 1798468440.0,
+        "fin": 1798471020.0
       },
       {
         "titulo": "El tiempo de la felicidad T1 E2 · Episodi 2",
         "descripcion": "· La companyia Phillips Petroleum prohibeix fumar a la plataforma Ocean Viking. L'alcalde d'Stavanger sospita que aquesta prohibició podria ser un senyal que han trobat petroli. La Toril Torstensen es veu obligada a prendre una decisió inevitable.\n· País: Bélgica y Noruega\n· Dirección: Petter Næss, Pål Jackman.\n· Reparto: Anne Regine Ellingsæter, Gerald Pettersen, Dean Clark, Craig Narveson, Thomas Bechmann, Nikolai Holmen, Christina Askeland, Tiril Pharo.\n· Productora: Lunanime, Maipo Film, Synnøve Hørsdal.",
-        "inicio": 1798471200.0,
-        "fin": 1798474500.0
+        "inicio": 1798471020.0,
+        "fin": 1798474260.0
       },
       {
         "titulo": "¡Llama a la comadrona! T8 E1 · Episodi 1",
         "descripcion": "· Jenny és una jove infermera que treballa com llevadora al costat d'unes monges anglicanes.\n· País: Reino Unido\n· Dirección: Syd Macartney.\n· Reparto: Emily Barber, Karina Salieva, Nicky Goldie, Jack Churms, Trevor Cooper, Jessica Clark, Antonio Magro, Harry Haynes.\n· Guion: Heidi Thomas.\n· Productora: Ann Tricklebank, Pippa Harris.",
-        "inicio": 1798474500.0,
-        "fin": 1798477080.0
+        "inicio": 1798474260.0,
+        "fin": 1798477260.0
       },
       {
         "titulo": "¡Llama a la comadrona! T8 E2 · Episodi 2",
         "descripcion": "· Jenny és una jove infermera que treballa com llevadora al costat d'unes monges anglicanes.\n· País: Reino Unido\n· Dirección: Kate Saxon.\n· Reparto: Leonie Elliott, Janine Wood, Ryan Coath, Annette Crosbie, Jasmine Naziah Jones, Zion Kofi, Jessica Kennedy, Ekow Quartey.\n· Guion: Louise Ironside.\n· Productora: Pippa Harris, Heidi Thomas.",
-        "inicio": 1798477080.0,
-        "fin": 1798480200.0
+        "inicio": 1798477260.0,
+        "fin": 1798480320.0
       },
       {
         "titulo": "Està passant",
         "descripcion": "· Informatiu satíric que analitza l'actualitat del dia.\n· País: España\n· Presenta: Jair Dominguez, Òscar Andreu, Francesc Novell, Natza Farré, Queco Novell.\n· Dirección: Toni Soler, Minoría Absoluta, Jaume Buixó.\n· Productora: Minoría Absoluta, Televisió de Catalunya (TV3).",
-        "inicio": 1798480200.0,
-        "fin": 1798484100.0
+        "inicio": 1798480320.0,
+        "fin": 1798483920.0
       },
       {
         "titulo": "Atrapa'm si pots",
         "descripcion": "· Llucià Ferrer presenta aquest concurs de preguntes i respostes en què sis concursants competeixen per guanyar el pot. Les preguntes abasten tot el camp del coneixement, se centren en curiositats i fan ús de jocs de paraules i endevinalles.\n· País: España\n· Presenta: Llucià Ferrer.\n· Dirección: Espartac Peran, Patrick Urbano.\n· Productora: Mediapro, Televisió de Catalunya (TV3).",
-        "inicio": 1798484100.0,
+        "inicio": 1798483920.0,
         "fin": 1798488000.0
       },
       {
@@ -2152,48 +2152,66 @@
         "titulo": "El Foraster T10 · Capafonts",
         "descripcion": "· Quim Masferrer visita un poble petit per preparar un monòleg sobre la seva experiència.\n· País: España",
         "inicio": 1798491900.0,
-        "fin": 1798495500.0
+        "fin": 1798495560.0
       },
       {
         "titulo": "El Foraster T9 · Alp",
         "descripcion": "· Alp és una de les portes d'entrada a una de les valls més emblemàtiques del país.\n· País: España\n· Presenta: Quim Masferrer.",
-        "inicio": 1798495500.0,
-        "fin": 1798499100.0
+        "inicio": 1798495560.0,
+        "fin": 1798499340.0
       },
       {
         "titulo": "El Foraster T10 · Besalú",
         "descripcion": "· Besalú (Garrotxa) és un dels pobles més visitats de Catalunya.\n· País: España\n· Presenta: Quim Masferrer.",
-        "inicio": 1798499100.0,
-        "fin": 1798502700.0
+        "inicio": 1798499340.0,
+        "fin": 1798502520.0
       },
       {
         "titulo": "La Renaixença: Millors moments",
         "descripcion": "· El programa parteix de l'humor per oferir una mirada desacomplexada sobre la llengua, el patrimoni i la creativitat de Catalunya. A partir d'un objecte quotidià, s'hi despleguen monòlegs, entrevistes, seccions temàtiques i càpsules de ficció.\n· País: España",
-        "inicio": 1798502700.0,
-        "fin": 1798506000.0
+        "inicio": 1798502520.0,
+        "fin": 1798505640.0
       },
       {
         "titulo": "Notícies 3CatInfo",
         "descripcion": "· Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.\n· País: España",
-        "inicio": 1798506000.0,
+        "inicio": 1798505640.0,
         "fin": 1798513200.0
       },
       {
         "titulo": "Cava de Blues",
         "descripcion": "· Espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.\n· País: España",
         "inicio": 1798513200.0,
-        "fin": 1798515900.0
+        "fin": 1798515960.0
       },
       {
         "titulo": "Jazz a l'estudi",
         "descripcion": "· Espai que fa un cop d'ull al panorama del jazz i les seves variants a Catalunya.\n· País: España",
-        "inicio": 1798515900.0,
-        "fin": 1798519500.0
+        "inicio": 1798515960.0,
+        "fin": 1798519560.0
       },
       {
-        "titulo": "Videoclips · catalans",
+        "titulo": "Videoclips catalans",
         "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
-        "inicio": 1798519500.0,
+        "inicio": 1798519560.0,
+        "fin": 1798519740.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798519740.0,
+        "fin": 1798519920.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798519920.0,
+        "fin": 1798520160.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798520160.0,
         "fin": 1798520400.0
       },
       {
@@ -2218,24 +2236,24 @@
         "titulo": "Notícies 3CatInfo",
         "descripcion": "· Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.\n· País: España",
         "inicio": 1798542000.0,
-        "fin": 1798543200.0
+        "fin": 1798543500.0
       },
       {
         "titulo": "Mr. Bean T1 E9 · Compte amb el nen,",
         "descripcion": "· Tota la diversió del parc d'atraccions espera a Mr. Bean fins que, inesperadament, es troba amb la feina de cuidar un nen petit. Ell, però, no s'acovarda i es disposa a passar un dia divertit.\n· País: Reino Unido\n· Dirección: Paul Weiland.\n· Reparto: Susie McKenna, Andy Bradford, Nick Scott, Lydia Henderson-Boyle, Anthony Hamblin, Rowan Atkinson.\n· Guion: Robin Driscoll.\n· Productora: Tiger Television, Sue Vertue, Peter Bennett-Jones, Tiger Aspect.",
-        "inicio": 1798543200.0,
-        "fin": 1798544640.0
+        "inicio": 1798543500.0,
+        "fin": 1798544880.0
       },
       {
         "titulo": "Mr. Bean T1 E7 · Bon Nadal",
         "descripcion": "· Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar.\n· País: Reino Unido\n· Dirección: John Birkin.\n· Reparto: Jonathan Stratt, Chris Sanders, Lee Barrett, C.J Allen, Teddy, Danielle Kronenberg, Anna-Marie Wayne, Robin Driscoll, Owen Brenman, Rowan Atkinson.\n· Guion: Richard Curtis, Robin Driscoll.\n· Productora: Peter Bennett-Jones, Sue Vertue, Tiger Television, Tiger Aspect.",
-        "inicio": 1798544640.0,
-        "fin": 1798546800.0
+        "inicio": 1798544880.0,
+        "fin": 1798546980.0
       },
       {
         "titulo": "Gent de primera: Un sabor arrelat a la família T1 · Més que un arròs",
         "descripcion": "· Un programa setmanal de reportatges dedicat a les persones que treballen, innoven i emprenen en el sector primari català.\n· País: España",
-        "inicio": 1798546800.0,
+        "inicio": 1798546980.0,
         "fin": 1798549200.0
       },
       {
@@ -2248,36 +2266,36 @@
         "titulo": "Telenotícies migdia",
         "descripcion": "· Informatiu diari que inclou els esdeveniments més destacats de l'actualitat, recollits pels serveis informatius de TVC, amb el suport de les cròniques i les connexions amb els corresponsals i enviats especials arreu del món.\n· País: España\n· Presenta: Ramon Pellicer, Xavi Coral, Raquel Sans, Carles Prats, Ariadna Oltra, Cristina Riba.\n· Productora: TVC Televisió de Catalunya.",
         "inicio": 1798551000.0,
-        "fin": 1798554900.0
+        "fin": 1798554960.0
       },
       {
         "titulo": "El tiempo de la felicidad T1 E3 · Episodi 3",
         "descripcion": "· La vida en Stavanger, un pueblo pesquero, va a dar un giro de 180 grados.\n· País: Bélgica y Noruega\n· Dirección: Petter Næss, Pål Jackman.\n· Reparto: Anne Regine Ellingsæter, Marianne Stormoen, Ida Espevik, Nina Ellen Ødegård, Anastasios Soulis, Espen Sandvik, Tiril Pharo, Tone Ollestad.\n· Productora: Lunanime, Maipo Film, Synnøve Hørsdal.",
-        "inicio": 1798554900.0,
+        "inicio": 1798554960.0,
         "fin": 1798557660.0
       },
       {
         "titulo": "El tiempo de la felicidad T1 E4 · Episodi 4",
         "descripcion": "· El día de Nochebuena, Phillips Petroleum, una empresa estadounidense, logra encontrar el yacimiento petrolífero más grande de la historia. La vida en Stavanger, va a dar un giro de 180 grados.\n· País: Bélgica y Noruega\n· Dirección: Pål Jackman, Petter Næss.\n· Reparto: Anne Regine Ellingsæter, Amund Harboe, Bart Edwards, Malene Wadel, Pia Tjelta, Per Kjerstad, Mads Sjøgård Pettersen, Vegar Hoel.\n· Productora: Lunanime, Synnøve Hørsdal, Ales Ree.",
         "inicio": 1798557660.0,
-        "fin": 1798561200.0
+        "fin": 1798560840.0
       },
       {
         "titulo": "¡Llama a la comadrona! T8 E3 · Episodi 3",
         "descripcion": "· Jenny és una jove infermera que treballa com llevadora al costat d'unes monges anglicanes.\n· País: Reino Unido\n· Dirección: Kate Saxon.\n· Reparto: Jenny Agutter, Linda Bassett, Sam Redford, April Rae Hoang, Alice Brown, Robin Kingsland, Max Macmillan, Rayxia Ojo, Samuel O'Loughlin, Judy Parfitt, Tom McCall, Ruth Gibson, Fenella Woolgar, Christine Furness.\n· Guion: Debbie O'Malley.\n· Productora: Heidi Thomas, Pippa Harris, Ann Tricklebank.",
-        "inicio": 1798561200.0,
-        "fin": 1798564260.0
+        "inicio": 1798560840.0,
+        "fin": 1798564320.0
       },
       {
         "titulo": "¡Llama a la comadrona! T8 E4 · Episodi 4",
         "descripcion": "· Jenny és una jove infermera que treballa com llevadora al costat d'unes monges anglicanes.\n· País: Reino Unido\n· Dirección: David O'Neill.\n· Reparto: Jenny Agutter, Alice Brown, Diana Alexandra Pocol, James Doherty, Bryan Parry, Hannah Hutch, Molly Chesworth, Niky Wardley, Omar Malik.\n· Guion: Loren Mclaughlan, Amy Roberts, Heidi Thomas.\n· Productora: Pippa Harris.",
-        "inicio": 1798564260.0,
-        "fin": 1798567800.0
+        "inicio": 1798564320.0,
+        "fin": 1798567740.0
       },
       {
         "titulo": "Està passant",
         "descripcion": "· Informatiu satíric que analitza l'actualitat del dia.\n· País: España\n· Presenta: Jair Dominguez, Òscar Andreu, Francesc Novell, Natza Farré, Queco Novell.\n· Dirección: Toni Soler, Minoría Absoluta, Jaume Buixó.\n· Productora: Minoría Absoluta, Televisió de Catalunya (TV3).",
-        "inicio": 1798567800.0,
+        "inicio": 1798567740.0,
         "fin": 1798569900.0
       },
       {
@@ -2290,48 +2308,90 @@
         "titulo": "Telenotícies vespre",
         "descripcion": "· Informatiu diari que recull els esdeveniments més destacats en l'àmbit català, estatal i internacional. De dilluns a divendres, Toni Cruanyes és l'encarregat de presentar les notícies de la jornada.\n· País: España\n· Presenta: Tomàs Molina, Toni Cruanyes, Maria Fernández-Vidal.\n· Productora: Anna Bordas, TVC Televisió de Catalunya.",
         "inicio": 1798574400.0,
-        "fin": 1798578300.0
+        "fin": 1798578240.0
+      },
+      {
+        "titulo": "Com si fos ahir T10 E75 · Episodi 75",
+        "descripcion": "· Una colla d'antics companys d'institut es retroben, després de vint-i-cinc anys.\n· País: España",
+        "inicio": 1798578240.0,
+        "fin": 1798579860.0
+      },
+      {
+        "titulo": "Com si fos ahir T10 E76 · Episodi 76",
+        "descripcion": "· Una colla d'antics companys d'institut es retroben, després de vint-i-cinc anys.\n· País: España",
+        "inicio": 1798579860.0,
+        "fin": 1798582560.0
       },
       {
         "titulo": "Nits Sense ficció: Els concerts de la transició",
         "descripcion": "· El 30 d'octubre de 1975, amb Franco agonitzant, Raimon, amb la connivència de l'empresari Oriol Regàs, fa un concert que és tot un èxit de convocatòria, amb els màxims dirigents de l'oposició clandestina a primera fila.\n· País: España\n· Dirección: Jordi Rovira, Plàcid Garcia-Planas.",
-        "inicio": 1798578300.0,
-        "fin": 1798582800.0
+        "inicio": 1798582560.0,
+        "fin": 1798587000.0
       },
       {
         "titulo": "Concert Llach 50 Anys",
         "descripcion": "· El gener del 2026 va fer cinquanta anys dels concerts històrics de Lluís Llach al Palau dels Esports de Barcelona, unes actuacions que van transcendir la dimensió estrictament musical.\n· País: España",
-        "inicio": 1798582800.0,
-        "fin": 1798589100.0
+        "inicio": 1798587000.0,
+        "fin": 1798593060.0
       },
       {
-        "titulo": "La Renaixença: Millors moments",
-        "descripcion": "· El programa parteix de l'humor per oferir una mirada desacomplexada sobre la llengua, el patrimoni i la creativitat de Catalunya. A partir d'un objecte quotidià, s'hi despleguen monòlegs, entrevistes, seccions temàtiques i càpsules de ficció.\n· País: España",
-        "inicio": 1798589100.0,
-        "fin": 1798592400.0
+        "titulo": "La Renaixença",
+        "descripcion": "· El programa parteix de l'humor per oferir una mirada desacomplexada sobre la llengua, el patrimoni i la creativitat de Catalunya. A partir d'un objecte quotidià, s'hi despleguen monòlegs, entrevistes, seccions temàtiques i càpsules de ficció.\n· País: España\n· Presenta: Peyu.\n· Productora: El Corral de l'Humor.",
+        "inicio": 1798593060.0,
+        "fin": 1798596060.0
       },
       {
         "titulo": "Notícies 3CatInfo",
         "descripcion": "· Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.\n· País: España",
-        "inicio": 1798592400.0,
+        "inicio": 1798596060.0,
         "fin": 1798599600.0
       },
       {
         "titulo": "Cava de Blues",
         "descripcion": "· Espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.\n· País: España",
         "inicio": 1798599600.0,
-        "fin": 1798602300.0
+        "fin": 1798602360.0
       },
       {
         "titulo": "Ritmes a l'estudi",
         "descripcion": "· Espai musical on 26 bandes catalanes graven en un estudi de gravació el seu repertori.\n· País: España",
-        "inicio": 1798602300.0,
-        "fin": 1798605900.0
+        "inicio": 1798602360.0,
+        "fin": 1798605960.0
       },
       {
-        "titulo": "Videoclips · catalans",
+        "titulo": "Videoclips catalans",
         "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
-        "inicio": 1798605900.0,
+        "inicio": 1798605960.0,
+        "fin": 1798606080.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798606080.0,
+        "fin": 1798606200.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798606200.0,
+        "fin": 1798606380.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798606380.0,
+        "fin": 1798606500.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798606500.0,
+        "fin": 1798606620.0
+      },
+      {
+        "titulo": "Videoclips catalans",
+        "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
+        "inicio": 1798606620.0,
         "fin": 1798606800.0
       },
       {
@@ -2467,7 +2527,7 @@
         "fin": 1798692600.0
       },
       {
-        "titulo": "Videoclips · catalans",
+        "titulo": "Videoclips catalans",
         "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
         "inicio": 1798692600.0,
         "fin": 1798693200.0
@@ -2605,7 +2665,7 @@
         "fin": 1798778700.0
       },
       {
-        "titulo": "Videoclips · catalans",
+        "titulo": "Videoclips catalans",
         "descripcion": "· Programa diari en el que s'emet un videoclip musical d'un artista català.\n· País: España\n· Presenta: María Abradelo.",
         "inicio": 1798778700.0,
         "fin": 1798779600.0
@@ -3186,180 +3246,186 @@
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
         "inicio": 1798519783.0,
-        "fin": 1798520760.0
+        "fin": 1798520400.0
+      },
+      {
+        "titulo": "Videoclips - Samantha - Soc la d'ahir",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798520400.0,
+        "fin": 1798520588.0
+      },
+      {
+        "titulo": "Videoclips - Cactus - A prova de bales",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798520588.0,
+        "fin": 1798520773.0
       },
       {
         "titulo": "Quèquicom - Tenir ploma",
         "descripcion": "· ?",
-        "inicio": 1798520760.0,
-        "fin": 1798522677.0
+        "inicio": 1798520773.0,
+        "fin": 1798522691.0
       },
       {
         "titulo": "Quèquicom - La travessa de l'Estret de Gibraltar",
         "descripcion": "· El reporter Pere Renom intenta travessar nedant l'estret de Gibraltar per fer-ne un reportatge. S'enfronta amb els corrents, l'onatge, el vent, la boira i les marees, i esquiva els prop de 90 grans mercants que diàriament circulen per l'estret. Ha de cobrir una distància d'uns 15 km. Al llarg de la història, menys de 700 nedadors han aconseguit aquesta gesta, una xifra cinc vegades inferior al nombre d'alpinistes que han escalat l'Everest, i molt pocs en menys de quatre hores, l'objectiu que es fixa en Pere. A partir del repte esportiu, el reportatge explica també les particulars condicions oceanogràfiques, meteorològiques i nàutiques de l'estret de Gibraltar.\\t.",
-        "inicio": 1798522677.0,
-        "fin": 1798524549.0
+        "inicio": 1798522691.0,
+        "fin": 1798524564.0
       },
       {
         "titulo": "Quèquicom - Anem a les urnes",
         "descripcion": "· Abstenció, vot nul, vot en blanc, vot útil... Quins efectes tenen aquestes opcions en els resultats d'unes eleccions? Què és la llei d'Hondt? Per què acostumen a fallar els sondejos electorals?",
-        "inicio": 1798524549.0,
-        "fin": 1798526400.0
+        "inicio": 1798524564.0,
+        "fin": 1798526452.0
       },
       {
         "titulo": "El Foraster - La Pera",
         "descripcion": "· La Pera \"El foraster\" arriba aquesta setmana a La Pera (453 habitants), al Baix Empordà, conegut pel castell de Púbol on van viure la Gal·la i Salvador Dalí. Una terra surrealista plena de turistes i d'històries surrealistes: gossos guardians que no vigilen, mòmies imprevistes, arbres enamorats i veïns que semblen sortits d'un quadre i, a més, descobrirà que el cel no és el paradís, sinó un vídeoclub. I com a bon foraster, farà una visita guiada al Castell de Púbol amb un guia de luxe: el majordom de Salvador Dalí. La Pera, un poble on res és el que sembla i on les noies ho guanyen tot.",
-        "inicio": 1798526400.0,
-        "fin": 1798529160.0
+        "inicio": 1798526452.0,
+        "fin": 1798529263.0
       },
       {
         "titulo": "Caçadors de bolets - Veterans de rugbi",
         "descripcion": "· Aquesta vegada anem a la Cerdanya, prop de la Molina, a buscar rovellons i ceps amb 4 jugadors de rugbi veterans (del Montjuïc), amics de tota la vida i molt aficionats als bolets. L'Albert, en Miquel, en Jaume i en Santi, tot i estar adolorits després de l'últim partit, s'enfilen fins als 1.500 metres competint per veure qui acaba amb el millor cistell.",
-        "inicio": 1798529160.0,
-        "fin": 1798530727.0
+        "inicio": 1798529263.0,
+        "fin": 1798530831.0
       },
       {
         "titulo": "Caçadors de bolets - Bombers",
         "descripcion": "· En aquest capítol, anirem al Montseny per acompanyar 4 bombers, experts boletaires, disposats a ficar-se pels terrenys més complicats per trobar bolets de tota mena.",
-        "inicio": 1798530727.0,
-        "fin": 1798532315.0
+        "inicio": 1798530831.0,
+        "fin": 1798532420.0
       },
       {
         "titulo": "Caçadors de bolets - Perruqueres",
         "descripcion": "· Aquesta setmana anem al Baix Empordà i ens enfilem pocs metres per sobre el mar, a les Gavarres. I les \"caçadores de bolets\" són un grup de perruqueres de Palamós que estan disposades a entrar al bosc, oblidar-se de la imatge i omplir els cistells amb ceps, rossinyols i ous de reig.",
-        "inicio": 1798532315.0,
-        "fin": 1798533915.0
+        "inicio": 1798532420.0,
+        "fin": 1798534020.0
       },
       {
         "titulo": "Caçadors de bolets - Paradistes",
         "descripcion": "· En aquest capítol acompanyarem un grup de paradistes que deixaran per unes hores el mercat per anar als boscos del Maresme i del Corredor a buscar sobretot rovellons i trompetes. La missió no serà fàcil perquè el bosc està molt sec.",
-        "inicio": 1798533915.0,
-        "fin": 1798535460.0
+        "inicio": 1798534020.0,
+        "fin": 1798535589.0
       },
       {
         "titulo": "This Is Art - Obsessió",
         "descripcion": "· L'obsessió en l'art és una emoció negativa? O potser tot el contrari? En aquest capítol intentarem descobrir-ho: explorarem les obsessions de diversos artistes i els vincles que s'estableixen entre l'obsessió i la creació. Començarem amb un artista obsessionat pel passat clàssic, pel món grecoromà, com Jacques-Louis David. Per a això ens traslladarem a l'Escola de Belles Arts de París, on recrearem un dels seus quadres més famosos, amb l'ajuda d'alguns estudiants de l'Escola. Claude Monet va ser un altre artista obsessiu. Ell, com a bon impressionista, es va obsessionar per la llum. Visitarem casa seva, a Giverny, i l'estany japonès que va omplir de nenúfars per a la seva última i més extensa sèrie de pintures. Entrevistarem, a bord del Pequod, el dibuixant José Ramón Sánchez, que, amb 80 anys, s'ha atrevit a convertir en còmic una de les obsessions de la seva infància: la novel·la \"Moby Dick.",
-        "inicio": 1798535460.0,
-        "fin": 1798538460.0
+        "inicio": 1798535589.0,
+        "fin": 1798538639.0
       },
       {
         "titulo": "Òpera en texans - Les noces de Figaro",
         "descripcion": "· \"Les noces de Fígaro\" va ser un èxit absolut. Perquè és trepidant. Perquè l'argument és divertidíssim. I perquè la música és senzillament genial. És interessant fer atenció al que passa en aquest vodevil quan cupido va disparant fletxes a tort i a dret i la gent fa bogeries per amor. Cesk Freixas fa una versió del gran hit de l'òpera. I per rematar-ho, el Ramon Gener fa de guàrdia urbà. Tot sigui per Mozart.",
-        "inicio": 1798538460.0,
-        "fin": 1798540140.0
+        "inicio": 1798538639.0,
+        "fin": 1798540287.0
       },
       {
         "titulo": "QuèQui - Caçadors de meteorits",
         "descripcion": "· Els meteorits són una amenaça per a la nostra civilització, però alhora contenen molècules essencials per a la vida. En buscarem al cel, al desert i a les teulades de les masies.",
-        "inicio": 1798540140.0,
-        "fin": 1798542420.0
+        "inicio": 1798540287.0,
+        "fin": 1798542526.0
       },
       {
         "titulo": "Quan arribin els marcians - La fi de l'amor i Koko-Jean Davis · Un espai setmanal on reflexionar i fer-se preguntes per tal d'entendre i explicar la condició humana a través de la cultura",
         "descripcion": "· El programa es pregunta com estimem avui dia, si l'amor s'ha convertit en un bé de consum, si és possible enamorar-se en un món en què les aplicacions per lligar ens han convertit en consumidors.",
-        "inicio": 1798542420.0,
-        "fin": 1798544280.0
+        "inicio": 1798542526.0,
+        "fin": 1798544350.0
       },
       {
         "titulo": "Il·luminats - Josep Vallverdú cent anys amb ulls de criatura · Un programa cultural de llibertat creativa que convida l'espectador a un viatge singular",
         "descripcion": "· Jordi Lara visita l'escriptor centenari Josep Vallverdú per retrobar un llibre que el va marcar en la infantesa.",
-        "inicio": 1798544280.0,
-        "fin": 1798546440.0
+        "inicio": 1798544350.0,
+        "fin": 1798546544.0
       },
       {
         "titulo": "Animals arquitectes - Guillermo Santomà",
         "descripcion": "· Un arquitecte \"outsider\" que surt de les normes i es mou entre l'arquitectura, el disseny i la creació artística.",
-        "inicio": 1798546440.0,
-        "fin": 1798548103.0
+        "inicio": 1798546544.0,
+        "fin": 1798548207.0
       },
       {
         "titulo": "Animals arquitectes - Ana & Eugeni Bach",
         "descripcion": "· Ella és finlandesa, ell català. El seny i la rauxa s'ajunten per crear una arquitectura atractiva, funcional i juganera.",
-        "inicio": 1798548103.0,
-        "fin": 1798555560.0
+        "inicio": 1798548207.0,
+        "fin": 1798555680.0
       },
       {
         "titulo": "La Renaixença - El llevataps · Trobar objectes antics que amaguen grans històries personals",
         "descripcion": "· Sabeu que un dels llevataps més utilitzats arreu del món el va inventar un català? També heu de saber que el llevataps és dels objectes que han tingut més patents del món. Avui li dediquem el capítol. Ens visita la Khady Drame, de la Cooperativa Abarka. Parlem amb ella sobre la funció d'aquesta cooperativa, i ens llepem els dits tastant alguns plats tradicionals senegalesos que ens ha portat. A \"Històries per passejar el gos\" anem amb la Taka a passejar per la fam d'Holodomor, el 1932, a Ucraïna.",
-        "inicio": 1798555560.0,
-        "fin": 1798559280.0
+        "inicio": 1798555680.0,
+        "fin": 1798559384.0
       },
       {
         "titulo": "Quèquicom - La il.lustració científica",
         "descripcion": "· Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.",
-        "inicio": 1798559280.0,
-        "fin": 1798561016.0
+        "inicio": 1798559384.0,
+        "fin": 1798561120.0
       },
       {
         "titulo": "Quèquicom - Disruptors endocrins: falses hormones",
         "descripcion": "· Aliments, productes d'higiene i neteja, envasos de plàstic... vivim dins d'una sopa de substàncies químiques que podrien actuar com a falses hormones. Molts materials que crèiem segurs i innocus poden no ser-ho tant.",
-        "inicio": 1798561016.0,
-        "fin": 1798564534.0
+        "inicio": 1798561120.0,
+        "fin": 1798564639.0
       },
       {
         "titulo": "Quèquicom - QQC i... una dieta racional",
         "descripcion": "· La primavera és el moment de començar a cuidar la línia de cara a l'estiu. \"Una dieta racional\" explica tot el que cal saber sobre la manera de fer un règim eficaç. La dieta comença en el moment de la compra: triar bé els aliments donarà pas a un menú energètic, però saludable. Combatre l'ansietat és fonamental per no menjar més del compte. Curiosament, la xocolata i la colònia poden ajudar en aquest procés. \"Quèquicom\" explica amb detall els mecanismes de la sacietat i el metabolisme dels greixos i dels sucres. I, de postres, la recepta d'unes barretes energètiques sense sucre refinat.",
-        "inicio": 1798564534.0,
-        "fin": 1798566120.0
+        "inicio": 1798564639.0,
+        "fin": 1798566199.0
       },
       {
         "titulo": "GR Barcelona - Retrats d'un article",
         "descripcion": "· \"Barcelona sempre s'ha identificat com una ciutat inspiradora, amb una estreta relació entre la cultura i la seva gent\". La cultura està lligada a l'essència dels barcelonins i de tots els catalans, i Barcelona és una de les ciutats que ofereix més propostes i millors. En aquest gran recorregut s'intentarà fer una radiografia d'alguns vessants culturals amb un objectiu, la redacció d'un article. Així es podrà conèixer un dels grans escriptors en llengua catalana, Josep Maria Espinàs, que explicarà el seu \"mètode\"; es passejarà per Horta amb l'Òscar Julve, un il·lustrador molt conegut pels seus llibres de vinyetes urbanes, s'intentarà acostar l'art a la gent del carrer pintant un quadre col·lectiu per després oferir-lo a algunes galeries del circuit d'art contemporani de la ciutat, s'improvisarà amb uns quants estudiants de l'Institut del Teatre i acabarà el programa a Mataró en un assaig del grup \"The Free Fall Band\".",
-        "inicio": 1798566120.0,
-        "fin": 1798567800.0
+        "inicio": 1798566199.0,
+        "fin": 1798567847.0
       },
       {
         "titulo": "This Is Art - Emoció",
         "descripcion": "· En aquesta nova entrega de \"This is Art\" tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, \"This is Art\" vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.",
-        "inicio": 1798567800.0,
-        "fin": 1798570860.0
+        "inicio": 1798567847.0,
+        "fin": 1798570864.0
       },
       {
         "titulo": "Tot torna - 1988",
         "descripcion": "· Repassem el 1988, l'any que se celebra el mil·lenari de Catalunya, Jordi Pujol s'enfronta a uns manifestants a Santa Coloma de Gramenet i els jugadors del Barça intenten fer fora Josep Lluís Núñez. Mentrestant, al \"Bona cuina.",
-        "inicio": 1798570860.0,
-        "fin": 1798572582.0
+        "inicio": 1798570864.0,
+        "fin": 1798572587.0
       },
       {
         "titulo": "Tot torna - 1992",
         "descripcion": "· Repassem el 1992, l'any que els Jocs Olímpics de Barcelona ens van portar la febre dels pins i el gol de Koeman a Wembley va fer que Joan Gaspart es banyés en calçotets al Tàmesi. Es firma el Tractat de Maastricht, s'imposa l'obligatorietat del casc a la moto i el Curro i el Cobi es disputen ser la mascota de l'any.",
-        "inicio": 1798572582.0,
-        "fin": 1798574400.0
+        "inicio": 1798572587.0,
+        "fin": 1798574518.0
       },
       {
         "titulo": "Jet lag - De Cine",
         "descripcion": "· La Sílvia pot marxar de vacances amb la seva filla al Carib, però descobreix que, com a passatgera, té por a volar! L'Esther i la Carla intentaran ajudar-la a superar-ho. El Mario és un addicte a la feina, però ho nega davant la Mariona i s'agafa uns dies de vacances, seran els pitjors de la seva vida! La Diana està enganxada al cine...",
-        "inicio": 1798574400.0,
-        "fin": 1798576284.0
+        "inicio": 1798574518.0,
+        "fin": 1798576530.0
       },
       {
         "titulo": "Jet lag - Il·lusions perdudes",
         "descripcion": "· La relació entre la Mariona i el Mario es troba en un moment plàcid... Podríem dir que tot va bé, però...massa bé...Potser caldria sacsejar una mica la vida per no perdre la il.lusió...? D'altra banda, les hostesses de la Fly decideixen ser solidàries i col·laborar amb l'ONG Hostesses en Acció. Què faran? Hores extres sense cobrar? No! Donaran una part del sou? No! Un calendari amb fotografies de les hostesses despullades?",
-        "inicio": 1798576284.0,
-        "fin": 1798587240.0
+        "inicio": 1798576530.0,
+        "fin": 1798587389.0
       },
       {
         "titulo": "La Renaixença - L'aerosol",
         "descripcion": "· L'aerosol sembla una ximpleria, però gràcies a aquest invent, les tropes aliades van poder guanyar la guerra del Pacífic, concretament, la guerra contra els mosquits. Un invent que van robar, per cert. Com que el seu inventor era noruec (aliat dels nazis) au, li van robar la patent. També parlem amb la Marta Sanz-Solé una matemàtica que assegura que les mates s'ensenyen malament. Per acabar, passejarem el gos entre la frontera de Grècia i Bulgària, un lloc on per culpa d'un quisso de carrer, va esclatar una guerra.",
-        "inicio": 1798587240.0,
-        "fin": 1798605120.0
+        "inicio": 1798587389.0,
+        "fin": 1798605195.0
       },
       {
         "titulo": "Sagrada família, el repte de Gaudí",
         "descripcion": "· \"Sagrada Família, el repte de Gaudí\" relata la construcció del temple des dels seus inicis fins ara i el desafiament de continuar una obra sense el seu creador, sense plànols ni gaires documents.",
-        "inicio": 1798605120.0,
-        "fin": 1798605900.0
+        "inicio": 1798605195.0,
+        "fin": 1798606133.0
       },
       {
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798605900.0,
-        "fin": 1798606200.0
-      },
-      {
-        "titulo": "Xarxa Natura",
-        "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
-        "inicio": 1798606200.0,
+        "inicio": 1798606133.0,
         "fin": 1798607400.0
       },
       {
@@ -4352,30 +4418,30 @@
         "titulo": "Antena 3 Noticias 1",
         "descripcion": "· Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.\n· País: España\n· Dirección: Sandra Golpe.",
         "inicio": 1798466280.0,
-        "fin": 1798468200.0
+        "fin": 1798468080.0
       },
       {
         "titulo": "Deportes 1",
         "descripcion": "· Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.\n· País: España\n· Presenta: Rocío Martínez, Angie Rigueiro, Alba Dueñas.",
-        "inicio": 1798468200.0,
+        "inicio": 1798468080.0,
         "fin": 1798468500.0
       },
       {
         "titulo": "Al detalle T1",
         "descripcion": "· Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.\n· País: España",
         "inicio": 1798468500.0,
-        "fin": 1798468800.0
+        "fin": 1798469280.0
       },
       {
         "titulo": "Tu tiempo con Roberto Brasero",
         "descripcion": "· Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.\n· País: España\n· Presenta: Roberto Brasero.",
-        "inicio": 1798468800.0,
-        "fin": 1798469100.0
+        "inicio": 1798469280.0,
+        "fin": 1798469700.0
       },
       {
         "titulo": "Sueños de libertad T1",
         "descripcion": "· Begoña Montes es una mujer que vive atrapada en un matrimonio tóxico. Un día decide escapar junto con su hijastra en busca de un porvenir optimista y esperanzador para ambas en el que puedan recuperar la libertad.\n· País: España\n· Dirección: Joan Noguera, Gonzalo Baz.\n· Reparto: Marta Belmonte, Javier Beltrán, Nancho Novo, Ana Fernández, Natalia Sánchez, Alain Hernández, Dani Tatay.\n· Productora: Diagonal TV, Atresmedia.",
-        "inicio": 1798469100.0,
+        "inicio": 1798469700.0,
         "fin": 1798473600.0
       },
       {
@@ -5408,7 +5474,7 @@
       },
       {
         "titulo": "Alerta Cobra T20 E12 · Encerrado",
-        "descripcion": "· La brigada especial de autopistas se encarga de luchar contra el crimen y mantener el orden en zonas muy conflictivas.\n· País: Alemania\n· Dirección: Alexander Dierbach.\n· Reparto: Lore Richter, Jörg Pintsch, Andreas Pape, Sven Fechner, Wilhelm Eilers, Pierre Kiwitt, Max Hopp, Laura Berlin, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Clemens Berger, Jan Martin Scharf, Claude Cueni.\n· Productora: Hermann Joha, Heiko Schmidt, RTL, Action Concept GmbH.",
+        "descripcion": "· La brigada especial de autopistas se encarga de luchar contra el crimen y mantener el orden en zonas muy conflictivas.\n· País: Alemania\n· Dirección: Alexander Dierbach.\n· Reparto: Vinzenz Kiefer, Lore Richter, Tim Wilde, Jörg Pintsch, Susan Hoecke, Andreas Pape, Inez Bjørg David, Sven Fechner, Wilhelm Eilers, Pierre Kiwitt, Max Hopp, Laura Berlin, Erdoğan Atalay, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.\n· Guion: Clemens Berger, Jan Martin Scharf, Claude Cueni.\n· Productora: Hermann Joha, Heiko Schmidt, RTL, Action Concept GmbH.",
         "inicio": 1798531200.0,
         "fin": 1798534800.0
       },
@@ -5444,7 +5510,7 @@
       },
       {
         "titulo": "Lo sabe, no lo sabe T5 E35",
-        "descripcion": "· Xuso Jones recorre la geografía española para hacer participar a la ciudadanía en un concurso de preguntas, en el que pueden ganar hasta 50.000 euros.",
+        "descripcion": "· Xuso Jones recorre la geografía española para hacer participar a la ciudadanía en un concurso de preguntas, en el que pueden ganar hasta 50.000 euros.\n· País: España",
         "inicio": 1798567200.0,
         "fin": 1798570800.0
       },
@@ -13032,7 +13098,7 @@
       },
       {
         "titulo": "Un río de dólares",
-        "descripcion": "· Dos forajidos, Ken y Jerry, huyen hacia la frontera mexicana con el botín de una nómina robada al ejército.",
+        "descripcion": "· Dos forajidos, Ken y Jerry, huyen hacia la frontera mexicana con el botín de una nómina robada al ejército.\n· País: España e Italia\n· Dirección: Lee W. Beaver, Carlo Lizzani.\n· Reparto: Piero Morgia, Paolo Figlia, John M Gaskins, Mauro Mannatrizio, Goffredo Matassi, Tiberio Mitri, Luigi Scavran, Henry Silva, Dan Duryea, Nando Gazzolo, Nicoletta Machiavelli, Thomas Hunter, Gianna Serra.\n· Guion: Piero Regnoli.\n· Música: Ennio Morricone.\n· Producción: Luigi Carpentieri, Ermanno Donati.\n· Productora: C.B. Films S.A, Luigi Carpentieri, Dino de Laurentiis Cinematografica.",
         "inicio": 1798550580.0,
         "fin": 1798556400.0
       },
@@ -16566,7 +16632,7 @@
       },
       {
         "titulo": "FBI T3 E14 · El detonante",
-        "descripcion": "· El equipo lucha por investigar un incidente con múltiples víctimas en un restaurante de Nueva York.\n· País: Estados Unidos\n· Dirección: John Polson, Monica Ray.\n· Reparto: Hassiem Muhammad, Elisha Lawson, Christa Scott-Reed, Alexis Molnar, Natasha Yvette Williams, David Manuele, Jennifer Porrata, Matt Deangelis, Sela Ward, Brian De Palma, Jeremy Sisto, Missy Peregrym, Zeeko Zaki, Ebonee Noel.\n· Guion: Kristy Lowrey, Tamara Jaron, Andy Callahan.\n· Productora: Alec Chorches, Rick Eid, CBS Television Studios, Wolf Films, Universal Television.",
+        "descripcion": "· El equipo lucha por investigar un incidente con múltiples víctimas en un restaurante de Nueva York.\n· País: Estados Unidos\n· Dirección: John Polson, Monica Ray.\n· Reparto: Hassiem Muhammad, Morgan McGhee, Elisha Lawson, William Martinez, Christa Scott-Reed, Alexis Molnar, Natasha Yvette Williams, David Manuele, Roshawn Franklin, Jennifer Porrata, Matt Deangelis, Sela Ward, Brian De Palma, Jeremy Sisto, Missy Peregrym, Zeeko Zaki, Ebonee Noel.\n· Guion: Craig Turk, Kristy Lowrey, Dick Wolf, Tamara Jaron, Andy Callahan.\n· Productora: Alec Chorches, Rick Eid, CBS Television Studios, Wolf Films, Universal Television.",
         "inicio": 1798589100.0,
         "fin": 1798592400.0
       },
@@ -16620,7 +16686,7 @@
       },
       {
         "titulo": "C.S.I. T13 E13 · In Vino Veritas",
-        "descripcion": "· Mac llega a Las Vegas desde Nueva York para sorprender a su novia Christine.\n· País: Canadá y Estados Unidos\n· Dirección: Louis Shaw Milito.\n· Reparto: Ted Danson, Marg Helgenberger, George Eads, Megan Dodds, Jorja Fox, Stephanie Cleough.\n· Guion: Rick Eid.\n· Productora: CBS Productions, Touchstone Television, Alliance Atlantis Communications, Jerry Bruckheimer Films, Philip Conserva, Jerry Bruckheimer Television.",
+        "descripcion": "· Mac llega a Las Vegas desde Nueva York para sorprender a su novia Christine.\n· País: Canadá y Estados Unidos\n· Dirección: Louis Shaw Milito.\n· Reparto: Ted Danson, Marg Helgenberger, Nic Bishop, George Eads, Megan Dodds, Jorja Fox.\n· Guion: Rick Eid.\n· Productora: CBS Productions, Touchstone Television, Alliance Atlantis Communications, Jerry Bruckheimer Films, Jonathan Littman, Philip Conserva.",
         "inicio": 1798610700.0,
         "fin": 1798613100.0
       },
@@ -16722,7 +16788,7 @@
       },
       {
         "titulo": "CIA T1 E4 · Trabajos forzados",
-        "descripcion": "· Colin y Bill se proponen desmantelar una red internacional de tráfico ilegal de bebés.\n· País: Estados Unidos\n· Dirección: Jon Cassar.\n· Reparto: Tom Ellis, Nick Gehlfuss, Natalee Linez, Necar Zadegan, Jonathan Randell Silver.\n· Música: Atli Örvarsson.\n· Productora: Universal Television, Wolf Entertainment, CBS Studios.",
+        "descripcion": "· Colin y Bill se proponen desmantelar una red internacional de tráfico ilegal de bebés.\n· País: Estados Unidos\n· Dirección: Jon Cassar, Norberto Barba.\n· Reparto: Tom Ellis, Nick Gehlfuss, Ian Poake, Bill Winkler, Natalee Linez, Aaron Schwartz, Necar Zadegan, Jonathan Randell Silver, Andra Nechita, Sarah Diamond, Kurt Yue, Amanda Leigh Bell, Guy Messenger.\n· Guion: Siobhan Byrne O'Connor.\n· Música: Atli Örvarsson.\n· Productora: Universal Television, Wolf Entertainment, CBS Studios, Anastasia Puglisi, Nicole Perlman, Peter Jankowski.",
         "inicio": 1798668000.0,
         "fin": 1798671600.0
       },
@@ -18713,8 +18779,8 @@
         "fin": 1798479660.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T3 E3 · Hacia cero",
+        "descripcion": "· La señorita Marple ha visitado a Camilla, una amiga de la infancia que está acompañada de invitados. Cuando ella y uno de sus amigos aparecen muertos, Marple debe iniciar una investigación.\n· País: Reino Unido, Estados Unidos\n· Dirección: Agatha Christie, Dan Zeff, David Grindley, Peter Medak, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall.\n· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Martine McCutcheon, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798479660.0,
         "fin": 1798485900.0
       },
@@ -18732,13 +18798,13 @@
       },
       {
         "titulo": "Unidad de investigación T11 E5 · En el aire",
-        "descripcion": "· Una unidad especial de la policía francesa debe resolver casos muy complicados, se ocupan de delitos, delitos sexuales y sustracción de menores, y sus investigaciones no se detienen en las fronteras nacionales.\n· País: Bélgica, Francia\n· Dirección: Eric Le Roux, Jean-Marc Thérin, Gérard Marx.\n· Reparto: Xavier Deluc, Virginie Caliari, Chrystelle Labaude, Kamel Belghazi, Jean-Pascal Lacoste, Franck Sémonin, Stéphane Soo Mongo, Félicité Chaton, Manon Azem, Elise Tielrooy, Fabienne Carat, Jacques Spiesser, Linda Hardy, Félicité Du Jeu, Julie Fournier, Honorine Magnier, Olivia Lancelot, Matthias Klie, Jaron Löwenberg, Christian Sinniger.\n· Producción: Dominique Lancelot, Steven Bawol, Yann Le Nivet.",
+        "descripcion": "· Un jet aterriza con dos muertos, un piloto herido y Leslie como única sobreviviente.\n· País: Bélgica, Francia\n· Dirección: Eric Le Roux, Jean-Marc Thérin, Gérard Marx.\n· Reparto: Xavier Deluc, Virginie Caliari, Chrystelle Labaude, Kamel Belghazi, Jean-Pascal Lacoste, Franck Sémonin, Stéphane Soo Mongo, Félicité Chaton, Manon Azem, Elise Tielrooy, Fabienne Carat, Jacques Spiesser, Linda Hardy, Félicité Du Jeu, Julie Fournier, Honorine Magnier, Olivia Lancelot, Matthias Klie, Jaron Löwenberg, Christian Sinniger.\n· Producción: Dominique Lancelot, Steven Bawol, Yann Le Nivet.",
         "inicio": 1798495080.0,
         "fin": 1798498260.0
       },
       {
         "titulo": "Unidad de investigación T11 E6 · White party",
-        "descripcion": "· Una unidad especial de la policía francesa debe resolver casos muy complicados, se ocupan de delitos, delitos sexuales y sustracción de menores, y sus investigaciones no se detienen en las fronteras nacionales.\n· País: Bélgica, Francia\n· Dirección: Eric Le Roux, Jean-Marc Thérin, Gérard Marx.\n· Reparto: Xavier Deluc, Virginie Caliari, Chrystelle Labaude, Kamel Belghazi, Jean-Pascal Lacoste, Franck Sémonin, Stéphane Soo Mongo, Félicité Chaton, Manon Azem, Elise Tielrooy, Fabienne Carat, Jacques Spiesser, Linda Hardy, Félicité Du Jeu, Julie Fournier, Honorine Magnier, Olivia Lancelot, Matthias Klie, Jaron Löwenberg, Christian Sinniger.\n· Producción: Dominique Lancelot, Steven Bawol, Yann Le Nivet.",
+        "descripcion": "· Una mujer es hallada muerta tras una fiesta; la pista lleva a una fotógrafa casada.\n· País: Bélgica, Francia\n· Dirección: Eric Le Roux, Jean-Marc Thérin, Gérard Marx.\n· Reparto: Xavier Deluc, Virginie Caliari, Chrystelle Labaude, Kamel Belghazi, Jean-Pascal Lacoste, Franck Sémonin, Stéphane Soo Mongo, Félicité Chaton, Manon Azem, Elise Tielrooy, Fabienne Carat, Jacques Spiesser, Linda Hardy, Félicité Du Jeu, Julie Fournier, Honorine Magnier, Olivia Lancelot, Matthias Klie, Jaron Löwenberg, Christian Sinniger.\n· Producción: Dominique Lancelot, Steven Bawol, Yann Le Nivet.",
         "inicio": 1798498260.0,
         "fin": 1798501500.0
       },
@@ -18863,8 +18929,8 @@
         "fin": 1798566240.0
       },
       {
-        "titulo": "MISS MARPLE",
-        "descripcion": "\n· País: Reino Unido, Estados Unidos",
+        "titulo": "Agatha Christie: Miss Marple T3 E4 · Némesis",
+        "descripcion": "· Miss Marple y su sobrino, el novelista Raymond West, hacen un tour de casas históricas con un grupo ecléctico. Ambos deben resolver el caso de asesinato del financiero John Rafiel.\n· País: Reino Unido, Estados Unidos\n· Dirección: Agatha Christie, Dan Zeff, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall, Peter Medak.\n· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Martine McCutcheon, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798566240.0,
         "fin": 1798572420.0
       },
@@ -18882,7 +18948,7 @@
       },
       {
         "titulo": "Unidad de investigación T11 E8 · Sacrificios",
-        "descripcion": "· Una unidad especial de la policía francesa debe resolver casos muy complicados, se ocupan de delitos, delitos sexuales y sustracción de menores, y sus investigaciones no se detienen en las fronteras nacionales.\n· País: Bélgica, Francia\n· Dirección: Eric Le Roux, Jean-Marc Thérin, Gérard Marx.\n· Reparto: Xavier Deluc, Virginie Caliari, Chrystelle Labaude, Kamel Belghazi, Jean-Pascal Lacoste, Franck Sémonin, Manon Azem, Stéphane Soo Mongo, Félicité Chaton, Elise Tielrooy, Fabienne Carat, Jacques Spiesser, Linda Hardy, Félicité Du Jeu, Julie Fournier, Honorine Magnier, Olivia Lancelot, Matthias Klie, Jaron Löwenberg, Christian Sinniger.\n· Producción: Dominique Lancelot, Steven Bawol, Yann Le Nivet.",
+        "descripcion": "· Una chef de reality es asesinada tras anunciar que dejaría el restaurante.\n· País: Bélgica, Francia\n· Dirección: Eric Le Roux, Jean-Marc Thérin, Gérard Marx.\n· Reparto: Xavier Deluc, Virginie Caliari, Chrystelle Labaude, Kamel Belghazi, Jean-Pascal Lacoste, Franck Sémonin, Manon Azem, Stéphane Soo Mongo, Félicité Chaton, Elise Tielrooy, Fabienne Carat, Jacques Spiesser, Linda Hardy, Félicité Du Jeu, Julie Fournier, Honorine Magnier, Olivia Lancelot, Matthias Klie, Jaron Löwenberg, Christian Sinniger.\n· Producción: Dominique Lancelot, Steven Bawol, Yann Le Nivet.",
         "inicio": 1798581060.0,
         "fin": 1798584120.0
       },
@@ -19436,25 +19502,25 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798475100.0,
         "fin": 1798475640.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798475640.0,
         "fin": 1798476540.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798476540.0,
         "fin": 1798477140.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798477140.0,
         "fin": 1798477980.0
       },
@@ -19610,13 +19676,13 @@
       },
       {
         "titulo": "Hora de aventuras",
-        "descripcion": "· Jake es un perro astuto y Finn un niño cuyo mayor deseo es convertirse en un gran héroe.\n· País: Estados Unidos\n· Dirección: Pendleton Ward, Adam Muto, Elizabeth Ito, Bong Hee Han, Masaaki Yuasa.\n· Reparto: Tom Kenny, Niki Yang, Cole Sanchez.\n· Guion: Graham Falk, Somvilay Xayaphone, Seo Jung Kim.\n· Productora: Frederator Incorporated, Cartoon Network Studios, Plano a Plano, Kelly Crews, Fred Seibert.",
+        "descripcion": "· Jake es un perro astuto y Finn un niño cuyo mayor deseo es convertirse en un gran héroe.\n· País: Estados Unidos\n· Dirección: Pendleton Ward, Adam Muto, Elizabeth Ito, Bong Hee Han, Masaaki Yuasa.\n· Reparto: Tom Kenny, Niki Yang, Cole Sanchez.\n· Guion: Graham Falk, Somvilay Xayaphone, Seo Jung Kim.\n· Productora: Frederator Incorporated, Cartoon Network Studios, Pendleton Ward, Plano a Plano, Kelly Crews, Fred Seibert.",
         "inicio": 1798503780.0,
         "fin": 1798505100.0
       },
       {
         "titulo": "Hora de aventuras",
-        "descripcion": "· Jake es un perro astuto y Finn un niño cuyo mayor deseo es convertirse en un gran héroe.\n· País: Estados Unidos\n· Dirección: Pendleton Ward, Adam Muto, Elizabeth Ito, Bong Hee Han, Masaaki Yuasa.\n· Reparto: Tom Kenny, Niki Yang, Cole Sanchez.\n· Guion: Graham Falk, Somvilay Xayaphone, Seo Jung Kim.\n· Productora: Frederator Incorporated, Cartoon Network Studios, Plano a Plano, Kelly Crews, Fred Seibert.",
+        "descripcion": "· Jake es un perro astuto y Finn un niño cuyo mayor deseo es convertirse en un gran héroe.\n· País: Estados Unidos\n· Dirección: Pendleton Ward, Adam Muto, Elizabeth Ito, Bong Hee Han, Masaaki Yuasa.\n· Reparto: Tom Kenny, Niki Yang, Cole Sanchez.\n· Guion: Graham Falk, Somvilay Xayaphone, Seo Jung Kim.\n· Productora: Frederator Incorporated, Cartoon Network Studios, Pendleton Ward, Plano a Plano, Kelly Crews, Fred Seibert.",
         "inicio": 1798505100.0,
         "fin": 1798505820.0
       },
@@ -20024,25 +20090,25 @@
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798561200.0,
         "fin": 1798561800.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798561800.0,
         "fin": 1798562700.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798562700.0,
         "fin": 1798563300.0
       },
       {
         "titulo": "Teen Titans Go! Single Story",
-        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
+        "descripcion": "· Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.\n· País: Estados Unidos\n· Dirección: Peter Rida Michail, George Perez, Ken McIntyre, Luke Cormican, James Krenzke, Marv Wolfman.\n· Reparto: Greg Cipes, Scott Menville, Tara Strong, Khary Payton, Hynden Walch.\n· Guion: Steve Borst, Brady Klosterman, Talya Perper.\n· Productora: Cartoon Network, Aaron Horvath, Michael Jelenic, Sam Register, DC Entertainment, Warner Bros. Animation.",
         "inicio": 1798563300.0,
         "fin": 1798564500.0
       },
@@ -25669,31 +25735,31 @@
         "fin": 1798479000.0
       },
       {
-        "titulo": "DIRECTO Cuartos de final T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final",
         "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
         "inicio": 1798479000.0,
         "fin": 1798480500.0
       },
       {
-        "titulo": "DIRECTO Guaguas - Manacor T2026 · Supercopa de España de voleibol",
+        "titulo": "Supercopa de España de voleibol T2026 · Guaguas - Manacor",
         "descripcion": "· La Supercopa Masculina vuelve a marcar el inicio de un nuevo curso para el vóley español. El tradicional duelo por el primero de los títulos de la temporada enfrenta al campeón de Superliga y Copa,.\n· País: España",
         "inicio": 1798480500.0,
         "fin": 1798489800.0
       },
       {
-        "titulo": "Cuartos de final T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final",
         "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
         "inicio": 1798489800.0,
         "fin": 1798491600.0
       },
       {
-        "titulo": "Cuartos de final T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final",
         "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
         "inicio": 1798491600.0,
         "fin": 1798493400.0
       },
       {
-        "titulo": "Cuartos de final T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final",
         "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
         "inicio": 1798493400.0,
         "fin": 1798495200.0
@@ -25723,75 +25789,357 @@
         "fin": 1798522200.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "Luge - JJ OO Cortina Milán 2026 T2026 · Individual M - carrera 4",
+        "descripcion": "· El luge es el deporte más rápido de los Juegos Olímpicos de Invierno. Los atletas se tumban boca arriba en un pequeño trineo y se deslizan a velocidades superiores a los 150 km/h. La competición entrega cinco medallas de oro en el Sliding Centre.",
         "inicio": 1798522200.0,
-        "fin": 1798534800.0
+        "fin": 1798523400.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798534800.0,
-        "fin": 1798549200.0
+        "titulo": "Esquí alpino - JJ OO Cortina Milán 2026 T2026 · Supergigante F",
+        "descripcion": "· El deporte rey del programa olímpico de invierno. Los espectaculares eslálones, descensos y supergigantes ponen a prueba a los mejores esquiadores. Las carreras femeninas se realizan en el centro Tofane de Cortina d'Ampezzo; las masculinas, en Bormio.",
+        "inicio": 1798523400.0,
+        "fin": 1798529400.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798549200.0,
+        "titulo": "Esquí alpino - JJ OO Cortina Milán 2026 T2026 · Descenso M",
+        "descripcion": "· El deporte rey del programa olímpico de invierno. Los espectaculares eslálones, descensos y supergigantes ponen a prueba a los mejores esquiadores. Las carreras femeninas se realizan en el centro Tofane de Cortina d'Ampezzo; las masculinas, en Bormio.",
+        "inicio": 1798529400.0,
+        "fin": 1798535400.0
+      },
+      {
+        "titulo": "Informativo Deportes 24H",
+        "descripcion": "· Informativo Deportes 24H.\n· País: España",
+        "inicio": 1798535400.0,
+        "fin": 1798535700.0
+      },
+      {
+        "titulo": "Patinaje artístico - JJ OO Cortina Milán 2026 T2026 · Equipos - Danza sobre hielo - Danza libre",
+        "descripcion": "· La cita con la elegancia, la precisión y la habilidad en los Juegos Olímpicos de Invierno. Milán acoge la competición del 6 al 19 de febrero. Los deportistas pelean por cinco medallas de oro en las diferentes disciplinas: individual, parejas y danza.",
+        "inicio": 1798535700.0,
+        "fin": 1798539000.0
+      },
+      {
+        "titulo": "San Silvestre de León",
+        "descripcion": "· La San Silvestre de León 2026 hizo historia con un récord de 9.000 corredores.",
+        "inicio": 1798539000.0,
+        "fin": 1798541700.0
+      },
+      {
+        "titulo": "DIRECTO Semifinales T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "inicio": 1798541700.0,
+        "fin": 1798544400.0
+      },
+      {
+        "titulo": "Semifinales T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "inicio": 1798544400.0,
+        "fin": 1798547100.0
+      },
+      {
+        "titulo": "DIRECTO Besanzón - Carrera T26/27 · Copa del mundo de ciclocrós F",
+        "descripcion": "· Besanzón regresa al calendario de la Copa del mundo como la octava manga de la temporada. El exigente circuito de La Malcombe pone a prueba a los aspirantes al triunfo.\n· País: Francia",
+        "inicio": 1798547100.0,
+        "fin": 1798552500.0
+      },
+      {
+        "titulo": "Besanzón - Carrera T26/27 · Copa del mundo de ciclocrós M",
+        "descripcion": "· Besanzón regresa al calendario de la Copa del mundo como la octava manga de la temporada. El exigente circuito de La Malcombe pone a prueba a los aspirantes al triunfo.\n· País: Francia",
+        "inicio": 1798552500.0,
+        "fin": 1798557900.0
+      },
+      {
+        "titulo": "Deportes 1",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1798557900.0,
+        "fin": 1798558200.0
+      },
+      {
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "inicio": 1798558200.0,
+        "fin": 1798560000.0
+      },
+      {
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "inicio": 1798560000.0,
+        "fin": 1798561800.0
+      },
+      {
+        "titulo": "Semifinales T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "inicio": 1798561800.0,
         "fin": 1798563600.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "Semifinales T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
         "inicio": 1798563600.0,
-        "fin": 1798578000.0
+        "fin": 1798565100.0
+      },
+      {
+        "titulo": "DIRECTO Jornada 11: Elche - Málaga Costa del Sol T26/27 · División de Honor de balonmano (F)",
+        "descripcion": "· La Liga Guerreras Iberdrola mide a los 14 mejores clubes españoles.",
+        "inicio": 1798565100.0,
+        "fin": 1798570500.0
+      },
+      {
+        "titulo": "DIRECTO Jornada 15: Spar Girona - Baxi Ferrol T26/27 · LF Endesa",
+        "descripcion": "· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.\n· País: España",
+        "inicio": 1798570500.0,
+        "fin": 1798577400.0
+      },
+      {
+        "titulo": "Finales: Tercer y cuarto puesto T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
+        "inicio": 1798577400.0,
+        "fin": 1798579800.0
+      },
+      {
+        "titulo": "Finales: Final T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
+        "inicio": 1798579800.0,
+        "fin": 1798581600.0
+      },
+      {
+        "titulo": "Vintage a lo Grande T2 E2",
+        "descripcion": "· Paco Grande conduce este espacio que profundiza en el archivo documental de Televisión Española. La historia del deporte ilustrada con las imágenes de la época.",
+        "inicio": 1798581600.0,
+        "fin": 1798585500.0
+      },
+      {
+        "titulo": "Vintage a lo Grande T2 E3",
+        "descripcion": "· Paco Grande conduce este espacio que profundiza en el archivo documental de Televisión Española. La historia del deporte ilustrada con las imágenes de la época.",
+        "inicio": 1798585500.0,
+        "fin": 1798590000.0
+      },
+      {
+        "titulo": "Vintage a lo Grande T2 E4",
+        "descripcion": "· Paco Grande conduce este espacio que profundiza en el archivo documental de Televisión Española. La historia del deporte ilustrada con las imágenes de la época.",
+        "inicio": 1798590000.0,
+        "fin": 1798593900.0
+      },
+      {
+        "titulo": "Supercopa de voleibol F T2026 · CAV Esquimo - Heidelberg",
+        "descripcion": "· Fundación Cajasol Andalucía se mide a Heidelberg-Volkswagen por la Supercopa.",
+        "inicio": 1798593900.0,
+        "fin": 1798601400.0
+      },
+      {
+        "titulo": "Jornada 11: Elche - Málaga Costa del Sol T26/27 · División de Honor de balonmano (F)",
+        "descripcion": "· La Liga Guerreras Iberdrola mide a los 14 mejores clubes españoles.",
+        "inicio": 1798601400.0,
+        "fin": 1798605900.0
+      },
+      {
+        "titulo": "Besanzón - Carrera T26/27 · Copa del mundo de ciclocrós F",
+        "descripcion": "· Besanzón regresa al calendario de la Copa del mundo como la octava manga de la temporada. El exigente circuito de La Malcombe pone a prueba a los aspirantes al triunfo.\n· País: Francia",
+        "inicio": 1798605900.0,
+        "fin": 1798610100.0
+      },
+      {
+        "titulo": "Resumen División de Honor de baloncesto en silla de ruedas T26/27 · Fase de cruces",
+        "descripcion": "· Los diez mejores clubes de baloncesto en silla de ruedas disputan la División de Honor de este deporte. Este espacio realiza un resumen de los mejores momentos de la competición.",
+        "inicio": 1798610100.0,
+        "fin": 1798610400.0
+      },
+      {
+        "titulo": "Reportajes TDP T2026 · Finales ligas nacionales karate",
+        "descripcion": "· Los reportajes de TDP pretenden promocionar el deporte español. Una aproximación a los atletas y a las competiciones de menor seguimiento que sirven para poner en valor el esfuerzo y el sacrificio de los participantes.",
+        "inicio": 1798610400.0,
+        "fin": 1798611000.0
+      },
+      {
+        "titulo": "Reportajes TDP T2026 · Cto. España Judo Kata",
+        "descripcion": "· Los reportajes de TDP pretenden promocionar el deporte español. Una aproximación a los atletas y a las competiciones de menor seguimiento que sirven para poner en valor el esfuerzo y el sacrificio de los participantes.",
+        "inicio": 1798611000.0,
+        "fin": 1798611900.0
+      },
+      {
+        "titulo": "Chamba, Ultraman Hawái",
+        "descripcion": "· Juan Bautista Castilla, \"Chamba\", es el doble campeón mundial de Ultraman en Hawái.",
+        "inicio": 1798611900.0,
+        "fin": 1798612800.0
+      },
+      {
+        "titulo": "El pebetero T2026 · Lunes 28 diciembre",
+        "descripcion": "· Un encuentro semanal con el espíritu olímpico.",
+        "inicio": 1798612800.0,
+        "fin": 1798616100.0
+      },
+      {
+        "titulo": "Informativo Deportes 24H",
+        "descripcion": "· Informativo Deportes 24H.\n· País: España",
+        "inicio": 1798616100.0,
+        "fin": 1798617600.0
+      },
+      {
+        "titulo": "Esquí alpino - JJ OO Cortina Milán 2026 T2026 · Gigante M - Manga 2",
+        "descripcion": "· El deporte rey del programa olímpico de invierno. Los espectaculares eslálones, descensos y supergigantes ponen a prueba a los mejores esquiadores. Las carreras femeninas se realizan en el centro Tofane de Cortina d'Ampezzo; las masculinas, en Bormio.",
+        "inicio": 1798617600.0,
+        "fin": 1798620900.0
+      },
+      {
+        "titulo": "Patinaje artístico - JJ OO Cortina Milán 2026 T2026 · Equipos - Danza sobre hielo - Danza rítmica",
+        "descripcion": "· La cita con la elegancia, la precisión y la habilidad en los Juegos Olímpicos de Invierno. Milán acoge la competición del 6 al 19 de febrero. Los deportistas pelean por cinco medallas de oro en las diferentes disciplinas: individual, parejas y danza.\n· País: Italia",
+        "inicio": 1798620900.0,
+        "fin": 1798631400.0
+      },
+      {
+        "titulo": "Patinaje artístico - JJ OO Cortina Milán 2026 T2026 · Equipos - Individual M - Programa libre",
+        "descripcion": "· La cita con la elegancia, la precisión y la habilidad en los Juegos Olímpicos de Invierno. Milán acoge la competición del 6 al 19 de febrero. Los deportistas pelean por cinco medallas de oro en las diferentes disciplinas: individual, parejas y danza.",
+        "inicio": 1798631400.0,
+        "fin": 1798634400.0
+      },
+      {
+        "titulo": "Patinaje de velocidad - JJ OO Cortina Milán 2026 T2026 · 1000m M",
+        "descripcion": "· El patinaje de velocidad en pista de 400 metros cuenta con pruebas contrarreloj, de persecución y de salida en masa. Las mujeres patinan distancias de 500 a 5.000m, mientras que los hombres patinan hasta 10.000. El deporte entrega 14 medallas de oro.",
+        "inicio": 1798634400.0,
+        "fin": 1798638300.0
+      },
+      {
+        "titulo": "Compactado Mundial de atletismo de Torun",
+        "descripcion": "· El Mundial de Atletismo en Pista Cubierta de Toruń 2026 dejó un brillante papel de España.",
+        "inicio": 1798638300.0,
+        "fin": 1798643700.0
+      },
+      {
+        "titulo": "Deportes 1",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1798643700.0,
+        "fin": 1798644000.0
+      },
+      {
+        "titulo": "Copa del Rey T24/25 · Final: Barcelona - Real Madrid",
+        "descripcion": "· La final de la Copa del Rey MAPFRE ya está aquí. Once años después, Fútbol Club Barcelona y Real Madrid se miden en la final de esta competición. Los dos equipos más laureados de España se ven las caras en un partido que puede hacer historia.",
+        "inicio": 1798644000.0,
+        "fin": 1798653300.0
+      },
+      {
+        "titulo": "Semifinales T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "inicio": 1798653300.0,
+        "fin": 1798655100.0
+      },
+      {
+        "titulo": "Semifinales T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "inicio": 1798655100.0,
+        "fin": 1798656900.0
+      },
+      {
+        "titulo": "Finales: Final T2026 · Torneo Internacional LaLiga FC Futures",
+        "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
+        "inicio": 1798656900.0,
+        "fin": 1798658700.0
+      },
+      {
+        "titulo": "DIRECTO Jornada 15: Murcia - O Parrulo Ferrol T26/27 · Liga Prime Futsal",
+        "descripcion": "· La máxima competición de clubes de fútbol sala cambia de nombre y de formato.",
+        "inicio": 1798658700.0,
+        "fin": 1798665300.0
+      },
+      {
+        "titulo": "Deportes 2",
+        "descripcion": "· Actualidad deportiva diaria nacional e internacional.\n· País: España\n· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.",
+        "inicio": 1798665300.0,
+        "fin": 1798665900.0
+      },
+      {
+        "titulo": "Informe Semanal T53 E43",
+        "descripcion": "· Informe Semanal, programa que emite reportajes de actualidad informativa, tanto nacional como internacional.\n· País: España\n· Presenta: Lourdes Maldonado.\n· Dirección: José Gallardo, Jose Hurtado.\n· Productora: Rocío Navas.",
+        "inicio": 1798665900.0,
+        "fin": 1798666800.0
+      },
+      {
+        "titulo": "Vintage a lo Grande T2 · Hugo Sánchez en casa",
+        "descripcion": "· Paco Grande conduce este espacio que profundiza en el archivo documental de Televisión Española. La historia del deporte ilustrada con las imágenes de la época.\n· País: España",
+        "inicio": 1798666800.0,
+        "fin": 1798670400.0
+      },
+      {
+        "titulo": "Especial Pre Uvas en Play 2027",
+        "descripcion": "· Programa especial preuvas de RTVE para despedir el 2026 y recibir el 2027.",
+        "inicio": 1798670400.0,
+        "fin": 1798672500.0
+      },
+      {
+        "titulo": "Vintage a lo Grande T2 · Hugo Sánchez en casa",
+        "descripcion": "· Paco Grande conduce este espacio que profundiza en el archivo documental de Televisión Española. La historia del deporte ilustrada con las imágenes de la época.\n· País: España",
+        "inicio": 1798672500.0,
+        "fin": 1798676400.0
+      },
+      {
+        "titulo": "El debate de las 2 estrellas",
+        "descripcion": "· Especial que enfrenta a las dos selecciones españolas campeonas del mundo.\n· País: España",
+        "inicio": 1798676400.0,
+        "fin": 1798685400.0
+      },
+      {
+        "titulo": "Copa del Rey T24/25 · Final: Barcelona - Real Madrid",
+        "descripcion": "· La final de la Copa del Rey MAPFRE ya está aquí. Once años después, Fútbol Club Barcelona y Real Madrid se miden en la final de esta competición. Los dos equipos más laureados de España se ven las caras en un partido que puede hacer historia.",
+        "inicio": 1798685400.0,
+        "fin": 1798694400.0
+      },
+      {
+        "titulo": "El pebetero T2026 · Lunes 14 diciembre",
+        "descripcion": "· Un encuentro semanal con el espíritu olímpico.\n· País: España",
+        "inicio": 1798694400.0,
+        "fin": 1798697100.0
+      },
+      {
+        "titulo": "Paralímpicos T2026 · Resumen del año",
+        "descripcion": "· Programa que informa de la actualidad de los deportistas discapacitados.",
+        "inicio": 1798697100.0,
+        "fin": 1798697700.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Teledeporte.",
-        "inicio": 1798578000.0,
-        "fin": 1798592400.0
+        "inicio": 1798697700.0,
+        "fin": 1798707600.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Teledeporte.",
-        "inicio": 1798592400.0,
-        "fin": 1798606800.0
+        "inicio": 1798707600.0,
+        "fin": 1798722000.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798722000.0,
+        "fin": 1798736400.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798736400.0,
+        "fin": 1798750800.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798750800.0,
+        "fin": 1798765200.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798765200.0,
+        "fin": 1798779600.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Programa por determinar...",
-        "inicio": 1798606800.0,
-        "fin": 1798650000.0
+        "inicio": 1798779600.0,
+        "fin": 1798822800.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Programa por determinar...",
-        "inicio": 1798650000.0,
-        "fin": 1798671600.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798671600.0,
-        "fin": 1798714800.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798714800.0,
-        "fin": 1798758000.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798758000.0,
-        "fin": 1798801200.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798801200.0,
+        "inicio": 1798822800.0,
         "fin": 1798844400.0
       },
       {
@@ -25875,7 +26223,7 @@
         "fin": 1798454820.0
       },
       {
-        "titulo": "La mar de bé: Palandriu · La Mar de Bé: Palandriu",
+        "titulo": "La mar de bé: Palandriu",
         "descripcion": "· L'escamarlà és el producte estrella de la confraria de Llançà.\n· País: España",
         "inicio": 1798454820.0,
         "fin": 1798457100.0
@@ -27516,36 +27864,36 @@
         "titulo": "Informativos Telecinco",
         "descripcion": "· Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.\n· País: España\n· Presenta: Ángeles Blanco, Isabel Jiménez.\n· Productora: Gestevisión-Telecinco, S.A.",
         "inicio": 1798466160.0,
-        "fin": 1798468500.0
+        "fin": 1798468620.0
       },
       {
         "titulo": "El Desmarque Telecinco",
         "descripcion": "· El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.\n· País: España\n· Presenta: Manu Carreño, Matías Prats (hijo).",
-        "inicio": 1798468500.0,
-        "fin": 1798469100.0
+        "inicio": 1798468620.0,
+        "fin": 1798469340.0
       },
       {
         "titulo": "El tiempo",
         "descripcion": "· Espacio informativo que ofrece la previsión meteorológica.\n· País: España\n· Presenta: Flora González, Rosalía Fernández, Alba Lago.",
-        "inicio": 1798469100.0,
-        "fin": 1798469400.0
+        "inicio": 1798469340.0,
+        "fin": 1798470000.0
       },
       {
         "titulo": "La tarde se mueve T1 E57",
         "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España",
-        "inicio": 1798469400.0,
+        "inicio": 1798470000.0,
         "fin": 1798477200.0
       },
       {
         "titulo": "El Diario de Jorge T7 E55",
         "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.\n· País: España",
         "inicio": 1798477200.0,
-        "fin": 1798480800.0
+        "fin": 1798480380.0
       },
       {
         "titulo": "Rueda la Letra T1 E93",
         "descripcion": "· Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.\n· País: España",
-        "inicio": 1798480800.0,
+        "inicio": 1798480380.0,
         "fin": 1798484400.0
       },
       {
@@ -27634,25 +27982,25 @@
       },
       {
         "titulo": "La mirada crítica T7 E85",
-        "descripcion": "· Espacio de tertulia y opinión, presentado por Ana Terradillos, que cuenta con personajes del ámbito político, económico, social y cultural para analizar los acontecimientos que marcan la actualidad nacional e internacional.",
+        "descripcion": "· Espacio de tertulia y opinión, presentado por Ana Terradillos, que cuenta con personajes del ámbito político, económico, social y cultural para analizar los acontecimientos que marcan la actualidad nacional e internacional.\n· País: España",
         "inicio": 1798527600.0,
         "fin": 1798531200.0
       },
       {
         "titulo": "El programa de Ana Rosa T23 E85",
-        "descripcion": "· Magacín matutino presentado por Ana Rosa Quintana, con colaboración de Joaquín Prat. Consta de diferentes secciones donde contertulianos hablan sobre temas de política, sociedad, corazón, y actualidad.",
+        "descripcion": "· Magacín matutino presentado por Ana Rosa Quintana, con colaboración de Joaquín Prat. Consta de diferentes secciones donde contertulianos hablan sobre temas de política, sociedad, corazón, y actualidad.\n· País: España",
         "inicio": 1798531200.0,
         "fin": 1798542000.0
       },
       {
         "titulo": "El tiempo justo T3 E45",
-        "descripcion": "· Magacín presentado por Joaquín Prat que desarrolla cada noticia en tres fases.",
+        "descripcion": "· Magacín presentado por Joaquín Prat que desarrolla cada noticia en tres fases.\n· País: España",
         "inicio": 1798542000.0,
         "fin": 1798548300.0
       },
       {
         "titulo": "Vamos a ver T6 E84",
-        "descripcion": "· Patricia Pardo presenta 'Vamos a ver', un magazine de actualidad que centra su atención en los grandes temas de interés social y en la última hora del mundo del corazón, con entrevistas, reportajes de investigación y conexiones en directo.",
+        "descripcion": "· Patricia Pardo presenta 'Vamos a ver', un magazine de actualidad que centra su atención en los grandes temas de interés social y en la última hora del mundo del corazón, con entrevistas, reportajes de investigación y conexiones en directo.\n· País: España",
         "inicio": 1798548300.0,
         "fin": 1798552800.0
       },
@@ -27676,25 +28024,25 @@
       },
       {
         "titulo": "La tarde se mueve T1 E58",
-        "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.",
+        "descripcion": "· Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.\n· País: España",
         "inicio": 1798555800.0,
         "fin": 1798563600.0
       },
       {
         "titulo": "El Diario de Jorge T7 E56",
-        "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.",
+        "descripcion": "· Jorge Javier Vázquez nos trae historias extraordinarias y sorprendentes, narradas en primera persona por sus protagonistas anónimos y por aquellos que mejor las conocen.\n· País: España",
         "inicio": 1798563600.0,
         "fin": 1798567200.0
       },
       {
         "titulo": "Rueda la Letra T1 E94",
-        "descripcion": "· Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.",
+        "descripcion": "· Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.\n· País: España",
         "inicio": 1798567200.0,
         "fin": 1798570800.0
       },
       {
         "titulo": "¡Allá tú! Diarios T5 E58",
-        "descripcion": "· Regreso del mítico concurso que pone a prueba la capacidad de negociación de los concursantes. Pone a prueba la capacidad de negociación, intuición y templanza a la hora de tomar decisiones de 22 concursantes en cada programa.",
+        "descripcion": "· Regreso del mítico concurso que pone a prueba la capacidad de negociación de los concursantes. Pone a prueba la capacidad de negociación, intuición y templanza a la hora de tomar decisiones de 22 concursantes en cada programa.\n· País: España",
         "inicio": 1798570800.0,
         "fin": 1798574700.0
       },
@@ -27718,13 +28066,13 @@
       },
       {
         "titulo": "First dates T15 E206",
-        "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.",
+        "descripcion": "· Espacio que organiza citas entre solteros en un restaurante único y especial.\n· País: España",
         "inicio": 1798577400.0,
         "fin": 1798581600.0
       },
       {
         "titulo": "Gran hermano VIP T9 E7",
-        "descripcion": "· Concurso de telerrealidad basado en el mítico formato \"Gran Hermano\". En él, un grupo de personajes famosos conviven incomunicados durante varias semanas.",
+        "descripcion": "· Concurso de telerrealidad basado en el mítico formato \"Gran Hermano\". En él, un grupo de personajes famosos conviven incomunicados durante varias semanas.\n· País: España",
         "inicio": 1798581600.0,
         "fin": 1798592400.0
       },
@@ -27874,7 +28222,7 @@
       },
       {
         "titulo": "Marusía. Vientos de honor T1 E5 · capitulo 5",
-        "descripcion": "· Dos mandos de la Escuela Naval de Marín investigan la misteriosa muerte de una alumna.",
+        "descripcion": "· Dos mandos de la Escuela Naval de Marín investigan la misteriosa muerte de una alumna.\n· País: España",
         "inicio": 1798668000.0,
         "fin": 1798674300.0
       },
@@ -29147,106 +29495,550 @@
         "fin": 1798779600.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Caso abierto T3 E21 · El gallinero",
+        "descripcion": "· Un caso de 1945 en el que se investigaba la muerte de una periodista es reabierto.\n· País: Estados Unidos\n· Dirección: David Von Ancken.\n· Reparto: K Callan, Michael Cavanaugh, Joey Pollari, Steve Vinovich, Carolyn Stotesbery, Justin Scot, Garrett Ryan, Robert Pescovitz, Nicholas Brown, James Greene, Colleen Foy, Jeremy Ratchford, Kathryn Morris, John Finn, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Craig Turk.\n· Productora: Veena Sud, Meredith Stiehm, Jonathan Littman, Jerry Bruckheimer, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
         "inicio": 1798779600.0,
-        "fin": 1798794000.0
+        "fin": 1798782300.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798794000.0,
-        "fin": 1798808400.0
+        "titulo": "Caso abierto T3 E22 · El río",
+        "descripcion": "· Lilly Rush y su equipo del departamento de policía reabre un caso de 1984 en el que un respetado y querido doctor de urgencias fue tiroteado, cuando aparece una nueva testigo del crimen.\n· País: Estados Unidos\n· Dirección: Craig Ross Jr..\n· Reparto: Stacy Haiduk, Paul Palo, Kevin Brief, Brielle Bourgeois, Suzanne Whang, T.E. Russell, Tonya Pinkins, Nicholas Brown, Garette Ratliff Henson, Colleen Foy, Jeremy Ratchford, Kathryn Morris, John Finn, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Tyler Bensinger.\n· Productora: Merri D. Howard, Jonathan Littman, Meredith Stiehm, Jerry Bruckheimer, Veena Sud, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
+        "inicio": 1798782300.0,
+        "fin": 1798785000.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798808400.0,
+        "titulo": "Sin rastro T4 E13 · La rabia",
+        "descripcion": "· Los hombres de Jack investigan la desaparición de una profesora que podría estar manteniendo una relación con un alumno.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1798785000.0,
+        "fin": 1798787700.0
+      },
+      {
+        "titulo": "Sin rastro T4 E14 · Probabilidades y certezas",
+        "descripcion": "· Cuando un ex marine, Andy Reynolds, desparece, Jack descubre que estaba acusado de violación en Japón y que estuvo encarcelado.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1798787700.0,
+        "fin": 1798790400.0
+      },
+      {
+        "titulo": "The Closer T3 E13 · Hasta que la muerte nos separe (II)",
+        "descripcion": "· Brenda trabaja a contrarreloj para romper la coartada del principal sospechoso en el caso del asesinato de un conocido abogado.\n· País: Estados Unidos\n· Dirección: Roger Young.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, Michael Wiseman, G.W. Bailey, James Patrick Stuart, Corey Reynolds, Fredric Lehne, Jonathan Del Arco, Loretta Sanchez, Rikki Klieman, Steven Culp, Julia Di Angelo, Larry King, Dominick Dunne, Jennifer Aspen, Lillian Lehman.\n· Guion: Duppy Demetrius, James Duff.\n· Productora: Ronald Chong, Andrew J Sacks, Kyra Sedgwick, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798790400.0,
+        "fin": 1798793100.0
+      },
+      {
+        "titulo": "The Closer T3 E14 · Parientes cercanos (1ª parte)",
+        "descripcion": "· Brenda y Fritz viajan a Georgia para arrestar a un fugitivo sospechoso de un robo a mano armada.\n· País: Estados Unidos\n· Dirección: Scott Ellis.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, Corey Reynolds, Phillip P Keene, Monica Louwerens, Wiley M Pickett, Jeff Witzke, Kasey Wilson, Frances Sternhagen, Travis Johns, French Stewart, Jeff Austin, Barry Corbin, Scott Alan Smith, Conan McCarty.\n· Guion: Ken Martin, John Coveny, Hunt Baldwin.\n· Productora: Kyra Sedgwick, Ronald Chong, James Duff, Michael Weiss, Andrew J Sacks, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798793100.0,
+        "fin": 1798795800.0
+      },
+      {
+        "titulo": "Caso abierto T4 E8 · Luciérnagas",
+        "descripcion": "· Lilly Rush y su equipo encontrarán por casualidad una carta manuscrita por una menor.\n· País: Estados Unidos\n· Dirección: Marcos Siega.\n· Reparto: Greg Brown, Don Yanan, Michael Eric Strickland, Wolf Muser, Becky Meister, Johnny Kastl, Richard Steinmetz, Nicholas Brown, Nicholas Braun, Colleen Foy, Jeremy Ratchford, Kathryn Morris, John Finn, Daniel Pino, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Erica Shelton.\n· Productora: Merri D. Howard, Jerry Bruckheimer, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
+        "inicio": 1798795800.0,
+        "fin": 1798798500.0
+      },
+      {
+        "titulo": "Caso abierto T4 E9 · Corazones solitarios",
+        "descripcion": "· Lilly recupera un caso en el que una mujer fue asesinada, cuando reciben un vídeo.\n· País: Estados Unidos\n· Dirección: John Peters.\n· Reparto: Mary-Pat Green, Cristina Ann Williamson, Tony Devon, Sarah Christine Smith, Jennifer Manley, Richard Harter, Ralph Cole jr, Nicholas Braun, Jermaine Jevon, Jeremy Ratchford, Kathryn Morris, John Finn, Daniel Pino, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Liz Garcia.\n· Productora: Merri D. Howard, CBS Paramount Network Television, Jonathan Littman, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
+        "inicio": 1798798500.0,
+        "fin": 1798801200.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E1 · Disecciones diabólicas",
+        "descripcion": "· Rollins encarcela al asesino en serie Dr. Gregory Yates, pero aparece un nuevo cadáver.\n· País: Estados Unidos\n· Dirección: Jean de Segonzac.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798801200.0,
+        "fin": 1798803900.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E2 · Patología criminal",
+        "descripcion": "· La Unidad de víctimas especiales intenta destapar los secretos que esconde el médico forense de Manhattan, Carl Rudrick. Un conocido del Dr. Yates será la figura clave que ayude a resolver el caso.\n· País: Estados Unidos\n· Dirección: Alex Chapple.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798803900.0,
+        "fin": 1798806600.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E3 · Puente transexual",
+        "descripcion": "· Una adolescente transgénero muere tras ser empujada desde un puente por otro adolescente. La oficina fiscal de distrito quiere juzgar al agresor como un adulto y penarle por delito de odio, aunque este parece estar verdaderamente arrepentido.\n· País: Estados Unidos\n· Dirección: Arthur W. Forney.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798806600.0,
+        "fin": 1798809300.0
+      },
+      {
+        "titulo": "The Closer T4 E8 · Puntas abiertas",
+        "descripcion": "· Brenda y su equipo deben investigar el asesinato de Rachel, una peluquera que trabajaba en un estudio de cine.\n· País: Estados Unidos\n· Dirección: Robert Beltran, Roxann Dawson.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, Phillip P Keene, G.W. Bailey, Tony Denison, Corey Reynolds, Gina Ravera, Ryan Van de Kamp Buchanan, Jf Pryor, Loren Lester, Paityn James, Barry Corbin, Frances Sternhagen, Kyra Sedgewick.\n· Guion: Mike Berchem, Ken Martin.\n· Productora: Ronald Chong, James Duff, Michael Weiss, Giampaolo Debole, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798809300.0,
+        "fin": 1798812300.0
+      },
+      {
+        "titulo": "The Closer T4 E9 · Mandamases de Tijuana",
+        "descripcion": "· Los cuerpos de dos policías de Tijuana han sido encontrados en la parte trasera de una camioneta.\n· País: Estados Unidos\n· Dirección: Anthony Hemingway.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, Alejandro Cardenas, Corey Reynolds, Peter Siragusa, Ryan Van de Kamp Buchanan, Silas Weir Mitchell, Ransford Doherty, Stephen Martines, Jonathan Del Arco, David Barrera, Kyra Sedgewick.\n· Guion: Mike Berchem, James Duff.\n· Productora: Giampaolo Debole, Ronald Chong, Paul Orehovec, Greer Shephard, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798812300.0,
+        "fin": 1798815600.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E18 · Asuntos familiares",
+        "descripcion": "· Cuando una mujer descubre que su marido ha sido asesinado, la investigación revela que el hombre había estado llevando una doble vida.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798815600.0,
+        "fin": 1798819200.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T6 E1 · El Andén",
+        "descripcion": "· En el primer episodio de la sexta temporada, el equipo deberá limpiar el nombre de uno de los detectives al que se le acusa de haber disparado a un hombre desarmado en un andén de metro. La investigación ayudará a encontrar al verdadero culpable.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798819200.0,
         "fin": 1798822800.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Lucifer T2 E16 · Dios Johnson",
+        "descripcion": "· En un macabro asesinato en un manicomio, el principal sospechoso se hace llamar Dios.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Sherwin Shilati, Peter M. Lenkov.\n· Reparto: John Stewart, Timothy Omundson, Alimi Ballard, Jim Eliason, Laura Coover, Sharmaine Yeoh.\n· Guion: Jason Ning.\n· Productora: Jerry Bruckheimer Television, Jonathan Littman, Jonathan C Brody, Vertigo Entertainment, Vertigo Inc, Len Wiseman.",
         "inicio": 1798822800.0,
+        "fin": 1798825500.0
+      },
+      {
+        "titulo": "Lucifer T2 E17 · Compasión por la diosa",
+        "descripcion": "· Cuando el hombre que tiene el último trozo de la espada llameante muere asesinado, la pieza desaparece. Maze convence a Lucifer de que le ayude a salvar la carrera de la doctora Linda y se enfrenta con él respecto a sus secretos.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Louis Shaw Milito, Peter M. Lenkov.\n· Reparto: Myrasol Martinez, Carolina Gómez, Jorden Birch, Clayton Cannon, Sahar Golestani, Tanroj Singh, James Rha, Kade Wise, Tricia Helfer, Jon Sklaroff, Lauren German, Kevin Alejandro, Tom Ellis, Scarlett Estevez, D.B. Woodside, Lesley-Ann Brandt.\n· Guion: Jon Henderson, Joe Henderson.\n· Productora: Jerry Bruckheimer, Len Wiseman, Laurence Walsh, KristieAnne Reed, DC Entertainment, Aggressive Mediocrity.",
+        "inicio": 1798825500.0,
+        "fin": 1798828200.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T16 E18 · Una historia desoladora",
+        "descripcion": "· La Unidad Especial de Víctimas se ponen a investigar tras oir una noticia que revela que una estudiante de la Universidad de Hudson ha sido violada por un grupo de 4 chicos de una fraternidad.\n· País: Estados Unidos\n· Dirección: Michael Slovis.\n· Reparto: Mariska Hargitay, Ice-T, Dann Florek, Richard Belzer, Kelli Giddish, B.D. Wong, Tamara Tunie, Christopher Meloni, Danny Pino.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798828200.0,
+        "fin": 1798831200.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E4 · Suspenso institucional",
+        "descripcion": "· La Unidad de Víctimas Especiales investiga los servicios sociales.\n· País: Estados Unidos\n· Dirección: Martha Mitchell.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798831200.0,
+        "fin": 1798834200.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E5 · Colaboración ciudadana",
+        "descripcion": "· Unos policías matan a un afroamericano inocente y sin armas.\n· País: Estados Unidos\n· Dirección: Jean de Segonzac.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798834200.0,
         "fin": 1798837200.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E6 · Instintos maternales",
+        "descripcion": "· La hermana de Rollins se convierte en la figura clave de un complejo caso.\n· País: Estados Unidos\n· Dirección: Michael Pressman.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
         "inicio": 1798837200.0,
+        "fin": 1798840200.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E7 · Carga patrimonial",
+        "descripcion": "· La familia de un programa de tele realidad comienza a desbordarse cuando su hija adolescente se da cuenta de que está embarazada.\n· País: Estados Unidos\n· Dirección: Martha Mitchell.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798840200.0,
+        "fin": 1798843200.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E8 · Buscando melancolia",
+        "descripcion": "· Noah le da un susto a Olivia. El equipo lleva un caso muy complicado en el que tienen que analizar el ADN de un señor muy mujeriego. Dodd está teniendo dificultades con su trabajo.\n· País: Estados Unidos\n· Dirección: Michael Pressman.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798843200.0,
+        "fin": 1798846200.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E10 · Error de Identidad",
+        "descripcion": "· Danny y Baez investigan la explosión de una bomba, pero se encuentran con cierta resistencia de la comunidad que vive en la zona. Frank debe lidiar con el caso de un hombre que ha dado un puñetazo a un oficial que fue agresivo en su interrogatorio.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1798846200.0,
+        "fin": 1798848900.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E11 · Lazos que unen",
+        "descripcion": "· La lealtad de Danny será puesta a prueba cuando le sea asignado el caso de un amigo suyo de la infancia, Mickey. Éste está siendo investigado por tener algún tipo de relación con una familia de mafiosos.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1798848900.0,
         "fin": 1798851600.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Sin rastro T4 E13 · La rabia",
+        "descripcion": "· Los hombres de Jack investigan la desaparición de una profesora que podría estar manteniendo una relación con un alumno.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
         "inicio": 1798851600.0,
+        "fin": 1798854300.0
+      },
+      {
+        "titulo": "Sin rastro T4 E14 · Probabilidades y certezas",
+        "descripcion": "· Cuando un ex marine, Andy Reynolds, desparece, Jack descubre que estaba acusado de violación en Japón y que estuvo encarcelado.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1798854300.0,
+        "fin": 1798857000.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T8 E4 · Los herederos (II)",
+        "descripcion": "· Claire, una joven muy inestable, busca venganza debido a algo que le ocurrió hace años. El caso parece estar relacionado con el hallazgo del cadáver de una mujer embarazada.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Beaubourg Audiovisuel, Be Films, Radio Télévision Belge Francophone (RTBF).",
+        "inicio": 1798857000.0,
+        "fin": 1798860300.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T8 E5 · Madre patria",
+        "descripcion": "· Los agentes descartan que la muerte de un hombre al caer de un puente se deba a un suicidio y sospechan que se trata de un asesinato planificado metódicamente.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Beaubourg Audiovisuel, Be Films, Radio Télévision Belge Francophone (RTBF).",
+        "inicio": 1798860300.0,
+        "fin": 1798863300.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T8 E6 · De carne y hueso",
+        "descripcion": "· Cuando aparece el cadáver de un entrenador en el ring de un club de boxeo, los agentes investigan a su hermano, el púgil al que aquél entrenaba.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Beaubourg Audiovisuel, Be Films, Radio Télévision Belge Francophone (RTBF).",
+        "inicio": 1798863300.0,
         "fin": 1798866000.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Sin rastro T4 E15 · El extraño",
+        "descripcion": "· Leah Robinson, la madre de un chico de 12 años que vive en las afueras de la ciudad y que frecuenta la iglesia, desaparece.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
         "inicio": 1798866000.0,
-        "fin": 1798880400.0
+        "fin": 1798868700.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798880400.0,
+        "titulo": "Sin rastro T4 E16 · Las pequeñas cosas",
+        "descripcion": "· Los miembros del equipo de Jack Malone tratan de encontrar a un niño de cinco años, Ethan Séller.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1798868700.0,
+        "fin": 1798871400.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E10 · El renacer del fénix",
+        "descripcion": "· Los agentes colaboran con Korsak en el intento de resolver un caso del pasado que nunca llegó a ser archivado.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798871400.0,
+        "fin": 1798874100.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E11 · Si no puedes soportar el calor",
+        "descripcion": "· En mitad de una ola de calor, Jane y Maura descubren el cuerpo sin vida de un hombre que murió de manera sospechosa en una bañera llena de hielo.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798874100.0,
+        "fin": 1798876800.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E12 · La carga de la prueba",
+        "descripcion": "· Jane Rizzoli decide ayudar a un fiscal acusado por asesinato cuando descubre que él no cometió el crimen. Mientras tanto, Ángela le explica a Maura cómo se comportan actualmente.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798876800.0,
+        "fin": 1798879800.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E13 · Un puente hacia el futuro",
+        "descripcion": "· Los agentes buscan al verdadero asesino de una mujer después de que Jane salvara al principal sospechoso del crimen. Mientras tanto, Maura siente que ha perdido a su mejor amigo y Frankie ayuda a Ángela a organizar los nuevos puestos de trabajo.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798879800.0,
+        "fin": 1798882800.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E14 · Pie suelto",
+        "descripcion": "· Cuando un pie humano es encontrado en la costa, el equipo es llamado para identificar a la víctima y detectar al asesino con más partes de cuerpo que también son encontradas.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798882800.0,
+        "fin": 1798885800.0
+      },
+      {
+        "titulo": "The Closer T2 E1 · Sangre azul",
+        "descripcion": "· Cuando un policía de Los Ángeles aparece muerto, las pistas no cuadran. Brenda y su equipo luchan contrarreloj.\n· País: Estados Unidos\n· Dirección: Michael M. Robin.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, Phillip P Keene, James Moses Black, Corey Reynolds, Gigi Rice, Eli Goodman, Braeden Lemasters, Spike Silver, Paul Dillon, Mike Berchem, James Black.\n· Guion: James Duff, Mike Berchem.\n· Productora: Greer Shephard, Andrew J Sacks, Michael Weiss, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798885800.0,
+        "fin": 1798888800.0
+      },
+      {
+        "titulo": "The Closer T2 E2 · Cuidando de mamá",
+        "descripcion": "· Cuando uno de los jurados en el juicio de un mafioso aparece muerto, descubren que el caso puede afectar al proceso.\n· País: Estados Unidos\n· Dirección: Gloria Muzio.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Frances Sternhagen, Robert Gossett, G.W. Bailey, Holly Traister, Jasmine Dustin, Corey Reynolds, Nancy Renee, Joel McKinnon Miller, Lorna Scott, Homie Doroodian, Kim Myers.\n· Guion: Wendy West.\n· Productora: Sheelin Choksey, James Duff, Greer Shephard, Michael M. Robin, Michael Weiss, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798888800.0,
+        "fin": 1798892100.0
+      },
+      {
+        "titulo": "Lucifer T2 E8 · Directo al barrio de las puñaladas",
+        "descripcion": "· Después de descubrir que la espada de Azrael ha sido robada, Lucifer la relaciona con una serie de personas apuñaladas violentamente y le pide su ayuda a Ella para encontrar el arma y parar la carnicería.\n· País: Estados Unidos\n· Dirección: Nathan Hope.\n· Reparto: Tricia Helfer, Ryan Alosio, Lisa Chandler, Andrea Bogart, Devielle Johnson, Aimee García, Rachael Harris, Lauren German, Kevin Alejandro, Tom Ellis, Scarlett Estevez, D.B. Woodside, Lesley-Ann Brandt.\n· Guion: Mike Dringenberg, Sam Kieth, Neil Gaiman.\n· Productora: Joe Henderson, Len Wiseman, Vertigo Entertainment, Vertigo Inc, Jerry Bruckheimer, Preston Fischer, Jonathan Littman, Jerry Bruckheimer Television, Laurence Walsh, DC Entertainment, Aggressive Mediocrity.",
+        "inicio": 1798892100.0,
         "fin": 1798894800.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Lucifer T2 E9 · Destroza-hogares",
+        "descripcion": "· Con el Lux a punto de ser demolido, Lucifer hace lo que sea por proteger su hogar. Mientras, Charlotte tiene un plan para convencer a Lucifer de que abandone la Tierra y vuelva al cielo.\n· País: Estados Unidos\n· Dirección: Greg Beeman, Eagle Egilsson, Peter M. Lenkov.\n· Reparto: Seth Whittaker, Darcy Michael, David Patykewich, Chelsea Hobbs, Flex Alexander, Veena Sood, Nick Jandl, Sarah Alami, Danyella Angel, Victor Ayala, Demord Dann, Chau Long, Lauren German, Kevin Alejandro, Tom Ellis, Scarlett Estevez, D.B. Woodside, Lesley-Ann Brandt.\n· Guion: Mike Costa, Mike Dringenberg, Sam Kieth, Neil Gaiman.\n· Productora: Jerry Bruckheimer Television, Jonathan Littman, Preston Fischer, KristieAnne Reed, Ildy Modrovich, Jerry Bruckheimer, Warner Bros. Television, Vertigo Entertainment, Vertigo Inc, DC Entertainment, Aggressive Mediocrity.",
         "inicio": 1798894800.0,
+        "fin": 1798897500.0
+      },
+      {
+        "titulo": "Lucifer T2 E10 · Quid pro zorra",
+        "descripcion": "· Charlotte está decidida a forzar que Lucifer abandone la Tierra enemistándolo con Chloe. Amenadiel ahora es un soldado de Charlotte y esto hace que Maze se cuestione su lealtad.\n· País: Estados Unidos\n· Dirección: Nathan Hope, Eagle Egilsson, Peter M. Lenkov.\n· Reparto: Aimee García, Kai Bradbury, Rebecca De Mornay, Alex Fernández, Sharif Atkins, Karin Konoval.\n· Guion: Julia Fontana, Laurence Walsh, Ildy Modrovich.\n· Productora: Joe Henderson, Sheri Elwood, Jerry Bruckheimer Television, Preston Fischer, Len Wiseman, KristieAnne Reed.",
+        "inicio": 1798897500.0,
+        "fin": 1798900500.0
+      },
+      {
+        "titulo": "Lucifer T2 E11 · Azafata Interruptus",
+        "descripcion": "· Tras la interrupción de su \"momento\", Lucifer y Chloe investigan los asesinatos de dos antiguas amantes de Lucifer, llegando a descubrir una sorprendente conexión entre ambas.\n· País: Estados Unidos\n· Dirección: Peter M. Lenkov, Greg Beeman, Eagle Egilsson.\n· Reparto: Jason Lewis, Afsheen Olyaie, Kira Clavell, Celeste Ziegler, Heart Hayes, Wren Walker.\n· Guion: Sheri Elwood.\n· Productora: Jerry Bruckheimer, Len Wiseman, Laurence Walsh, Preston Fischer, Jonathan C Brody, Jonathan Littman.",
+        "inicio": 1798900500.0,
+        "fin": 1798903500.0
+      },
+      {
+        "titulo": "Lucifer T2 E12 · El manillar del amor",
+        "descripcion": "· Lucifer y Chloe investigan un envenenamiento cuyas víctimas no son el único objetivo. Charlotte quiere decirle a Lucifer que Chloe es obra de Dios.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Karen Gaviola, Peter M. Lenkov.\n· Reparto: Tricia Helfer, Cardi Wong, Mike Doyle, Ashton Moio, Shaun Alphonso, April Grace.\n· Guion: Alex Katsnelson.\n· Productora: Jerry Bruckheimer, Jonathan C Brody, Sheri Elwood, Preston Fischer, Len Wiseman, Jonathan Littman.",
+        "inicio": 1798903500.0,
+        "fin": 1798906500.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E12 · El hombre del saco",
+        "descripcion": "· Un nuevo tipo de heroína mortal llega a las calles. Nicky le dice a Danny lo que sabe de la nueva droga, incitando a Nicky para que rastree al distribuidor.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1798906500.0,
         "fin": 1798909200.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Blue Bloods (Familia de policías) T4 E13 · Asuntos pendientes",
+        "descripcion": "· Cuando Frank es pillado con la guardia baja por una madre que busca justicia para su hija asesinada, él reabre el caso.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
         "inicio": 1798909200.0,
+        "fin": 1798911900.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E14 · Reinas de Manhattan",
+        "descripcion": "· Una drag-queen famosa, Tiffany Lamp, que también apareció en un reality es encontrada asesinada en un parque, y Danny y Baez intentan averiguar quién cometió el crimen.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1798911900.0,
+        "fin": 1798914600.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E15 · Secretos a voces",
+        "descripcion": "· Una chica desaparece después de salir de la escuela, y Danny y Baez lo investigan. Danny recuerda haber trabajado en un caso parecido años antes que aún sigue sin resolver.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1798914600.0,
+        "fin": 1798917600.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E9 · Depravación estándar",
+        "descripcion": "· Al tratar un antiguo caso el equipo se encuentra con varios obstáculos incluyendo testigos que se niegan a declarar y un policía que intenta hacer demasiado. Mientras, Rollins se mete en problemas en el hospital.\n· País: Estados Unidos\n· Dirección: Helen Shaver, Martha Mitchell.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798917600.0,
+        "fin": 1798920600.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E10 · Suplantando a la profe",
+        "descripcion": "· Mientras intentan localizar a una profesora que presuntamente ha raptado a un chico de 15 años para un fin de semana romántico, el equipo descubre que el secuestro del chico puede ser parte de una trama mucho más siniestra.\n· País: Estados Unidos\n· Dirección: Michael Slovis.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798920600.0,
         "fin": 1798923600.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E11 · Incidente en la casa",
+        "descripcion": "· Benson termina atrapada en una situación de rehenes después de que su niñera le diga que algo sospechoso está pasando en casa de otra familia para la que también trabaja.\n· País: Estados Unidos\n· Dirección: Nick Gómez.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
         "inicio": 1798923600.0,
+        "fin": 1798926600.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E12 · Un malentendido",
+        "descripcion": "· Una acusación de violación en un instituto deriva en una complicada situación sin solución ni pruebas de lo que ha ocurrido, si es que realmente ha ocurrido algo.\n· País: Estados Unidos\n· Dirección: Mariska Hargitay.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798926600.0,
+        "fin": 1798929600.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E13 · Cuarenta y un testigos",
+        "descripcion": "· Una mujer es sexualmente asaltada por un grupo de adolescentes en la puerta de su casa.\n· País: Estados Unidos\n· Dirección: Michael Pressman.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1798929600.0,
+        "fin": 1798932600.0
+      },
+      {
+        "titulo": "Person of Interest T3 E22 · Una casa dividida",
+        "descripcion": "· La Máquina necesita la ayuda del equipo para detener una catástrofe.\n· País: Estados Unidos\n· Reparto: Jim Caviezel, Taraji P. Henson, Sarah Shahi, Michael Emerson, Amy Acker, Kevin Chapman.\n· Productora: Warner Bros. Television.",
+        "inicio": 1798932600.0,
+        "fin": 1798935300.0
+      },
+      {
+        "titulo": "Person of Interest T3 E23 · Deus Ex Machina",
+        "descripcion": "· El equipo se enfrenta a Decima y Vigilance en el final de temporada.\n· País: Estados Unidos\n· Reparto: Jim Caviezel, Taraji P. Henson, Sarah Shahi, Michael Emerson, Kevin Chapman, Taraji P Henderson.\n· Productora: Warner Bros. Television.",
+        "inicio": 1798935300.0,
         "fin": 1798938000.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Person of Interest T4 E1 · Panóptico",
+        "descripcion": "· El equipo empieza la temporada estrenando nuevas identidades para protegerse de Samaritano. La Máquina da por fin un número a Reese y Shaw, quienes, junto con Root, tratan de convencer a Finch de que es hora de volver a su verdadera misión.\n· País: Estados Unidos\n· Reparto: Jim Caviezel, Taraji P. Henson, Sarah Shahi, Michael Emerson, Amy Acker, Kevin Chapman.\n· Productora: Warner Bros Television Animation, Warner Bros. Television.",
         "inicio": 1798938000.0,
+        "fin": 1798940700.0
+      },
+      {
+        "titulo": "Sin rastro T4 E15 · El extraño",
+        "descripcion": "· Leah Robinson, la madre de un chico de 12 años que vive en las afueras de la ciudad y que frecuenta la iglesia, desaparece.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1798940700.0,
+        "fin": 1798943400.0
+      },
+      {
+        "titulo": "Sin rastro T4 E16 · Las pequeñas cosas",
+        "descripcion": "· Los miembros del equipo de Jack Malone tratan de encontrar a un niño de cinco años, Ethan Séller.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1798943400.0,
+        "fin": 1798946100.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T5 E12 · Hasta nunca",
+        "descripcion": "· Chloe y Rocher consiguen identificar al responsable de la desaparición en un hospital de cinco mujeres, a las que se daba por muertas.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Beaubourg Audiovisuel, Radio Télévision Belge Francophone (RTBF), Be Films.",
+        "inicio": 1798946100.0,
+        "fin": 1798948800.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T6 E1 · Sin perdón",
+        "descripcion": "· Después de pasar algunos meses en una institución psiquiátrica, Chloe encuentra a su regreso a la división de investigación aún en shock por la muerte de Fred.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
+        "inicio": 1798948800.0,
+        "fin": 1798951500.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T6 E2 · Visceral",
+        "descripcion": "· Rocher y la nueva teniente Emma investigan la muerte de una estudiante encontrada en el sótano de su instituto.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
+        "inicio": 1798951500.0,
         "fin": 1798952400.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Sin rastro T4 E17 · Introspección",
+        "descripcion": "· El equipo busca a Rachel, una columnista que sufre de agorafobia y que no ha abandonado su apartamento en los dos últimos años.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
         "inicio": 1798952400.0,
-        "fin": 1798966800.0
+        "fin": 1798955100.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798966800.0,
+        "titulo": "Sin rastro T4 E18 · Camino a casa",
+        "descripcion": "· Después de la búsqueda de un joven de 18 años, el equipo se da cuenta que quien ha desaparecido es un chico de 15 años.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1798955100.0,
+        "fin": 1798957800.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E15 · El sabueso",
+        "descripcion": "· El equipo une fuerzas con un investigador privado para resolver un nuevo caso en el que un exitoso diseñador de ropa es envenenado. Mientras tanto, Jane pide a Maura que enseñe a Ángela a manejar mejor sus finanzas.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798957800.0,
+        "fin": 1798960500.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E16 · A plena vista",
+        "descripcion": "· El cadáver de un hombre asesinado a golpes es encontrado a en una carretera. Para solucionar este misterioso caso, Jane colabora con otro detective con el objetivo de encontrar al culpable.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798960500.0,
+        "fin": 1798963200.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E17 · Únete a la lucha contra la delincuencia",
+        "descripcion": "· El equipo trabaja duramente para encontrar a un francotirador asesino en serie. Mientras tanto, Maura entabla relación con un testigo del crimen que sufre una alteración mental que le hace creer que es un lobo.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798963200.0,
+        "fin": 1798966200.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T5 E18 · Asuntos familiares",
+        "descripcion": "· Cuando una mujer descubre que su marido ha sido asesinado, la investigación revela que el hombre había estado llevando una doble vida.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798966200.0,
+        "fin": 1798969200.0
+      },
+      {
+        "titulo": "Rizzoli & Isles T6 E1 · El Andén",
+        "descripcion": "· En el primer episodio de la sexta temporada, el equipo deberá limpiar el nombre de uno de los detectives al que se le acusa de haber disparado a un hombre desarmado en un andén de metro. La investigación ayudará a encontrar al verdadero culpable.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Sasha Alexander.\n· Productora: Ostar Productions.",
+        "inicio": 1798969200.0,
+        "fin": 1798972200.0
+      },
+      {
+        "titulo": "The Closer T2 E3 · Cuesta abajo",
+        "descripcion": "· Mientras Brenda investiga los asesinatos de tres universitarios, descubre que nada es lo que parece.\n· País: Estados Unidos\n· Dirección: Elodie Keene.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, James Thomas Lee Knight, Corey Reynolds, Andrew William Mariano Jr, Aaron Frazier, Kendre Berry, Kathleen Lancaster, Lovensky Jean-Baptiste, John Lafayette.\n· Guion: John Coveny, Hunt Baldwin.\n· Productora: Michael M. Robin, Greer Shephard, Sheelin Choksey, James Duff, Michael Weiss, Andrew J Sacks, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798972200.0,
+        "fin": 1798975200.0
+      },
+      {
+        "titulo": "The Closer T2 E4 · Regusto",
+        "descripcion": "· Brenda y el PHD investigan un caso cuando una mujer aparece asesinada en la trastienda de un restaurante de Los Ángeles.\n· País: Estados Unidos\n· Dirección: Arvin Brown.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Paolo Seganti, Robert Gossett, G.W. Bailey, Julie Wagner, Kate Fuglei, Corey Reynolds, Paul Duke, Phillip P Keene, François Giroday, James Avery, John Billingsley, Douglas Sills.\n· Guion: Steven Kane.\n· Productora: Michael M. Robin, James Duff, Andrew J Sacks, Michael Weiss, Greer Shephard, Sheelin Choksey, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
+        "inicio": 1798975200.0,
+        "fin": 1798978500.0
+      },
+      {
+        "titulo": "Lucifer T2 E13 · Un buen día para morir",
+        "descripcion": "· Chloe está envenenada, al borde de la muerte, y Lucifer traza un plan para poder conseguir el antídoto, aunque para ello tenga que morir.\n· País: Estados Unidos\n· Dirección: Peter M. Lenkov, Alrick Riley, Eagle Egilsson, Michael E. Satrazemis.\n· Reparto: Tim DeKay, Henry Barrial, Kim Green, Ian Verdun, Michael Imperioli, Peter Brown.\n· Guion: Chris Rafferty, Joe Henderson.\n· Productora: Jerry Bruckheimer, Len Wiseman, Sheri Elwood, Preston Fischer, Laurence Walsh, Jonathan Littman.",
+        "inicio": 1798978500.0,
         "fin": 1798981200.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Lucifer T2 E14 · Candy Morningstar",
+        "descripcion": "· Lucifer regresa después de estar un tiempo desaparecido y presenta al equipo a una misteriosa mujer recién llegada a su vida: Candy.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Claudia Yarmy, Peter M. Lenkov.\n· Reparto: Jonathan Togo, Lindsey Gort, Kwasi Thomas, Christina Chang, Aaron Paul Stewart, Bethany Brown.\n· Guion: Jenn Kao.\n· Productora: Jonathan C Brody, Bonnie Benwick, Jerry Bruckheimer, Len Wiseman, Warner Bros. Television, Jerry Bruckheimer Television.",
         "inicio": 1798981200.0,
+        "fin": 1798983900.0
+      },
+      {
+        "titulo": "Lucifer T2 E15 · Microbio mentiroso",
+        "descripcion": "· Para volver a casa, Lucifer debe encender la espada llameante mediante el control de sus emociones, algo que no ha hecho nunca. Y resulta que Chloe también tiene sus propias emociones.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Brad Tanenbaum, Peter M. Lenkov.\n· Reparto: Cynthia Mendez, Marco Soriano, Jim Eliason, Ryan Bittle, Kwesi Ameyaw, Emily Holmes.\n· Guion: Julia Fontana, Mike Costa.\n· Productora: Jerry Bruckheimer Television, Jonathan Littman, Vertigo Entertainment, Jonathan C Brody, Bonnie Benwick, Jerry Bruckheimer.",
+        "inicio": 1798983900.0,
+        "fin": 1798986900.0
+      },
+      {
+        "titulo": "Lucifer T2 E16 · Dios Johnson",
+        "descripcion": "· En un macabro asesinato en un manicomio, el principal sospechoso se hace llamar Dios.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Sherwin Shilati, Peter M. Lenkov.\n· Reparto: John Stewart, Timothy Omundson, Alimi Ballard, Jim Eliason, Laura Coover, Sharmaine Yeoh.\n· Guion: Jason Ning.\n· Productora: Jerry Bruckheimer Television, Jonathan Littman, Jonathan C Brody, Vertigo Entertainment, Vertigo Inc, Len Wiseman.",
+        "inicio": 1798986900.0,
+        "fin": 1798989900.0
+      },
+      {
+        "titulo": "Lucifer T2 E17 · Compasión por la diosa",
+        "descripcion": "· Cuando el hombre que tiene el último trozo de la espada llameante muere asesinado, la pieza desaparece. Maze convence a Lucifer de que le ayude a salvar la carrera de la doctora Linda y se enfrenta con él respecto a sus secretos.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Louis Shaw Milito, Peter M. Lenkov.\n· Reparto: Myrasol Martinez, Carolina Gómez, Jorden Birch, Clayton Cannon, Sahar Golestani, Tanroj Singh, James Rha, Kade Wise, Tricia Helfer, Jon Sklaroff, Lauren German, Kevin Alejandro, Tom Ellis, Scarlett Estevez, D.B. Woodside, Lesley-Ann Brandt.\n· Guion: Jon Henderson, Joe Henderson.\n· Productora: Jerry Bruckheimer, Len Wiseman, Laurence Walsh, KristieAnne Reed, DC Entertainment, Aggressive Mediocrity.",
+        "inicio": 1798989900.0,
+        "fin": 1798992900.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E16 · Sal en la herida",
+        "descripcion": "· Una mujer amenaza con suicidarse tras matar al hombre que provocó el accidente de tráfico en el que fallecieron sus padres. Danny debe encontrarla antes de que sea demasiado tarde. Mientras, Frank y su nieto Sean van de excursión.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1798992900.0,
         "fin": 1798995600.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Blue Bloods (Familia de policías) T4 E17 · El juego del noqueo",
+        "descripcion": "· Una madre embarazada cae víctima de un juego y es golpeada en la cabeza por un adolescente. Danny y Baez investiga el caso.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
         "inicio": 1798995600.0,
+        "fin": 1798998300.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E18 · Reparando daños",
+        "descripcion": "· Danny y Baez investigan la muerte de una mujer cuyo cuerpo fue abandonado después de morir por una dosis letal de lidocaína.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1798998300.0,
+        "fin": 1799001000.0
+      },
+      {
+        "titulo": "Blue Bloods (Familia de policías) T4 E19 · Pactos secretos",
+        "descripcion": "· Danny y Baez investigan el asesinato de un respetado profesor universitario que estaba involucrado en un programa de becas cuestionable.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
+        "inicio": 1799001000.0,
+        "fin": 1799004000.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E14 · Persecución a nivel nacional",
+        "descripcion": "· Dos asesinos que la oficial de Chicago Erin Lindsey conoce, Greg Yates y el Dr. Carl Rudnick, se escapan de la cárcel provocando que se produzca una enorme búsqueda.\n· País: Estados Unidos\n· Dirección: Alex Chapple.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1799004000.0,
+        "fin": 1799007000.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E15 · Daños colaterales",
+        "descripcion": "· Un exboxeador acepta la oferta de detener a un grupo de distribuidores de pornografía infantil, pero la Unidad de Víctimas Especiales se sorprende al enterarse de que entre sus miembros se encuentra un comisario de la policía.\n· País: Estados Unidos\n· Dirección: Rosemary Rodriguez.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1799007000.0,
         "fin": 1799010000.0
       },
       {
-        "titulo": "Veo7",
-        "descripcion": "· Programa por determinar...",
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E16 · Víctimas fascinadas por la fama",
+        "descripcion": "· Barba se ve obligada a retirar los cargos contra un famoso actor de una violación debido a falta de pruebas y Rollins tiene que tomar cartas en el asunto.\n· País: Estados Unidos\n· Dirección: Michael Pressman.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
         "inicio": 1799010000.0,
+        "fin": 1799013000.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E17 · Conexión Manhattan",
+        "descripcion": "· La Unidad de Víctimas Especiales investiga a un par de policías.\n· País: Estados Unidos\n· Dirección: Alex Chapple.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1799013000.0,
+        "fin": 1799016000.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E18 · La alianza más impía",
+        "descripcion": "· Benson se retira de su puesto en la Unidad de Víctimas Especiales.\n· País: Estados Unidos\n· Dirección: Jean de Segonzac.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1799016000.0,
+        "fin": 1799019000.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E4 · Suspenso institucional",
+        "descripcion": "· La Unidad de Víctimas Especiales investiga los servicios sociales.\n· País: Estados Unidos\n· Dirección: Martha Mitchell.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1799019000.0,
+        "fin": 1799021700.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E5 · Colaboración ciudadana",
+        "descripcion": "· Unos policías matan a un afroamericano inocente y sin armas.\n· País: Estados Unidos\n· Dirección: Jean de Segonzac.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1799021700.0,
         "fin": 1799024400.0
+      },
+      {
+        "titulo": "Ley y orden: unidad de víctimas especiales T17 E6 · Instintos maternales",
+        "descripcion": "· La hermana de Rollins se convierte en la figura clave de un complejo caso.\n· País: Estados Unidos\n· Dirección: Michael Pressman.\n· Reparto: Mariska Hargitay, Ice-T, Peter Scanavino, Dann Florek, Raúl Esparza, Richard Belzer, Kelli Giddish, Tamara Tunie, B.D. Wong, Christopher Meloni.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
+        "inicio": 1799024400.0,
+        "fin": 1799027100.0
+      },
+      {
+        "titulo": "Sin rastro T4 E17 · Introspección",
+        "descripcion": "· El equipo busca a Rachel, una columnista que sufre de agorafobia y que no ha abandonado su apartamento en los dos últimos años.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1799027100.0,
+        "fin": 1799029800.0
+      },
+      {
+        "titulo": "Sin rastro T4 E18 · Camino a casa",
+        "descripcion": "· Después de la búsqueda de un joven de 18 años, el equipo se da cuenta que quien ha desaparecido es un chico de 15 años.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
+        "inicio": 1799029800.0,
+        "fin": 1799032500.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T6 E3 · Maestra",
+        "descripcion": "· Chloe sigue relegada al departamento de archivo, pero Rocher la llama para que se haga cargo de la investigación de la desaparición de Arthur, un niño de ocho años.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
+        "inicio": 1799032500.0,
+        "fin": 1799035200.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T6 E4 · La caza",
+        "descripcion": "· El cadáver de un joven aparece cerca de un cuartel militar; aparentemente su muerte se ha debido a los flechazos que alguien le ha disparado.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
+        "inicio": 1799035200.0,
+        "fin": 1799037900.0
       }
     ]
   }
