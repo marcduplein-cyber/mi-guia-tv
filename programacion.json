@@ -1,5 +1,5 @@
 {
-  "actualizado": 1798569189.511429,
+  "actualizado": 1798590466.360492,
   "canales": {
     "21 · La 1": [
       {
@@ -3072,179 +3072,191 @@
         "titulo": "Xarxa Natura",
         "descripcion": "· En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.",
         "inicio": 1798606133.0,
-        "fin": 1798607400.0
+        "fin": 1798606800.0
+      },
+      {
+        "titulo": "Videoclips - Àlex Pérez - Pluja",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798606800.0,
+        "fin": 1798607024.0
+      },
+      {
+        "titulo": "Videoclips - Dem feat. Sílvia Tomàs - Cap destí",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798607024.0,
+        "fin": 1798607267.0
+      },
+      {
+        "titulo": "Videoclips - Porto Bello & Nerea Rodríguez - Som de foc",
+        "descripcion": "· Sense detalls...",
+        "inicio": 1798607267.0,
+        "fin": 1798607329.0
       },
       {
         "titulo": "Quèquicom - Fem memòria",
         "descripcion": "· Ramon Campayo, campió mundial de memorització ràpida, ensenya els seus trucs per no oblidar mai més ni números ni noms. Diu que qualsevol pot millorar molt la seva memòria entrenant tres hores a la setmana.",
-        "inicio": 1798607400.0,
-        "fin": 1798609208.0
+        "inicio": 1798607329.0,
+        "fin": 1798609138.0
       },
       {
         "titulo": "Quèquicom - QQC i ... La visió",
         "descripcion": "· La visió és un capítol dedicat a l'anatomia i la funcionalitat de l'ull humà.",
-        "inicio": 1798609208.0,
-        "fin": 1798610731.0
+        "inicio": 1798609138.0,
+        "fin": 1798610662.0
       },
       {
         "titulo": "Quèquicom - Detectius de les paraules",
         "descripcion": "· \"Detectius de les paraules\" La lletra que fem és personal i difícil d'imitar. Els pèrits cal·lígrafs són capaços d'autentificar-la. Encara que no escriguem a mà, es poden seguir les pistes dels nostres textos gràcies a la seva estructura lingüística. Parlem i escrivim d'una manera singular. Per això les falsificacions i els plagis es poden descobrir. En els textos antics, copiats repetides vegades, s'hi han fet moltes modificacions al llarg dels segles. L'edició crítica permet reconstruir què van escriure originalment autors com Ramon Llull. Hi intervindran la pèrita en cal·ligrafia Pilar Guerra, les lingüistes M. Teresa Turell i Núria Gavaldà, del Laboratori de Lingüística Forense de la UPF, i el filòleg de la UB Albert Soler.",
-        "inicio": 1798610731.0,
-        "fin": 1798612200.0
+        "inicio": 1798610662.0,
+        "fin": 1798612121.0
       },
       {
         "titulo": "El Foraster - Espinelves",
         "descripcion": "· Aquesta setmana el Foraster visita Espinelves (202 habitants), a Osona, el poble que cada any dóna el tret de sortida a les festes de Nadal amb la fira de l'avet. Com diuen aquí, el Nadal comença a Espinelves. Més de setanta mil persones recorreran els tres carrers engalanats del poble a la recerca del seu avet, però abans que arribi tota la gentada, el Foraster compartirà amb tots els veïns d'Espinelves els dies previs a la setmana més important de l'any. Descobrirà que els avets van bé per als refredats i, fins i tot, aprendrà a arrencar-los amb les mans, però sobretot coneixerà una persona única, segurament el capellà més singular de Catalunya: un mossèn que fa misses cronometrades i que s'escalfa amb fustes que no provenen precisament del bosc. Un capellà únic per a una fira única.",
-        "inicio": 1798612200.0,
-        "fin": 1798614960.0
+        "inicio": 1798612121.0,
+        "fin": 1798614943.0
       },
       {
         "titulo": "Caçadors de bolets - Mamis Hoquei",
         "descripcion": "· Aquesta setmana anem al parc natural de Sant Llorenç del Munt, al Vallès Occidental, acompanyant unes mares jugadores d'hoquei. Són cinc representants de l'equip Matadepera 88, amb diferents nivells de cultura boletaire. Unes en saben molt (i ho demostren) i les altres n'estan aprenent. Al final, però, totes acaben amb uns cistells espectaculars, plens d'ous de reig, carlets, llenegues i rovellons.",
-        "inicio": 1798614960.0,
-        "fin": 1798616535.0
+        "inicio": 1798614943.0,
+        "fin": 1798616519.0
       },
       {
         "titulo": "Caçadors de bolets - Joves escoltes",
         "descripcion": "· En aquest capítol anirem fins al Berguedà amb dos grups de joves escoltes que competiran per veure qui troba més bolets. De bolets en trobaran bastants, però d'escombraries pel bosc, també.",
-        "inicio": 1798616535.0,
-        "fin": 1798618022.0
+        "inicio": 1798616519.0,
+        "fin": 1798618006.0
       },
       {
         "titulo": "Caçadors de bolets - Enòlegs",
         "descripcion": "· Aquesta setmana coneixerem un grup d'enòlegs del Priorat que, a més de ser especialistes en vins, també en saben molt de bolets. Surten amb dos objectius molt clars: primer, trobar un dels bolets més cobejats de Catalunya, la llenega. I segon, collir un bolet poc conegut però molt apreciat pels experts, la gírgola de bruc.",
-        "inicio": 1798618022.0,
-        "fin": 1798619586.0
+        "inicio": 1798618006.0,
+        "fin": 1798619570.0
       },
       {
         "titulo": "Caçadors de bolets - Cardiólegs",
         "descripcion": "· En aquest capítol acompanyarem un grup de cardiòlegs de l'Hospital del Mar de Barcelona, que aniran fins al Lluçanès amb un objectiu clar: trobar llenegues. El temps no els acompanyarà gaire, però trobaran uns boletaires que coneixen bé la zona.",
-        "inicio": 1798619586.0,
+        "inicio": 1798619570.0,
         "fin": 1798621140.0
       },
       {
         "titulo": "This Is Art - Alegria",
         "descripcion": "· En aquesta nova entrega de \"This is Art\" tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, \"This is Art\" vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.",
         "inicio": 1798621140.0,
-        "fin": 1798624140.0
+        "fin": 1798624167.0
       },
       {
         "titulo": "Òpera en texans - Fidelio",
         "descripcion": "· Us hem de confessar que tots els membres de l'equip tenim una predilecció especial per Beethoven, un idealista, un geni amb mal geni, un creador abocat a la sordesa. Potser per això hem intentat fer un homenatge al primer romàntic de la història. Només va escriure una òpera, \"Fidelio.",
-        "inicio": 1798624140.0,
-        "fin": 1798625940.0
+        "inicio": 1798624167.0,
+        "fin": 1798625957.0
       },
       {
         "titulo": "QuèQui - Els camins de l'evolució",
         "descripcion": "· L'evolució no és completament aleatòria i sovint troba solucions semblants per als mateixos problemes. La intel·ligència és inevitable?",
-        "inicio": 1798625940.0,
-        "fin": 1798628100.0
+        "inicio": 1798625957.0,
+        "fin": 1798628111.0
       },
       {
         "titulo": "Quan arribin els marcians - La fúria del mar i Rodrigo Cortés · Un espai setmanal on reflexionar i fer-se preguntes per tal d'entendre i explicar la condició humana a través de la cultura",
         "descripcion": "· El programa explora com el mar pot ser un aliat o un enemic per als humans, enfrontant-los a una força de la natura sempre incontrolable. El cineasta i escriptor Rodrigo Cortés és el passatger abduït en aquest nou capítol marcià.",
-        "inicio": 1798628100.0,
-        "fin": 1798629720.0
+        "inicio": 1798628111.0,
+        "fin": 1798629769.0
       },
       {
         "titulo": "Il·luminats - Okupem el MNAC amb la pintora Paula Bonet · Un programa cultural de llibertat creativa que convida l'espectador a un viatge singular",
         "descripcion": "· Paula Bonet okupa el MNAC per reflexionar sobre la dona i la creació.",
-        "inicio": 1798629720.0,
-        "fin": 1798632000.0
+        "inicio": 1798629769.0,
+        "fin": 1798632069.0
       },
       {
         "titulo": "Animals arquitectes - Benedetta Tagliabue",
         "descripcion": "· Carismàtica i coneguda arreu del món. La nostra arquitecta estrella de confiança.",
-        "inicio": 1798632000.0,
-        "fin": 1798633725.0
+        "inicio": 1798632069.0,
+        "fin": 1798633795.0
       },
       {
         "titulo": "Animals arquitectes - Josep Bunyesc",
         "descripcion": "· El lleidatà Josep Bunyesc és un arquitecte de natura i muntanya, el Kilian Jornet de l'arquitectura. Construeix els edificis més alts de Catalunya, a més de 2.000 m, i és l'ideòleg de les cases positives, construccions sostenibles que generen més energia que la que consumeixen. La seva arquitectura incorpora materials locals com la fusta, la palla o la pedra, i es caracteritza per un gran respecte per l'entorn.",
-        "inicio": 1798633725.0,
-        "fin": 1798641000.0
+        "inicio": 1798633795.0,
+        "fin": 1798641108.0
       },
       {
         "titulo": "La Renaixença - El clau · Trobar objectes antics que amaguen grans històries personals",
         "descripcion": "· Segurament és més fàcil saber quants claus has clavat bé que no pas els que han quedat torts (el 90%, i ho sabeu). També és d'aquells objectes que són importants en moments històrics: van ser els encarregats de clavar (mai millor dit) Jesús a la Creu. Ens visita l'Abraham Orriols, un periodista que tots hem adoptat com si fos el nostre cosí, nebot, fill o net. També hem parlat amb ell de la part més fosca del seu currículum. Sortim amb la Kiara fins al primer viatge espacial protagonitzat per una gata astronauta, el juny del 1963.",
-        "inicio": 1798641000.0,
-        "fin": 1798644600.0
+        "inicio": 1798641108.0,
+        "fin": 1798644736.0
       },
       {
         "titulo": "Quèquicom - QQC i... El control del pes",
         "descripcion": "· Quina és la fórmula per mantenir un pes correcte i saludable? Al QQCi... coneixerem quins són els aliments i les pautes indispensables per seguir una bona dieta i controlar el pes, i confeccionarem una cistella de la compra ideal.",
-        "inicio": 1798644600.0,
-        "fin": 1798646315.0
+        "inicio": 1798644736.0,
+        "fin": 1798646452.0
       },
       {
         "titulo": "Quèquicom - \"Els misteris del sonso\"",
         "descripcion": "· Que el sonso sigui un peix menut vol dir que és un aleví? El sonso es menja fregit a la Mediterrània des de fa segles. Però ha estat a punt de desaparèixer del nostre menú perquè a Brussel.les es pensaven que era un peix petit i, per tant, il.legat.Espantats, els pescadors van buscar els científics del CSIC per demostrar que el que ells capturen són peixos de talla petita, però madurs. Es crea un comitè de cogestió per fer més sostenible aquesta pesca tradicional.El resultat és un èxit sense precedents en què tots hi surten guanyant. Tot i així, la vida del sonso és encara un misteri. QQC grava per 1a. vegada amb una càmera submarina el moment de les captures. Els investigadors veuen per primer cop com es comporten quan es veuen amenaçats per la xarxa. I després d'aquesta experiència única, desvelem el que fins ara era un enigma: què menja el sonso?",
-        "inicio": 1798646315.0,
-        "fin": 1798648099.0
+        "inicio": 1798646452.0,
+        "fin": 1798648236.0
       },
       {
         "titulo": "Quèquicom - Fer un bon paper",
         "descripcion": "· Què és més important en el paper vàter: la quantitat, la suavitat o l'elasticitat? Els paquets indiquen el nombre de serveis, però com es calcula la llargada d'un rotllo de paper? I com es fa? la fàbrica de paper tissú Gomà-Camps a la Riba, fabriquen 13 milions de rotllos al mes. Ara un equip d'investigadors de la UPC ha creat un esprai que fa impermeable el paper normal sense que deixi de ser apte per a l'escritura, fet que encara li obre noves possibilitats. I a la UAB, estan produint un paper bacterià amb múltiples aplicacions, per exemple, en el camp de biomedicina. Quí diu que el paper no té futur?",
-        "inicio": 1798648099.0,
-        "fin": 1798650120.0
+        "inicio": 1798648236.0,
+        "fin": 1798650197.0
       },
       {
         "titulo": "Tot torna - 1985",
         "descripcion": "· Sinopsi global Tot torna.",
-        "inicio": 1798650120.0,
-        "fin": 1798651835.0
+        "inicio": 1798650197.0,
+        "fin": 1798651913.0
       },
       {
         "titulo": "Tot torna - 1999",
         "descripcion": "· Repassem el 1999, l'any que el planeta entra en psicosi per l'arribada del canvi de mil·lenni mentre Catalunya queda inundada d'aigua i de Furbys. A més, Van Gaal perd els nervis i dues creacions catalanes ho revolucionen tot: el \"come kaca\" i \"Plats bruts\".",
-        "inicio": 1798651835.0,
-        "fin": 1798653615.0
+        "inicio": 1798651913.0,
+        "fin": 1798653693.0
       },
       {
         "titulo": "Tot torna - 2004",
         "descripcion": "· Repassem el 2004, l'any que Joan Clos balla al ritme de Carlinhos Brown per l'arribada del Fòrum de les Cultures. Carod-Rovira negocia amb ETA, Zapatero guanya les eleccions després de l'11M i Leo Messi debuta coincidint amb la retirada de Maradona (el de la Rambla).",
-        "inicio": 1798653615.0,
-        "fin": 1798655400.0
+        "inicio": 1798653693.0,
+        "fin": 1798655438.0
       },
       {
         "titulo": "Tot torna - 2001",
         "descripcion": "· Repassem el 2001, l'any que s'introdueix l'euro a Espanya i un braç al recte d'un burro català mentre als ebrencs els trasbalsa el transvasament. S'acaba la mili, arriba el K3 i un conill addicte a les neules es converteix en estrella nacional.",
-        "inicio": 1798655400.0,
-        "fin": 1798657192.0
+        "inicio": 1798655438.0,
+        "fin": 1798657230.0
       },
       {
         "titulo": "Tot torna - 1994",
         "descripcion": "· Repassem el 1994, l'any que alliberen la farmacèutica d'Olot del segrest i l'orca Ulisses del zoo de Barcelona. Es cala foc al Liceu, la Penya guanya l'Eurolliga i un veí de Vilassar de Mar estableix un rècord cuinant truites de patates durant 24 hores seguides.",
-        "inicio": 1798657192.0,
-        "fin": 1798659034.0
+        "inicio": 1798657230.0,
+        "fin": 1798659073.0
       },
       {
         "titulo": "Tot torna - 2006",
         "descripcion": "· Repassem el 2006, l'any que els catalans han de decidir què voten al referèndum de l'Estatut i quin politò es posen al mòbil. El papa de Roma viatja a València, els papers de Salamanca, a Catalunya, i el Barça, a París per aixecar la segona Champions.",
-        "inicio": 1798659034.0,
-        "fin": 1798660800.0
+        "inicio": 1798659073.0,
+        "fin": 1798660882.0
       },
       {
         "titulo": "Jet lag - Rivals",
         "descripcion": "· La Sílvia necessita parella per un concurs de balls de saló i tria l'Andreu. Amb l'ajuda de la Diana intentaran convertir-lo en un Fred Astaire. La Carla i l'Esther decideixen presentar-se a Miss Fly. Qui guanyarà? La Mariona i el Mario no es posen d'acord de com s'han de repartir les propines del bar...",
-        "inicio": 1798660800.0,
-        "fin": 1798662686.0
+        "inicio": 1798660882.0,
+        "fin": 1798662854.0
       },
       {
         "titulo": "Jet lag - L'estrella",
         "descripcion": "· La Mariona decideix provar sort com a periodista sensacionalista de TV local, manipula imatges del seu entorn i crea una crisi entre les amigues. L'Andreu té un sopar de feina amb uns japonesos amb possibilitats d'aconseguir un ascens laboral, i l'Esther farà tots els possibles perquè l'aconsegueixi. La Ramona arriba amb una rascadeta de la guarderia i la Sílvia vol descobrir \"l'agressor.",
-        "inicio": 1798662686.0,
-        "fin": 1798692600.0
+        "inicio": 1798662854.0,
+        "fin": 1798693680.0
       },
       {
         "titulo": "La Renaixença - La cremallera",
         "descripcion": "· La cremallera, tu, invent de doble fil. Molt bon invent quan funciona, però quan s'encalla i s'obre per sota, és la cosa més terrible del món. Sou de botons o de cremallera? Avui ens visita en Natxo Tarrés, llegenda viva de l'escena música catalana, amb unes cançons que han passat de generació en generació. Per rematar-ho, passagem un gos d'adopció per l'enterrament del papa Pius XII, un pontífex que va explotar dins del taüt!",
-        "inicio": 1798692600.0,
-        "fin": 1798693680.0
-      },
-      {
-        "titulo": "Les Feres - El Petit de Cal Eril",
-        "descripcion": "· Des d'aquell llunyà \"Per què es grillen les patates?",
         "inicio": 1798693680.0,
         "fin": 1798694760.0
       },
@@ -17699,163 +17711,277 @@
       {
         "titulo": "Normandía al desnudo",
         "descripcion": "· Los habitantes de un pequeño pueblo de Normandía que vive de la ganadería, se han visto profundamente afectados por la crisis que vive el sector. Su alcalde, Georges Balbuzard, busca una forma de protestar para que el pueblo sea escuchado.\n· País: Francia e Italia\n· Dirección: Philippe Le Guay, Ficarra.\n· Reparto: François Cluzet, Toby Jones, François-Xavier Demaison, Brigitte Chamarande, Arthur Dupont, Michel Roullé.\n· Guion: Philippe Le Guay, Olivier Dazat, Victoria Bedos.\n· Música: Bruno Coulais.\n· Producción: Anne-Dominique Toussaint.\n· Productora: Les Films des Tournelles, Anne-Dominique Toussaint, Jérôme Rebilly, Jean-Michel Rebilly, Acajou Productions, France Télévisions.",
-        "inicio": 1798523040.0,
-        "fin": 1798529820.0
+        "inicio": 1798523520.0,
+        "fin": 1798529580.0
       },
       {
         "titulo": "Cuéntame cómo pasó T1 E12 · Un día es un día",
         "descripcion": "· En el barrio reina la alegría, pues son muchos los que llevan participaciones para el quinto premio de la Lotería de Navidad.\n· País: España\n· Dirección: Tito Fernández.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Toni Leblanc, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
-        "inicio": 1798529820.0,
-        "fin": 1798534020.0
+        "inicio": 1798529580.0,
+        "fin": 1798533840.0
       },
       {
         "titulo": "Cuéntame cómo pasó T1 E13 · Una Nochebuena con... Esperanza",
         "descripcion": "· El hermano de Antonio, Miguel, regresa para anunciar que pretende divorciarse de su esposa francesa.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
-        "inicio": 1798534020.0,
-        "fin": 1798538760.0
+        "inicio": 1798533840.0,
+        "fin": 1798538580.0
       },
       {
         "titulo": "Colombo T4 E4 · El crucero",
         "descripcion": "· Un alto ejecutivo de la industria automotriz es sospechoso de asesinar a un cantante durante un crucero.\n· País: Estados Unidos\n· Dirección: Ben Gazzara.\n· Reparto: Peter Falk, Bernard Fox, Curtis Credel, Peter Maloney, Susan Damante, Poupée Bocar, Patrick Macnee, Robert Douglas, Dean Stockwell, Robert Vaughn, Mike Lally, Jane Greer.\n· Guion: William Driskill.\n· Productora: Universal Television, Everett Chambers, Roland Kibbee, Edward K Dodds, Dean Hargrove, NBC Universal Television.",
-        "inicio": 1798538760.0,
-        "fin": 1798545180.0
+        "inicio": 1798538580.0,
+        "fin": 1798545120.0
       },
       {
         "titulo": "Colombo T4 E5 · Repetición",
         "descripcion": "· Un magnate de la industria electrónica usa un sistema de videovigilancia como coartada para un asesinato.\n· País: Estados Unidos\n· Dirección: Bernard L. Kowalski.\n· Reparto: Peter Falk, Patricia Barry, Joe Ohar, Arthur Tovey, Steven Marlo, Trisha Noble, Herbert Jefferson jr, Martha Scott, Robert Brown, Bart Burns, Oskar Werner, Mike Lally, Gena Rowlands.\n· Guion: Booker Bradshaw, David P. Lewis.\n· Productora: Everett Chambers, Roland Kibbee, Edward K Dodds, Dean Hargrove, Universal TV, NBC Universal Television.",
-        "inicio": 1798545180.0,
-        "fin": 1798549800.0
+        "inicio": 1798545120.0,
+        "fin": 1798549740.0
       },
       {
         "titulo": "Colombo T5 E3 · Crisis de identidad",
         "descripcion": "· Un asesor de publicidad con identidades secretas incrimina a su ex compañero por un asesinato.\n· País: Estados Unidos\n· Dirección: Patrick McGoohan.\n· Reparto: Peter Falk, Ben Frommer, Angela May, Betty McGuire, Kelly Flynn, Alicia Chambers.\n· Guion: William Driskill.\n· Productora: Universal TV, Everett Chambers, Universal Television, NBC Universal Television.",
-        "inicio": 1798549800.0,
+        "inicio": 1798549740.0,
         "fin": 1798556700.0
       },
       {
         "titulo": "El libro negro",
         "descripcion": "· Tras la ejecución de su familia a manos de los nazis, una joven judía se une a la resistencia que lucha contra la ocupación en Holanda. Su misión será infiltrarse en el cuartel general nazi, seduciendo a un alto oficial alemán para obtener información.\n· País: Alemania, Bélgica, Países Bajos y Reino Unido\n· Dirección: Paul Verhoeven.\n· Reparto: Carice van Houten, Sebastian Koch, Thom Hoffman, Pieter Tiddens, Halina Reijn, Bert Luppes.\n· Guion: Paul Verhoeven, Gerard Soeteman.\n· Música: Anne Dudley.\n· Producción: Teun Hilte, Jeroen Beker, San Fu Maltha.\n· Productora: Graham Begg, Teun Hilte, San Fu Maltha, Jens Meurer, Jos van der Linden, Frans van Gestel.",
         "inicio": 1798556700.0,
-        "fin": 1798565820.0
+        "fin": 1798566060.0
       },
       {
         "titulo": "La noche es nuestra",
         "descripcion": "· A finales de la década de 1980, Nueva York está tomada por bandas de narcotraficantes y la tasa de criminalidad es la más alta de la historia. Bobby Green, hijo y hermano de policías, regenta un club en Brooklyn al que acuden miembros de la mafia rusa.\n· País: Estados Unidos\n· Dirección: James Gray.\n· Reparto: Joaquin Phoenix, Eva Mendes, Mark Wahlberg, Mike Massimino, Robert Duvall, Al Linea.\n· Guion: James Gray.\n· Música: Wojciech Kilar.\n· Producción: Marc Butan, Joaquin Phoenix, Mark Wahlberg, Nick Wechsler.\n· Productora: Columbia Pictures, 2929 Productions, Todd Wagner, Couper Samuelson, Kevin Flatow, Mark Cuban.",
-        "inicio": 1798565820.0,
-        "fin": 1798572840.0
+        "inicio": 1798566060.0,
+        "fin": 1798573140.0
       },
       {
         "titulo": "S.W.A.T.: Los hombres de Harrelson",
         "descripcion": "· Un nuevo equipo de élite S.W.A.T. se pone en marcha al mando del comandante Harrelson para escoltar hasta la prisión a un peligroso capo.\n· País: Estados Unidos\n· Dirección: Clark Johnson, Benny Boom.\n· Reparto: Colin Farrell, Samuel L. Jackson, Ricky Wayne, Micah Hauptman, Michelle Rodriguez, Michael Baker.\n· Guion: Donald P. Bellisario, Aaron Rahsaan Thomas, Ben Hernandez Bray, David Ayer, David McKenna, Randy Walker.\n· Música: Elliot Goldenthal.\n· Producción: Neal H. Moritz, Dan Halsted, Chris Lee.\n· Productora: Columbia Pictures, Chris Morgan, RCR Partners, Neal H. Moritz, Chris Lee Productions, Camelot Pictures.",
-        "inicio": 1798572840.0,
-        "fin": 1798578000.0
+        "inicio": 1798573140.0,
+        "fin": 1798578540.0
       },
       {
         "titulo": "El arcángel",
         "descripcion": "· Cuando Ryder, un misterioso forastero, aparece de repente en un pequeño pueblo, la vida de sus habitantes, que viven sometidos al yugo del cacique local, cambia para siempre.\n· País: Estados Unidos\n· Dirección: Dolph Lundgren.\n· Reparto: Chip Wright, Albert S. Old Crow, Mathew Greer, David Alcoze, Reece Rios, Sonny Franks, Jeff Krebs, Angela McCulley, Christine Diamond, Dolph Lundgren, Matthew Tompkins, John Cann, Chelsea Ricketts, John D Montoya, Kateri Walker.\n· Guion: Dolph Lundgren, Frank Valdez.\n· Música: Elia Cmiral.\n· Producción: Andrew Stevens.\n· Productora: Andrew Stevens, Black Chrome Productions, Andrew Stevens Entertainment, Sony Pictures Home Entertainment, Sony Pictures Entertainment (SPE).",
-        "inicio": 1798578000.0,
-        "fin": 1798583580.0
+        "inicio": 1798578540.0,
+        "fin": 1798584180.0
       },
       {
         "titulo": "Última bala",
         "descripcion": "· Cuando una marine regresa de Afganistán descubre que su hermana de 13 años ha sido secuestrada por unos traficantes de personas. Ahí comenzará una nueva guerra para ella.\n· País: Estados Unidos\n· Dirección: Lee Whittaker.\n· Reparto: Rome Stephens, Jet Jandreau, Emma Guerra, Rome Stephens Singh, Brianna Robinson, Alexander Gulati.\n· Guion: Kara Myers.\n· Productora: Shattered Image Films, Austin Michaels, Mckensay Savell, Mary Whittaker.",
-        "inicio": 1798583580.0,
-        "fin": 1798589400.0
+        "inicio": 1798584180.0,
+        "fin": 1798590180.0
       },
       {
         "titulo": "El cobrador",
         "descripcion": "· Brandon es un cobrador de deudas sin escrúpulos al que se le presenta la oportunidad de hacer el negocio de su vida. Tendrá que decidir entre el amor o el dinero.\n· País: Estados Unidos\n· Dirección: Marianna Palka.\n· Reparto: Alex Pettyfer, Shakira Barrera, Anthony L Fernandez, Mike Vogel, Danielle Leigh Jackson, Jacques Colimon.\n· Guion: Todd M. Friedman, Todd Friedman.\n· Música: Matt Friedman.\n· Producción: Todd Friedman, Warner Davis.\n· Productora: Hemlock Circle Productions, The Warner Davis Company, Petri Entertainment, Dark Dreams Entertainment, Warner Davis, James Ireland.",
-        "inicio": 1798589400.0,
-        "fin": 1798594260.0
+        "inicio": 1798590180.0,
+        "fin": 1798595040.0
       },
       {
         "titulo": "No hay piedad",
         "descripcion": "· Mimmo adora su trabajo de albañil. Debido a su corpulenta complexión y a su carácter, es empleado por el clan que lidera su tío para recibir cobros de manera un tanto agresiva.\n· País: Italia\n· Dirección: Michele Alhaique.\n· Reparto: Pierfrancesco Favino, Maria Gradi, Greta Scarano, Vincenza Staiano, Claudio Gioè, Edoardo Sala.\n· Guion: Emanuele Scaringi, Andrea Garello.\n· Productora: Lungta Film, Rai Cinema, Ministero per i Beni e le Attività Culturali (MiBAC), Pierfrancesco Favino, Ministero dei Beni e delle Attività Culturali e del Turismo (MiBACT), Philippe Carcassonne.",
-        "inicio": 1798594260.0,
-        "fin": 1798599720.0
+        "inicio": 1798595040.0,
+        "fin": 1798600440.0
       },
       {
         "titulo": "Primer",
         "descripcion": "· Cuatro científicos que construyen complejos aparatos en un garaje acaban descubriendo un mecanismo que les permite conseguir prácticamente cualquier cosa.\n· País: Estados Unidos y España\n· Dirección: Shane Carruth.\n· Reparto: Shane Carruth, David Sullivan, Casey Gooden, Delaney Price, Kevin Lucero Less, Eric De Soualhat.\n· Guion: Shane Carruth.\n· Música: Shane Carruth.\n· Producción: Shane Carruth.\n· Productora: ERBP.",
-        "inicio": 1798599720.0,
-        "fin": 1798604040.0
+        "inicio": 1798600440.0,
+        "fin": 1798604820.0
       },
       {
         "titulo": "Torremolinos 73",
         "descripcion": "· Un matrimonio de los 70 se presta a realizar cine porno casero para lograr prosperidad económica y poder formar una familia.\n· País: Dinamarca y España\n· Dirección: Pablo Berger.\n· Reparto: Javier Cámara, Candela Peña, Máximo Valverde, Nuria González, Fernando Tejero, Juan Diego.\n· Guion: Pablo Berger.\n· Música: Nacho Mastretta.\n· Producción: Tomás Cimadevilla, Mohamed Khashoggi.\n· Productora: Telespan Producciones, Estudios Picasso, Nimbus Film, Mama Films, Telespan 2000, Nimbus Film Productions.",
-        "inicio": 1798604040.0,
-        "fin": 1798606800.0
+        "inicio": 1798604820.0,
+        "fin": 1798609080.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798606800.0,
-        "fin": 1798621200.0
+        "titulo": "En la flor de la vida",
+        "descripcion": "· Comedia que retrata la conmovedora reconciliación entre un padre y su hijo cuyas vidas se habían distanciado y que finalmente descubren que la felicidad reside en las pequeñas cosas de la vida.\n· País: Francia\n· Dirección: Nick Quinn.\n· Reparto: Pierre Arditi, Jean-Pierre Marielle, Julie Ferrier, Audrey Fleurot, Radivoje Bukvić, Thibault Vinçon, Cyril Gueï, Artus De Penguern, Pierre Vernier, Élisabeth Vitali.\n· Guion: Santiago Amigorena, Andreia Barbosa.\n· Música: Éric Neveux.\n· Productora: Ciné+, Palatine Étoile 9, Soficinéma 8 Développement, Hérodiade, Les Productions du Trésor, Mars Films, Mars Distribution, Canal+, Laurent Lavolé, Gloria Films.",
+        "inicio": 1798609080.0,
+        "fin": 1798615260.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798621200.0,
-        "fin": 1798635600.0
+        "titulo": "Cuéntame cómo pasó T1 E14 · Noche de Reyes",
+        "descripcion": "· Antonio quiere sorprender a Mercedes con un regalo inesperado: llevarla a conocer el mar.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
+        "inicio": 1798615260.0,
+        "fin": 1798619160.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798635600.0,
-        "fin": 1798650000.0
+        "titulo": "Cuéntame cómo pasó T1 E15 · Pretérito imperfecto",
+        "descripcion": "· Enero, 1969. Se decreta el estado de excepción en toda España y los Alcántara reciben una visita.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
+        "inicio": 1798619160.0,
+        "fin": 1798623600.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798650000.0,
+        "titulo": "Cuéntame cómo pasó T1 E16 · Entre beso y beso... terremoto",
+        "descripcion": "· Don Pablo celebra sus bodas de plata e invita al matrimonio Alcántara a que acuda a la fiesta, pero Mercedes se niega a ir.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
+        "inicio": 1798623600.0,
+        "fin": 1798627500.0
+      },
+      {
+        "titulo": "Colombo T4 E6 · Un talante mortal",
+        "descripcion": "· Un psiquiatra seduce a una paciente adinerada y asesina a su esposo para preservar su reputación.\n· País: Estados Unidos\n· Dirección: Harvey Hart.\n· Reparto: Peter Falk, Glorie Kaufman, Priscilla Barnes, Kathy Speirs, Morris Buchanan, Danny Wells, Vance Davis, Redmond Gleeson, Jack Manning, Ryan MacDonald, William Wintersole, Bruce Kirby, Karen Machon, Stephen Elliott, Lesley Ann Warren, George Hamilton, Fred Draper.\n· Guion: William Link, Peter S Fischer, Richard Levinson.\n· Productora: Edward K Dodds, Everett Chambers, NBC Universal Television.",
+        "inicio": 1798627500.0,
+        "fin": 1798632120.0
+      },
+      {
+        "titulo": "Colombo T5 E1 · La dama olvidada",
+        "descripcion": "· Una actriz retirada planea volver a participar en un espectáculo musical, en contra de los deseos de su esposo.\n· País: Estados Unidos\n· Dirección: Harvey Hart.\n· Reparto: Peter Falk, Francine York, Scott Salmon, Donald O'Connor, Alan Copeland, Johnny Carson, Army Archerd, Danny Wells, Jerome Guardino, Ross Elliott, John Payne, Robert F Simon, Linda Gaye Scott, Sam Jaffe, Maurice Evans, Janet Leigh, Harvey Gold, Mike Lally, Fran Scott.\n· Guion: William Link, Richard Levinson, William Driskill.\n· Productora: Universal TV, Everett Chambers, NBC Universal Television.",
+        "inicio": 1798632120.0,
+        "fin": 1798638420.0
+      },
+      {
+        "titulo": "Colombo T5 E4 · Un asunto de honor",
+        "descripcion": "· Columbo investiga un asesinato en el mundo competitivo de los toreros profesionales.\n· País: Estados Unidos\n· Dirección: Ted Post.\n· Reparto: Peter Falk, Ricardo Montalbán, Pedro Armendariz Jr., A. Martínez, Jorge Rivero, Emilio Fernández, Enrique Lucero, Evita Muñóz \\, Robert Carricart, Maria Grimm.\n· Guion: Richard Levinson, Brad Radnitz.\n· Productora: Universal Television, Everett Chambers, Universal TV, NBC Universal Television.",
+        "inicio": 1798638420.0,
+        "fin": 1798643100.0
+      },
+      {
+        "titulo": "Cortocircuito 2",
+        "descripcion": "· Número 5, el robot que debido a un accidente comenzó a adquirir dotes humanas, se embarca en una gran aventura cuando decide salir a la calle con la intención de investigar y ampliar sus conocimientos sobre la vida moderna.\n· País: Estados Unidos\n· Dirección: Kenneth Johnson.\n· Reparto: Fisher Stevens, Michael McKean, Dee McCafferty, Barry Flatman, Tim Blaney, Phillip Jarrett, Jack Weston, Kurt Reis, Garry Robbins, Ric Sarabia, Carlton Watson, Jane Schoettle, Cynthia Gibb.\n· Guion: S. S Wilson, Brent Maddock, S.S. Wilson.\n· Música: Charles Fox.\n· Productora: David Foster, TriStar Pictures, Turman-Foster Company.",
+        "inicio": 1798643100.0,
+        "fin": 1798650060.0
+      },
+      {
+        "titulo": "Dragonheart 3: La maldición del brujo",
+        "descripcion": "· Cuando un dragón salva la vida del aspirante a caballero Gareth, ambos establecen un profundo vínculo y unen sus fuerzas para derrotar a un brujo malvado y poner fin a su reinado de terror.\n· País: Estados Unidos\n· Dirección: Colin Teague.\n· Reparto: Ozama Oancea, Nadiv Molcho, Roger Ashton-Griffiths, Denis Stefan, Pavel Ulici, Ioan Coman.\n· Guion: Matthew Feitshans.\n· Productora: Raffaella De Laurentiis, Lisa Gooding, Gary Oldroyd, Raffaella Productions.",
+        "inicio": 1798650060.0,
+        "fin": 1798656000.0
+      },
+      {
+        "titulo": "Hulk",
+        "descripcion": "· Tras el brillante historial de Bruce Banner como investigador en el campo de la tecnología genética, se oculta un pasado doloroso. Sufre un accidente que le provoca su transformación en un monstruo verde.\n· País: Estados Unidos\n· Dirección: Ang Lee.\n· Reparto: Eric Bana, Jennifer Connelly, Sam Elliott, Josh Lucas, Louanne Kelley, Paul Kersey.\n· Guion: John Turman, Michael France, James Schamus.\n· Música: Danny Elfman.\n· Producción: Avi Arad, Gale Anne Hurd, James Schamus, Larry J. Franco.\n· Productora: Universal Pictures, Marvel Enterprises, Stan Lee, Laeta Kalogridis, Kevin Feige, Larry J. Franco.",
+        "inicio": 1798656000.0,
         "fin": 1798664400.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
+        "titulo": "Ultravioleta (Ultraviolet)",
+        "descripcion": "· Violet es una guerrera solitaria decidida a proteger su especie: una nueva raza de seres humanos con una mutación genética.\n· País: Estados Unidos\n· Dirección: Kurt Wimmer.\n· Reparto: Akosua Busia, Robert Alonzo, Luke Jackson, Chris Garner, Duc Luu, Gilad Lotan, Phillip Moore, Milla Jovovich, Nick Chinlund, William Fichtner, Cameron Bright, Sebastien Andrieu, Ida Martin, David E. Collier, Kieran O'Rorke.\n· Guion: Kurt Wimmer.\n· Música: Klaus Badelt.\n· Producción: John Baldecchi, Pauline Chan.\n· Productora: Sue Jett, Charles Wang, Tony Mark, John Baldecchi, Screen Gems, Ultravi Productions.",
         "inicio": 1798664400.0,
-        "fin": 1798678800.0
+        "fin": 1798669920.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798678800.0,
-        "fin": 1798693200.0
+        "titulo": "El hombre de los puños de hierro",
+        "descripcion": "· Desde su llegada al Pueblo de la Selva, en China, el Herrero se ha visto obligado a elaborar herramientas de destrucción para diferentes facciones. Cuando la guerra estalla, el forastero canaliza una antigua energía para transformarse en un arma humana.\n· País: Estados Unidos y Hong Kong\n· Dirección: RZA.\n· Reparto: Russell Crowe, Cung Le, Lucy Liu, Byron Mann, Masanobu Otsuka, Daniel Wu.\n· Guion: Eli Roth, RZA.\n· Productora: Thomas A. Bliss, Doris Tse, Kristel Laiblin, Arcade Pictures, Iron Fists.",
+        "inicio": 1798669920.0,
+        "fin": 1798675440.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798693200.0,
-        "fin": 1798707600.0
+        "titulo": "The Defender (El protector)",
+        "descripcion": "· La Directora de la Agencia de Seguridad Nacional viaja a una reunión secreta para conseguir la paz en el mundo.\n· País: Alemania, Estados Unidos, Reino Unido y Rumanía\n· Dirección: Dolph Lundgren.\n· Reparto: Dolph Lundgren, Jerry Springer, Shakara Ledard, Thomas Lockyer, James Chalke, Iddo Goldberg.\n· Guion: Douglas W Miller.\n· Música: Adam Nordén.\n· Producción: Philippe Martinez, Claudine Strasser, Douglas W Miller.\n· Productora: Mohamed Ahmed, Al Khalifa, Karinne Behr, Sheikh Mohamed Bin Salman, Claudine Strasser, Media Pro Pictures.",
+        "inicio": 1798675440.0,
+        "fin": 1798680540.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798707600.0,
-        "fin": 1798722000.0
+        "titulo": "Terms & Conditions",
+        "descripcion": "· Cuando un equipo de jóvenes sicarios falla un golpe, el padre del líder y profesional retirado, Vet Jones, acude para poner las cosas en orden.\n· País: Estados Unidos\n· Dirección: Anoop Rangi.\n· Reparto: Steve Jacques, Robert Rexx, M@tch, Dominic Lee, Tommy Gunns, Michael Wayne Foster.\n· Productora: Upinder Raisauda, Krishen Rangi, Nadeem Soumah, Formula Features, Film Consortium San Diego.",
+        "inicio": 1798680540.0,
+        "fin": 1798685220.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798722000.0,
-        "fin": 1798736400.0
+        "titulo": "Un océano entre nosotros",
+        "descripcion": "· Donald Crowhurst es un veterano de la Real Fuerza Aérea Británica y navegante aficionado, que en 1968 decide formar parte de la Golden Globe Yate, una carrera en la que los deportistas compiten en vela de manera solitaria.\n· País: Estados Unidos, Francia y Reino Unido\n· Dirección: James Marsh.\n· Reparto: Colin Firth, Rachel Weisz, David Thewlis, Jonathan Bailey, Adrian Schiller, Finn Elliot, Oliver Maltman.\n· Guion: Scott Z. Burns.\n· Música: Jóhann Jóhannsson.\n· Producción: Graham Broadbent, Scott Z. Burns, Peter Czernin, Nicolas Mauvernay, Jacques Perrin.\n· Productora: Blueprint Pictures, BBC Films.",
+        "inicio": 1798685220.0,
+        "fin": 1798690800.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798736400.0,
-        "fin": 1798750800.0
+        "titulo": "Gaudí",
+        "descripcion": "· Ficción documental en blanco y negro (35-16mm & vídeo) para televisión sobre la vida y obra del arquitecto Antoni Gaudí que inauguró las emisiones regulares del Canal 33 (Televisió de Catalunya) el 11 de septiembre de 1989.\n· País: España\n· Dirección: Manuel Huerga, Manuel Esteba.\n· Reparto: Aharon Ipalé, Carles Sabater, Elisabeth Escayola, Santi Claramunt, Luis Padrós.\n· Guion: Carles Hac Mor, Dolors Payàs.\n· Productora: La Sept, Virginia Films.",
+        "inicio": 1798690800.0,
+        "fin": 1798694280.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798750800.0,
-        "fin": 1798765200.0
+        "titulo": "No Stranger Than Love",
+        "descripcion": "· Lucy es una atractiva y simpática profesora de instituto que llama la atención de cualquier hombre, pero ella intenta mantener las distancias. Un día queda con Clint, el entrenador, pero antes de acostarse desaparece en un agujero interdimensional...\n· País: Canadá\n· Dirección: Nick Wernham.\n· Reparto: Alison Brie, Justin Chatwin, Paul Fauteux, Colin Hanks, Martin Roach, Lindy Booth, Mark Forward, Aaron Poole, Billy Otis, Siobhan Murphy, Jameson Kraemer, Terry Jones, Christopher Cordell.\n· Guion: Steve Adams.\n· Productora: Innis Lake Entertainment, Pangaea Pictures, Paul Fler.",
+        "inicio": 1798694280.0,
+        "fin": 1798699800.0
       },
       {
-        "titulo": "Squirrel",
-        "descripcion": "· Squirrel -.",
-        "inicio": 1798765200.0,
+        "titulo": "Cuéntame cómo pasó T1 E17 · Cada cual en su sitio",
+        "descripcion": "· El barrio vive con emoción la celebración en España del Festival de Eurovisión.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Melody, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
+        "inicio": 1798699800.0,
+        "fin": 1798703880.0
+      },
+      {
+        "titulo": "Cuéntame cómo pasó T1 E18 · Fish And Chips",
+        "descripcion": "· Inés viaja de vacaciones a Londres y conoce no sólo un mundo nuevo sino también a un chico con el que mantendrá una relación.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
+        "inicio": 1798703880.0,
+        "fin": 1798707960.0
+      },
+      {
+        "titulo": "Cuéntame cómo pasó T1 E19 · La voz del barrio",
+        "descripcion": "· Antonio está decidido a terminar con la estancia de Inés en Inglaterra y a traérsela de vuelta a España.\n· País: España\n· Dirección: Tito Fernández, Agustín Crespi.\n· Reparto: Imanol Arias, Ana Duato, María Galiana, Pablo Rivero, Irene Visedo, Ricardo Gómez, José Sancho, Enrique San Francisco, Pere Ponce, Tony Leblanc, Luis Cuenca, Fernando Fernán Gómez, Manuel Galiana, Cartel Producciones.\n· Productora: TVE, Grupo Ganga, Grupo Ganga Producciones.",
+        "inicio": 1798707960.0,
+        "fin": 1798712100.0
+      },
+      {
+        "titulo": "Colombo T5 E2 · Un caso de inmunidad",
+        "descripcion": "· Un diplomático extranjero asesina a su contrincante y encubre el crimen como parte de un robo que salió mal.\n· País: Estados Unidos\n· Dirección: Ted Post.\n· Reparto: Peter Falk, Nick Pellegrino, Shep Houghton, Harry Hollins, Robert Hitchcock, Chester Hayes.\n· Guion: Lou Shaw.\n· Productora: Everett Chambers, Edward K Dodds, Universal Television, NBC Universal Television.",
+        "inicio": 1798712100.0,
+        "fin": 1798716600.0
+      },
+      {
+        "titulo": "Colombo T5 E3 · Crisis de identidad",
+        "descripcion": "· Un asesor de publicidad con identidades secretas incrimina a su ex compañero por un asesinato.\n· País: Estados Unidos\n· Dirección: Patrick McGoohan.\n· Reparto: Peter Falk, Ben Frommer, Angela May, Betty McGuire, Kelly Flynn, Alicia Chambers.\n· Guion: William Driskill.\n· Productora: Universal TV, Everett Chambers, Universal Television, NBC Universal Television.",
+        "inicio": 1798716600.0,
+        "fin": 1798722480.0
+      },
+      {
+        "titulo": "Colombo T5 E5 · Ahora lo ves, ahora no lo ves",
+        "descripcion": "· Columbo investiga a un mago de club nocturno bajo sospecha de asesinar a su colega comercial.\n· País: Estados Unidos\n· Dirección: Harvey Hart.\n· Reparto: Peter Falk, Cynthia Sikes, Catherane Skillen, Dorothy Dells, Michael Payne, Robert Gibbons, Victor Izay, Patrick Culliton, Thayer David, George Sperdakos, Robert Loggia, Jack Cassidy, Bob Dishy, Mike Lally, Redmond Gleeson, Nehemiah Persoff.\n· Guion: Michael Sloan, Richard Levinson.\n· Productora: Universal TV, Everett Chambers, Edward K Dodds, Universal Television, NBC Universal Television.",
+        "inicio": 1798722480.0,
+        "fin": 1798728000.0
+      },
+      {
+        "titulo": "Pepe",
+        "descripcion": "· Un humilde mozo de cuadras mejicano viaja hasta Hollywood para recuperar un caballo que fue vendido a un director de cine.",
+        "inicio": 1798728000.0,
+        "fin": 1798737660.0
+      },
+      {
+        "titulo": "El profe",
+        "descripcion": "· Sócrates, un abnegado maestro que ha consagrado su vida a la enseñanza, sacrifica la comodidad de la gran ciudad para marcharse al pueblo del Romeral, donde son necesarios sus servicios.",
+        "inicio": 1798737660.0,
+        "fin": 1798745100.0
+      },
+      {
+        "titulo": "El especialista",
+        "descripcion": "· Bret Dixon regresa a su ciudad de origen para averiguar porque su hermano fue linchado. Todo el pueblo le teme, pero pronto descubrirá que el motivo por el que fue linchado es que robaba el dinero de sus vecinos.\n· País: Alemania, Francia e Italia\n· Dirección: Sergio Corbucci.\n· Reparto: Christian Belegue, Antonio Danesi, Elio Angelucci, Franco Marletta, Brizio Montinaro, Franco Castellani.\n· Guion: Sabatino Ciuffini.\n· Productora: Adelphia Compagnia Cinematografica, Les Films Marceau, Neue Emelka, Attilio Riccio, Edmond Ténoudji.",
+        "inicio": 1798745100.0,
+        "fin": 1798750860.0
+      },
+      {
+        "titulo": "El gran McLintock",
+        "descripcion": "· Magnate de ganado, banquero y ciudadano modelo; George McLintock tiene el mundo en sus manos; lo único que le falta es su mujer.\n· País: Estados Unidos\n· Dirección: Andrew V. McLaglen.\n· Reparto: Edward Faulkner, Bill Hart, Frank Hagney, Fargo Graham, Pedro Gonzalez-Gonzalez Jr, H.W Gim.\n· Guion: Buddy G DeSylva, James Edward Grant.\n· Música: Frank De Vol.\n· Producción: Michael Wayne.\n· Productora: John Wayne, Michael Wayne, Batjac Productions.",
+        "inicio": 1798750860.0,
+        "fin": 1798758540.0
+      },
+      {
+        "titulo": "Outlaws and Angels",
+        "descripcion": "· Una banda de forajidos que huye de un famoso cazarrecompensas se esconde durante la noche en el hogar de una familia aparentemente inocente y devota que vive cerca de la frontera.\n· País: Estados Unidos\n· Dirección: JT Mollner.\n· Reparto: Chad Michael Murray, Francesca Eastwood, Ben Browder, Lela Rose Allen, Luke Wilson, Lucas Barnett.\n· Guion: JT Mollner.\n· Música: Aleks de Carvalho, Colin Stetson.\n· Producción: Luke Daniels, Chris Ivan Cevic, JT Mollner, Rosanne Korenberg.\n· Productora: No Remake Pictures, Burnt Pictures, Redwire Pictures, Greg Scott, Jonathan Helmuth, Brandon K Hogan.",
+        "inicio": 1798758540.0,
+        "fin": 1798765440.0
+      },
+      {
+        "titulo": "El amante de lady Chatterley",
+        "descripcion": "· Corre el año 1917 cuando Clifford es llamado a luchar en el frente de la batalla de Flanders. Allí, queda herido e inválido de cintura para abajo. Constance, su mujer, se debate entre su amor por él y sus deseos carnales.\n· País: Alemania, Estados Unidos, Francia y Reino Unido\n· Dirección: Just Jaeckin, Jed Mercurio.\n· Reparto: Peter Jaques, Mark Colleano, Michael Ryan, Fran Hunter, John Tynan, Bessie Love.\n· Guion: Christopher Wicking, Marc Behm, Jed Mercurio.\n· Música: Richard Harvey.\n· Producción: Christopher Pearce, André Djaoui.\n· Productora: London-Cannon Films, Producteurs Associés, André Djaoui, Christopher Pearce, Yoram Globus, Menahem Golan.",
+        "inicio": 1798765440.0,
+        "fin": 1798771320.0
+      },
+      {
+        "titulo": "Rojo caliente",
+        "descripcion": "· Una mujer estadounidense que visita a su prometido en Alemania Occidental se encuentra con un espía desertor y es capturada por aquellos en el Este. Tras un interrogatorio, la encierran en prisión.\n· País: Alemania, Austria y Estados Unidos\n· Dirección: Robert Collector, Ernst Ritter von Theumer, Lisa Burnett.\n· Reparto: Linda Blair, Evelyn Engleder, Sylvia Kristel, Fritz von Friedl, Monica Teuber, William Ostrander.\n· Guion: Gary Drucker.\n· Productora: Ernst Ritter von Theumer, Paul Hellerman.",
+        "inicio": 1798771320.0,
+        "fin": 1798776420.0
+      },
+      {
+        "titulo": "Ave María",
+        "descripcion": "· María, la inteligente y bella hija mestiza de un duque español, es despojada de sus bienes a causa de los celos y las envidias que la rodean. Abandona la misión en que vive y llega al pueblo de su abuela indígena.\n· País: España y México\n· Dirección: Eduardo Rossoff.\n· Reparto: Jorge Guerrero, Abel Woolrich, Ana Ofelia Murguía, Teresa López Tarín, Mayra Sérbulo, Eduardo Roman.\n· Guion: Camille Thomasson.\n· Música: Carles Cases.\n· Productora: Manga Films, Fondo para la Producción Cinematográfica de Calidad (FOPROCINE), Instituto Mexicano de Cinematografía (IMCINE), Lestes Films, Vértice 360, Andrea Kreuzhage.",
+        "inicio": 1798776420.0,
         "fin": 1798779600.0
       },
       {
@@ -18269,8 +18395,8 @@
         "fin": 1798652460.0
       },
       {
-        "titulo": "Agatha Christie: Miss Marple",
-        "descripcion": "· Sigue a la astuta Miss Marple resolviendo complejos crímenes con su aguda observación y perspicacia en escenarios misteriosos.\n· País: Reino Unido, Estados Unidos\n· Dirección: Andy ilson, Edward Hall, Charlie Palmer, John Strickland, Peter Medak, Andy Wilson, Tom Shankland, Paul Unwin, Agatha Christie, Nicolas Winding Refn, David Moore.\n· Reparto: Greg Bennett, Geraldine McEwan, Julia McKenzie, Isabella Parriss, Stephen Churchett, Joanna Lumley, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
+        "titulo": "Agatha Christie: Miss Marple T4 E1 · Un puñado de centeno",
+        "descripcion": "· Un hombre de negocios es asesinado en su puesto de trabajo y en sus bolsillos se haya un puñado de centeno. Esta muerte inaugura una serie de crímenes inspirados en una popular canción inglesa.\n· País: Reino Unido, Estados Unidos\n· Dirección: Agatha Christie, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall, Peter Medak.\n· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.",
         "inicio": 1798652460.0,
         "fin": 1798658700.0
       },
@@ -18644,25 +18770,25 @@
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798532760.0,
         "fin": 1798534380.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798534380.0,
         "fin": 1798535820.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798535820.0,
         "fin": 1798537260.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798537260.0,
         "fin": 1798538580.0
       },
@@ -18746,25 +18872,25 @@
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798547880.0,
         "fin": 1798549740.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798549740.0,
         "fin": 1798551540.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798551540.0,
         "fin": 1798553100.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798553100.0,
         "fin": 1798554780.0
       },
@@ -18872,7 +18998,7 @@
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798568940.0,
         "fin": 1798570500.0
       },
@@ -18884,7 +19010,7 @@
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798571460.0,
         "fin": 1798573020.0
       },
@@ -18932,13 +19058,13 @@
       },
       {
         "titulo": "Historias Corrientes: Las Cintas Perdidas (dobles)",
-        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
+        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: J.G Quintel, Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
         "inicio": 1798580280.0,
         "fin": 1798580880.0
       },
       {
         "titulo": "Historias Corrientes: Las Cintas Perdidas (dobles)",
-        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
+        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: J.G Quintel, Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
         "inicio": 1798580880.0,
         "fin": 1798581600.0
       },
@@ -19238,25 +19364,25 @@
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798619100.0,
         "fin": 1798620600.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798620600.0,
         "fin": 1798622100.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798622100.0,
         "fin": 1798623600.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798623600.0,
         "fin": 1798625100.0
       },
@@ -19334,13 +19460,13 @@
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798634400.0,
         "fin": 1798636200.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798636200.0,
         "fin": 1798637700.0
       },
@@ -19454,19 +19580,19 @@
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798654800.0,
         "fin": 1798656300.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798656300.0,
         "fin": 1798658100.0
       },
       {
         "titulo": "Doraemon",
-        "descripcion": "· Célebre serie de dibujos animados que tiene como protagonista a Doraemon, un gato cósmico enviado desde el siglo XXII para que cuide a Nobita, un niño travieso que no para de meterse en toda clase de líos.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
+        "descripcion": "· Doraemon es un gato cósmico enviado desde el siglo XXII para cuidar de un niño, Nobita.\n· País: Japón\n· Dirección: Tsutomu Shibayama, Young Kyun Park, Chan-Young Park.\n· Reparto: Fujio A Fujiko, Johnny Yong Bosch, Brian Beacock, Kaiji Tang, Mona Marshall, Subaru Kimura, Tomokazu Seki, Wasabi Mizuta, Yumi Kakazu.\n· Guion: Fujio A Fujiko, Fujiko F. Fujio, Munenori Mizuno, Misuzu Chiba, Nobuyuki Fujimoto.\n· Productora: TV & BS Asahi, Shogakukan, Shin Ei Animation, Jonghyeok Lee, KBS, TV Asahi.",
         "inicio": 1798658100.0,
         "fin": 1798659600.0
       },
@@ -19514,13 +19640,13 @@
       },
       {
         "titulo": "Historias Corrientes: Las Cintas Perdidas (dobles)",
-        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
+        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: J.G Quintel, Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
         "inicio": 1798667100.0,
         "fin": 1798667700.0
       },
       {
         "titulo": "Historias Corrientes: Las Cintas Perdidas (dobles)",
-        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
+        "descripcion": "· Mordecai y Rigby son buenos amigos y viven y trabajan en un parque local. Inexplicablemente, su terrenal trabajo siempre acaba siendo un caos surrealista, para disgusto de su jefe y sus compañeros de trabajo.\n· País: Estados Unidos\n· Dirección: Toby Jones, J.G Quintel, John Davis Infantino, Sean Szeles.\n· Reparto: J.G Quintel, Eric Bauza, James Adomian.\n· Guion: J.G Quintel, Matt Price.\n· Productora: Cartoon Network Studios, Ryan Slater.",
         "inicio": 1798667700.0,
         "fin": 1798668300.0
       },
@@ -25087,7 +25213,7 @@
         "fin": 1798558200.0
       },
       {
-        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villarreal",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798558200.0,
         "fin": 1798560000.0
@@ -25111,25 +25237,25 @@
         "fin": 1798565100.0
       },
       {
-        "titulo": "DIRECTO Jornada 11: Elche - Málaga Costa del Sol T26/27 · División de Honor de balonmano (F)",
+        "titulo": "División de Honor de balonmano (F) T26/27 · Jornada 11: Elche - Málaga Costa del Sol",
         "descripcion": "· La Liga Guerreras Iberdrola mide a los 14 mejores clubes españoles.\n· País: España",
         "inicio": 1798565100.0,
         "fin": 1798570500.0
       },
       {
-        "titulo": "DIRECTO Jornada 15: Spar Girona - Baxi Ferrol T26/27 · LF Endesa",
+        "titulo": "LF Endesa T26/27 · Jornada 15: Spar Girona - Baxi Ferrol",
         "descripcion": "· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.\n· País: España",
         "inicio": 1798570500.0,
         "fin": 1798577400.0
       },
       {
-        "titulo": "Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798577400.0,
         "fin": 1798579800.0
       },
       {
-        "titulo": "Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798579800.0,
         "fin": 1798581600.0
@@ -25159,7 +25285,7 @@
         "fin": 1798601400.0
       },
       {
-        "titulo": "Jornada 11: Elche - Málaga Costa del Sol T26/27 · División de Honor de balonmano (F)",
+        "titulo": "División de Honor de balonmano (F) T26/27 · Jornada 11: Elche - Málaga Costa del Sol",
         "descripcion": "· La Liga Guerreras Iberdrola mide a los 14 mejores clubes españoles.\n· País: España",
         "inicio": 1798601400.0,
         "fin": 1798605900.0
@@ -25249,19 +25375,19 @@
         "fin": 1798653300.0
       },
       {
-        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Semifinales",
-        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid",
+        "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798653300.0,
         "fin": 1798655100.0
       },
       {
-        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Semifinales",
-        "descripcion": "· 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.\n· País: España",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Semifinales: PSG - Betis",
+        "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798655100.0,
         "fin": 1798656900.0
       },
       {
-        "titulo": "Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures",
+        "titulo": "Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis",
         "descripcion": "· El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.\n· País: España",
         "inicio": 1798656900.0,
         "fin": 1798658700.0
@@ -25327,75 +25453,249 @@
         "fin": 1798697700.0
       },
       {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
+        "titulo": "Patinaje artístico - JJ OO Cortina Milán 2026 T2026 · Danza sobre hielo - Danza libre",
+        "descripcion": "· La cita con la elegancia, la precisión y la habilidad en los Juegos Olímpicos de Invierno. Milán acoge la competición del 6 al 19 de febrero. Los deportistas pelean por cinco medallas de oro en las diferentes disciplinas: individual, parejas y danza.\n· País: Italia",
         "inicio": 1798697700.0,
-        "fin": 1798707600.0
+        "fin": 1798709400.0
+      },
+      {
+        "titulo": "Informativo Deportes 24H",
+        "descripcion": "· Informativo Deportes 24H.\n· País: España",
+        "inicio": 1798709400.0,
+        "fin": 1798709700.0
+      },
+      {
+        "titulo": "Esquí de montaña - JJ OO Cortina Milán 2026 T2026 · Esprint - Final",
+        "descripcion": "· El esquí de montaña se estrena en el programa olímpico y es una de las disciplinas con más opciones para la delegación española, con Oriol Cardona y Ana Alonso como estandartes. La competición incluye tres eventos y se lleva a cabo en Bormio.\n· País: Italia",
+        "inicio": 1798709700.0,
+        "fin": 1798713600.0
+      },
+      {
+        "titulo": "Esquí de montaña - JJ OO Cortina Milán 2026 T2026 · Relevo mixto",
+        "descripcion": "· El esquí de montaña se estrena en el programa olímpico y es una de las disciplinas con más opciones para la delegación española, con Oriol Cardona y Ana Alonso como estandartes. La competición incluye tres eventos y se lleva a cabo en Bormio.",
+        "inicio": 1798713600.0,
+        "fin": 1798717800.0
+      },
+      {
+        "titulo": "Reportajes TDP T2026 · Oriol Cardona en Font Romeu",
+        "descripcion": "· Los reportajes de TDP pretenden promocionar el deporte español. Una aproximación a los atletas y a las competiciones de menor seguimiento que sirven para poner en valor el esfuerzo y el sacrificio de los participantes.",
+        "inicio": 1798717800.0,
+        "fin": 1798718700.0
+      },
+      {
+        "titulo": "Esquí de fondo - JJ OO Cortina Milán 2026 T2026 · 50km Clásico Salida en masa M",
+        "descripcion": "· La modalidad más antigua del esquí se mantiene como una de las citas imprescindibles del programa olímpico. Las competiciones se desarrollan en Tesero, en la región del Val di Fiemme, y, por primera vez, hombres y mujeres compiten en mismas distancias.",
+        "inicio": 1798718700.0,
+        "fin": 1798721100.0
+      },
+      {
+        "titulo": "Mundial de natación en piscina corta T2026 · Día 3 - Sesión vespertina",
+        "descripcion": "· El mítico Cubo de Agua, el escenario de las gestas de Michael Phelps en los Juegos de 2008, es el escenario del Mundial de natación en piscina corta. Del 1 al 6 de diciembre, las mejores estrellas internacionales pelean por los títulos en Pekín.\n· País: China",
+        "inicio": 1798721100.0,
+        "fin": 1798721400.0
+      },
+      {
+        "titulo": "Mundial de ciclismo en carretera T2026 · Contrarreloj Sub - 23 M",
+        "descripcion": "· Montreal se viste de arcoíris con el Mundial de Ciclismo en carretera.\n· País: Canadá",
+        "inicio": 1798721400.0,
+        "fin": 1798722300.0
+      },
+      {
+        "titulo": "Mundial de ciclismo en carretera T2026 · Contrarreloj Júnior M",
+        "descripcion": "· Montreal se viste de arcoíris con el Mundial de Ciclismo en carretera.\n· País: Canadá",
+        "inicio": 1798722300.0,
+        "fin": 1798723800.0
+      },
+      {
+        "titulo": "Tour de Francia T2026 · Etapa 6 - Pau - Gavarnie-Gèdre",
+        "descripcion": "· El Tour de Francia es la gran carrera ciclista por etapas del calendario internacional.\n· País: Francia",
+        "inicio": 1798723800.0,
+        "fin": 1798727400.0
+      },
+      {
+        "titulo": "La Vuelta T2026 · Etapa 9 - Villajoyosa - Sierra de Aitana",
+        "descripcion": "· España alberga la última gran ronda por etapas del calendario ciclista, la Vuelta.\n· País: España",
+        "inicio": 1798727400.0,
+        "fin": 1798729200.0
+      },
+      {
+        "titulo": "Milano Cortina en Juegos T2026 · Lo mejor",
+        "descripcion": "· Ernest Riveras repasa las imágenes más destacadas de la jornada, con las pruebas más espectaculares y la colaboración en plató de Paula Fernández-Ochoa.",
+        "inicio": 1798729200.0,
+        "fin": 1798731900.0
+      },
+      {
+        "titulo": "Compactado Mundial de atletismo de Torun",
+        "descripcion": "· El Mundial de Atletismo en Pista Cubierta de Toruń 2026 dejó un brillante papel de España.\n· País: España",
+        "inicio": 1798731900.0,
+        "fin": 1798737300.0
+      },
+      {
+        "titulo": "Lo mejor del Europeo de Birmingham",
+        "descripcion": "· El Europeo de Atletismo de Birmingham 2026 reunió a la élite continental.\n· País: España",
+        "inicio": 1798737300.0,
+        "fin": 1798741800.0
+      },
+      {
+        "titulo": "Mundial Sub-20 F T2026 · Final: España - Corea del Norte",
+        "descripcion": "· Polonia acoge decimosegunda edición de la Copa Mundial Femenina Sub-20 de la FIFA.\n· País: España y Polonia",
+        "inicio": 1798741800.0,
+        "fin": 1798743300.0
+      },
+      {
+        "titulo": "Mundial 2026 T2026 · Final: España - Argentina",
+        "descripcion": "· Cita con la historia en Nueva York. España sueña con levantar la copa más bonita, la del Mundial, y añadir así la segunda estrella al escudo. Una finalísima ante Argentina que por primera vez enfrenta a los actuales campeones de Europa y de Sudamérica.\n· País: Estados Unidos y España",
+        "inicio": 1798743300.0,
+        "fin": 1798751700.0
+      },
+      {
+        "titulo": "2026, un año con estrella",
+        "descripcion": "· Especial navideño de Teledeporte que repasa los momentos más destacados del deporte español en 2026. El programa pone el foco en el gran hito histórico del año: la conquista de la segunda estrella mundialista de 'La Roja'.\n· País: España",
+        "inicio": 1798751700.0,
+        "fin": 1798756800.0
+      },
+      {
+        "titulo": "Campanadas 2027 RTVE",
+        "descripcion": "· Sílvia Abril, Manuel Carrasco y Jesús Vázquez son los encargados, este 31 de diciembre, de despedir el año 2026 y dar la bienvenida a 2027 desde la Puerta del Sol.\n· País: España\n· Presenta: Sílvia Abril, Manuel Carrasco, Jesús Vázquez.",
+        "inicio": 1798756800.0,
+        "fin": 1798758600.0
+      },
+      {
+        "titulo": "Informe Semanal T53 E43",
+        "descripcion": "· Informe Semanal, programa que emite reportajes de actualidad informativa, tanto nacional como internacional.\n· País: España\n· Presenta: Lourdes Maldonado.\n· Dirección: José Gallardo, Jose Hurtado.\n· Productora: Rocío Navas.",
+        "inicio": 1798758600.0,
+        "fin": 1798763100.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: Argentina - Cabo Verde",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798763100.0,
+        "fin": 1798765440.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Argentina - Egipto",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798765440.0,
+        "fin": 1798767780.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Cuartos de final: Argentina - Suiza",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798767780.0,
+        "fin": 1798770060.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Semifinales: Inglaterra - Argentina",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798770060.0,
+        "fin": 1798772400.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Dieciseisavos de final: España - Austria",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798772400.0,
+        "fin": 1798775100.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Octavos de final: Portugal - España",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798775100.0,
+        "fin": 1798777800.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Cuartos de final: España - Bélgica",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798777800.0,
+        "fin": 1798780500.0
+      },
+      {
+        "titulo": "Resúmenes Mundial T1 · Semifinales: Francia - España",
+        "descripcion": "· Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.\n· País: España",
+        "inicio": 1798780500.0,
+        "fin": 1798783200.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Teledeporte.",
-        "inicio": 1798707600.0,
-        "fin": 1798722000.0
+        "inicio": 1798783200.0,
+        "fin": 1798794000.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Teledeporte.",
-        "inicio": 1798722000.0,
-        "fin": 1798736400.0
+        "inicio": 1798794000.0,
+        "fin": 1798808400.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Teledeporte.",
-        "inicio": 1798736400.0,
-        "fin": 1798750800.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798750800.0,
-        "fin": 1798765200.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Teledeporte.",
-        "inicio": 1798765200.0,
-        "fin": 1798779600.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798779600.0,
+        "inicio": 1798808400.0,
         "fin": 1798822800.0
       },
       {
         "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
+        "descripcion": "· Teledeporte.",
         "inicio": 1798822800.0,
-        "fin": 1798844400.0
+        "fin": 1798837200.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798837200.0,
+        "fin": 1798851600.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798851600.0,
+        "fin": 1798870500.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798870500.0,
+        "fin": 1798880400.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798880400.0,
+        "fin": 1798894800.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798894800.0,
+        "fin": 1798909200.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798909200.0,
+        "fin": 1798923600.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798923600.0,
+        "fin": 1798938000.0
+      },
+      {
+        "titulo": "Teledeporte",
+        "descripcion": "· Teledeporte.",
+        "inicio": 1798938000.0,
+        "fin": 1798956900.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Programa por determinar...",
-        "inicio": 1798844400.0,
-        "fin": 1798887600.0
+        "inicio": 1798956900.0,
+        "fin": 1799000100.0
       },
       {
         "titulo": "Teledeporte",
         "descripcion": "· Programa por determinar...",
-        "inicio": 1798887600.0,
-        "fin": 1798930800.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798930800.0,
-        "fin": 1798974000.0
-      },
-      {
-        "titulo": "Teledeporte",
-        "descripcion": "· Programa por determinar...",
-        "inicio": 1798974000.0,
+        "inicio": 1799000100.0,
         "fin": 1799017200.0
       },
       {
@@ -25509,7 +25809,7 @@
         "fin": 1798565400.0
       },
       {
-        "titulo": "Zona Zàping · ZZ",
+        "titulo": "ZZ",
         "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1798565400.0,
         "fin": 1798567200.0
@@ -25533,7 +25833,7 @@
         "fin": 1798584600.0
       },
       {
-        "titulo": "Zona Zàping · ZZ",
+        "titulo": "ZZ",
         "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1798584600.0,
         "fin": 1798585200.0
@@ -25581,195 +25881,861 @@
         "fin": 1798605600.0
       },
       {
-        "titulo": "Zona Zàping · ZZ",
+        "titulo": "ZZ",
         "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1798605600.0,
         "fin": 1798606800.0
       },
       {
-        "titulo": "E3",
+        "titulo": "E3 Noticies",
         "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
         "inicio": 1798606800.0,
-        "fin": 1798607400.0
+        "fin": 1798608900.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798607400.0,
-        "fin": 1798621200.0
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798608900.0,
+        "fin": 1798610100.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798621200.0,
-        "fin": 1798635600.0
+        "titulo": "Gala de les Estrelles del Futbol Català 2026",
+        "descripcion": "· Emissió de la Gala de les Estrelles del Futbol Català 2026.\n· País: España",
+        "inicio": 1798610100.0,
+        "fin": 1798614600.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798635600.0,
-        "fin": 1798650000.0
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798614600.0,
+        "fin": 1798615800.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798650000.0,
-        "fin": 1798664400.0
+        "titulo": "DIRECTO Jornada 12: Kids&Us Manresa - Balkan T26/27 · EuroCup",
+        "descripcion": "· Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.\n· País: España",
+        "inicio": 1798615800.0,
+        "fin": 1798621800.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798664400.0,
-        "fin": 1798678800.0
+        "titulo": "Salpem · Santa Susanna",
+        "descripcion": "· \"Salpem!\" proposa un passeig en vaixell des de diferents bases nàutiques, de Sant Carles de la Ràpita a Roses, sempre amb el mar com a escenari i amb l'objectiu de conèixer millor el litoral català.\n· País: España\n· Presenta: Marta Gibert.\n· Dirección: Marta Gibert.\n· Productora: TVC Televisió de Catalunya, Antàrtida.",
+        "inicio": 1798621800.0,
+        "fin": 1798623300.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798678800.0,
+        "titulo": "Salpem · Sant Feliu de Guíxols",
+        "descripcion": "· \"Salpem!\" proposa un passeig en vaixell des de diferents bases nàutiques, de Sant Carles de la Ràpita a Roses, sempre amb el mar com a escenari i amb l'objectiu de conèixer millor el litoral català.\n· País: España\n· Presenta: Marta Gibert.\n· Dirección: Marta Gibert.\n· Productora: TVC Televisió de Catalunya, Antàrtida.",
+        "inicio": 1798623300.0,
+        "fin": 1798624920.0
+      },
+      {
+        "titulo": "La mar de bé: Cala Galladera II",
+        "descripcion": "· La nansa és una tècnica de pesca artesanal, selectiva i molt sostenible, que s'utilitza per capturar pops i altres espècies similars. En aquest capítol, en Quim Casellas aprendrà aquesta tècnica a bord de la Cala Galladera II.\n· País: España",
+        "inicio": 1798624920.0,
+        "fin": 1798627260.0
+      },
+      {
+        "titulo": "La mar de bé: Afra Uno",
+        "descripcion": "· Diuen que la millor manera de conèixer l'ofici de pescador és sortir a pescar amb ells. En Quim Casellas ho té clar i, en aquest capítol, s'unirà a la tripulació de l'Afra Uno per pescar peix blau mitjançant la tècnica de l'encerclament.\n· País: España",
+        "inicio": 1798627260.0,
+        "fin": 1798629600.0
+      },
+      {
+        "titulo": "El paisatge favorit de Catalunya · La Vall de Núria, Collsacabra i el Delta de l'Ebre",
+        "descripcion": "· Vall de Núria, Toni Albà Collsacabra, Antoni Bassas Delta de l'Ebre, Artur Gayà \"Quico el celio\".\n· País: España\n· Presenta: Raquel Sans.\n· Dirección: Francesc Pou.\n· Productora: TVC Televisió de Catalunya, Four Luck Banana.",
+        "inicio": 1798629600.0,
+        "fin": 1798632300.0
+      },
+      {
+        "titulo": "Gala de les Estrelles del Futbol Català 2026",
+        "descripcion": "· Emissió de la Gala de les Estrelles del Futbol Català 2026.\n· País: España",
+        "inicio": 1798632300.0,
+        "fin": 1798636800.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1798636800.0,
+        "fin": 1798638900.0
+      },
+      {
+        "titulo": "GR Barcelona T1 · Revolució a la fàbrica",
+        "descripcion": "· Barcelona va ser una de les grans capitals europees de la indústria.\n· País: España\n· Presenta: Marc de las Heras.\n· Dirección: Marc de las Heras.\n· Productora: Televisió de Catalunya (TV3).",
+        "inicio": 1798638900.0,
+        "fin": 1798640460.0
+      },
+      {
+        "titulo": "A tocar de l'aigua",
+        "descripcion": "· Programa que ressegueix el curs de la Garona, la Noguera Pallaresa i el Segre i dels seus afluents, mentre es descobreixen els seus entorns naturals, les terres que reguen i el gran patrimoni arquitectònic i cultural que contenen.\n· País: España",
+        "inicio": 1798640460.0,
+        "fin": 1798643580.0
+      },
+      {
+        "titulo": "País d'altura: Costa Brava",
+        "descripcion": "· La Costa Brava és molt més que cales de postal: és tramuntana, artistes, pirates, rucs catalans, Dalí i racons que et fan pensar que el paradís existeix.\n· País: España\n· Presenta: David Verdaguer.",
+        "inicio": 1798643580.0,
+        "fin": 1798646340.0
+      },
+      {
+        "titulo": "País d'altura: Costa Brava",
+        "descripcion": "· La Costa Brava és molt més que cales de postal: és tramuntana, artistes, pirates, rucs catalans, Dalí i racons que et fan pensar que el paradís existeix.\n· País: España\n· Presenta: David Verdaguer.",
+        "inicio": 1798646340.0,
+        "fin": 1798649100.0
+      },
+      {
+        "titulo": "Riu avall T1 · Ebre 2",
+        "descripcion": "· L'Ebre i els seus afluents donen forma a uns paisatges amb una forta personalitat pròpia, un territori de marcat caràcter fluvial on l'Ebre esdevé referent principal.\n· País: España\n· Dirección: José Luis Gallego.\n· Productora: Somos.som.",
+        "inicio": 1798649100.0,
+        "fin": 1798650900.0
+      },
+      {
+        "titulo": "Thalassa curts",
+        "descripcion": "· El mar, les persones que viuen en contacte amb ell i els animals i les plantes que hi habiten són els protagonistes de \"Thalassa\", un espai documental de periodicitat setmanal que el canal 33 emet des del seu naixement, el 1989.\n· País: España\n· Dirección: Pere Secorún.\n· Productora: Rumbo Sur Produccions, TVC Televisió de Catalunya.",
+        "inicio": 1798650900.0,
+        "fin": 1798651800.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798651800.0,
+        "fin": 1798653600.0
+      },
+      {
+        "titulo": "Tot Costa",
+        "descripcion": "· Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.\n· País: España\n· Presenta: Jordi Costa, Sònia Gelmà.",
+        "inicio": 1798653600.0,
+        "fin": 1798658700.0
+      },
+      {
+        "titulo": "Santa Coloma - Barcelona. Lliga Prime Futsal T26/27 - J.15 · Jornada 15: Santa Coloma - Barcelona",
+        "descripcion": "· Derbi català de futbol sala a l'última jornada del Torneig d'Obertura de la Lliga Prime Futsal.",
+        "inicio": 1798658700.0,
+        "fin": 1798665300.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798665300.0,
+        "fin": 1798667100.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798667100.0,
+        "fin": 1798668900.0
+      },
+      {
+        "titulo": "Tot Costa",
+        "descripcion": "· Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.\n· País: España\n· Presenta: Jordi Costa, Sònia Gelmà.",
+        "inicio": 1798668900.0,
+        "fin": 1798674000.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798674000.0,
+        "fin": 1798675200.0
+      },
+      {
+        "titulo": "Santa Coloma - Barcelona. Lliga Prime Futsal T26/27 - J.15 · Jornada 15: Santa Coloma - Barcelona",
+        "descripcion": "· Derbi català de futbol sala a l'última jornada del Torneig d'Obertura de la Lliga Prime Futsal.",
+        "inicio": 1798675200.0,
+        "fin": 1798680600.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798680600.0,
+        "fin": 1798681800.0
+      },
+      {
+        "titulo": "Tot Costa",
+        "descripcion": "· Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.\n· País: España\n· Presenta: Jordi Costa, Sònia Gelmà.",
+        "inicio": 1798681800.0,
+        "fin": 1798686900.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798686900.0,
+        "fin": 1798688100.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1798688100.0,
+        "fin": 1798692900.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798692900.0,
         "fin": 1798693200.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1798693200.0,
-        "fin": 1798707600.0
+        "fin": 1798694100.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798707600.0,
-        "fin": 1798722000.0
+        "titulo": "E3 Noticies",
+        "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
+        "inicio": 1798694100.0,
+        "fin": 1798696200.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798722000.0,
-        "fin": 1798736400.0
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798696200.0,
+        "fin": 1798697400.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798736400.0,
-        "fin": 1798750800.0
+        "titulo": "Aire Lliure: Empordanet, amb Bruno Oro",
+        "descripcion": "· Diuen que la millor manera de conèixer la Costa Brava és des del mar; ho tenen claríssim els monitors de caiac que acompanyaran Núria Picas vorejant les millors cales, però també ho diu Miquel Sunyer creador de les anomenades \"Vies Braves\".\n· País: España\n· Presenta: Núria Picas.",
+        "inicio": 1798697400.0,
+        "fin": 1798700100.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798750800.0,
-        "fin": 1798765200.0
+        "titulo": "Aire Lliure: Plana d'Urgell, amb Manu Guix",
+        "descripcion": "· El cantant i compositor Manu Guix és el protagonista de l'episodi d'avui.\n· País: España\n· Presenta: Núria Picas.",
+        "inicio": 1798700100.0,
+        "fin": 1798702800.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798765200.0,
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798702800.0,
+        "fin": 1798704000.0
+      },
+      {
+        "titulo": "Gala de les Estrelles del Futbol Català 2026",
+        "descripcion": "· Emissió de la Gala de les Estrelles del Futbol Català 2026.\n· País: España",
+        "inicio": 1798704000.0,
+        "fin": 1798708500.0
+      },
+      {
+        "titulo": "Salpem · Roses",
+        "descripcion": "· \"Salpem!\" proposa un passeig en vaixell des de diferents bases nàutiques, de Sant Carles de la Ràpita a Roses, sempre amb el mar com a escenari i amb l'objectiu de conèixer millor el litoral català.\n· País: España\n· Presenta: Marta Gibert.\n· Dirección: Marta Gibert.\n· Productora: TVC Televisió de Catalunya, Antàrtida.",
+        "inicio": 1798708500.0,
+        "fin": 1798710000.0
+      },
+      {
+        "titulo": "Salpem · L'Estartit",
+        "descripcion": "· \"Salpem!\" proposa un passeig en vaixell des de diferents bases nàutiques, de Sant Carles de la Ràpita a Roses, sempre amb el mar com a escenari i amb l'objectiu de conèixer millor el litoral català.\n· País: España\n· Presenta: Marta Gibert.\n· Dirección: Marta Gibert.\n· Productora: TVC Televisió de Catalunya, Antàrtida.",
+        "inicio": 1798710000.0,
+        "fin": 1798711620.0
+      },
+      {
+        "titulo": "La mar de bé: Felicitat",
+        "descripcion": "· Felicitat és el nom de la barca de l'Isca García, però també és el que es respira al Parc Natural del Cap de Creus: tranquil·litat, peix fresc, paisatge, mar, tradició.\n· País: España",
+        "inicio": 1798711620.0,
+        "fin": 1798713960.0
+      },
+      {
+        "titulo": "La mar de bé: Mèdan",
+        "descripcion": "· Les embarcacions de Roses esperen per sortir i arribar les primeres als caladors.\n· País: España",
+        "inicio": 1798713960.0,
+        "fin": 1798716420.0
+      },
+      {
+        "titulo": "El paisatge favorit de Catalunya · La Vall de Núria, Collsacabra i el Delta de l'Ebre",
+        "descripcion": "· Vall de Núria, Toni Albà Collsacabra, Antoni Bassas Delta de l'Ebre, Artur Gayà \"Quico el celio\".\n· País: España\n· Presenta: Raquel Sans.\n· Dirección: Francesc Pou.\n· Productora: TVC Televisió de Catalunya, Four Luck Banana.",
+        "inicio": 1798716420.0,
+        "fin": 1798719000.0
+      },
+      {
+        "titulo": "Santa Coloma - Barcelona. Lliga Prime Futsal T26/27 - J.15 · Jornada 15: Santa Coloma - Barcelona",
+        "descripcion": "· Derbi català de futbol sala a l'última jornada del Torneig d'Obertura de la Lliga Prime Futsal.",
+        "inicio": 1798719000.0,
+        "fin": 1798724400.0
+      },
+      {
+        "titulo": "E3 Noticies",
+        "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
+        "inicio": 1798724400.0,
+        "fin": 1798725900.0
+      },
+      {
+        "titulo": "GR Barcelona T1 · Nens grans",
+        "descripcion": "· Aquest recorregut s'ha proposat descobrir activitats destinades a nens.\n· País: España\n· Presenta: Marc de las Heras.\n· Dirección: Marc de las Heras.\n· Productora: Televisió de Catalunya (TV3).",
+        "inicio": 1798725900.0,
+        "fin": 1798727460.0
+      },
+      {
+        "titulo": "Los depredadores más letales de África: Pequeños pero letales · Small But Deadly",
+        "descripcion": "· Quan pensem en els animals més letals d'Àfrica, sovint ens venen al cap els grans depredadors. Però a Àfrica també hi ha moltíssims depredadors letals molt més petits que poden passar desapercebuts.\n· País: República Sudafricana\n· Productora: Aquavision TV Productions.",
+        "inicio": 1798727460.0,
+        "fin": 1798730520.0
+      },
+      {
+        "titulo": "El viatge de l'Unai",
+        "descripcion": "· La història real d'un nen de deu anys, l'Unai, i la seva família en un gran viatge.\n· País: España\n· Dirección: Andoni Canela.\n· Guion: Julio Mazarico, Unai Canela, Meritxell Margarit.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1798730520.0,
+        "fin": 1798734060.0
+      },
+      {
+        "titulo": "Sol a Groenlàndia",
+        "descripcion": "· L'Unai, un jove estudiant d'antropologia, viatja en solitari a Groenlàndia a la recerca d'ossos polars i bous mesquers. Travessa la tundra i passa més de cent nits acampant entre glaceres i llacs mentre descobreix la vida salvatge de l'Àrtic.\n· País: España\n· Dirección: Unai Canela.\n· Productora: OHM Proyectos de Implantación, Wanda Films S.L., 3Cat.",
+        "inicio": 1798734060.0,
+        "fin": 1798737900.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798737900.0,
+        "fin": 1798738200.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798738200.0,
+        "fin": 1798740000.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1798740000.0,
+        "fin": 1798745400.0
+      },
+      {
+        "titulo": "Temps de neu",
+        "descripcion": "· Temps de neu.\n· País: España\n· Dirección: Victor Patsi, Antoni Real.",
+        "inicio": 1798745400.0,
+        "fin": 1798746300.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798746300.0,
+        "fin": 1798754400.0
+      },
+      {
+        "titulo": "Onze",
+        "descripcion": "· Programa d'esports, que repassa l'actualitat del futbol i la lliga.\n· País: España\n· Presenta: Laia Tudel, Francesc Garriga.",
+        "inicio": 1798754400.0,
+        "fin": 1798757520.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798757520.0,
+        "fin": 1798757820.0
+      },
+      {
+        "titulo": "Campanades de Cap d'Any 2027 T1 · Campanades 2027",
+        "descripcion": "· Els presentadors del programa especial de Cap d'Any per quart any consecutiu, Miki Núñez i Laura Escanes, son els responsables de donar la benvinguda al 2027, amb un xou vibrant.\n· País: España",
+        "inicio": 1798757820.0,
+        "fin": 1798759200.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798759200.0,
+        "fin": 1798761000.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798761000.0,
+        "fin": 1798762800.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798762800.0,
+        "fin": 1798770900.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1798770900.0,
+        "fin": 1798776300.0
+      },
+      {
+        "titulo": "Onze",
+        "descripcion": "· Programa d'esports, que repassa l'actualitat del futbol i la lliga.\n· País: España\n· Presenta: Laia Tudel, Francesc Garriga.",
+        "inicio": 1798776300.0,
         "fin": 1798779600.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1798779600.0,
+        "fin": 1798780200.0
+      },
+      {
+        "titulo": "Espòiler",
+        "descripcion": "· Un programa dedicat al món dels cotxes, el caravaning i, les darreres novetats del sector.\n· País: España",
+        "inicio": 1798780200.0,
+        "fin": 1798782000.0
+      },
+      {
+        "titulo": "FIM X-Trial World Championship T26/27 · Pamplona",
+        "descripcion": "· Pamplona.",
+        "inicio": 1798782000.0,
+        "fin": 1798785900.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798785900.0,
         "fin": 1798794000.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
+        "titulo": "La mar de bé: Liris",
+        "descripcion": "· Barraca de pescadors Liris, Cala Tamariu, Palafrugell. En aquest capítol, els pescadors seran els convidats d'en Quim Casellas, que els prepararà un arròs socarrat com a agraïment per haver-lo acollit a les seves embarcacions.\n· País: España",
         "inicio": 1798794000.0,
-        "fin": 1798808400.0
+        "fin": 1798796400.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798808400.0,
-        "fin": 1798822800.0
+        "titulo": "El viatge de l'Unai",
+        "descripcion": "· La història real d'un nen de deu anys, l'Unai, i la seva família en un gran viatge.\n· País: España\n· Dirección: Andoni Canela.\n· Guion: Julio Mazarico, Unai Canela, Meritxell Margarit.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1798796400.0,
+        "fin": 1798800600.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798822800.0,
-        "fin": 1798837200.0
+        "titulo": "Sol a Groenlàndia",
+        "descripcion": "· L'Unai, un jove estudiant d'antropologia, viatja en solitari a Groenlàndia a la recerca d'ossos polars i bous mesquers. Travessa la tundra i passa més de cent nits acampant entre glaceres i llacs mentre descobreix la vida salvatge de l'Àrtic.\n· País: España\n· Dirección: Unai Canela.\n· Productora: OHM Proyectos de Implantación, Wanda Films S.L., 3Cat.",
+        "inicio": 1798800600.0,
+        "fin": 1798804500.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798837200.0,
-        "fin": 1798851600.0
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798804500.0,
+        "fin": 1798806300.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798851600.0,
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798806300.0,
+        "fin": 1798808100.0
+      },
+      {
+        "titulo": "Més enllà de les muntanyes",
+        "descripcion": "· Un viatge per la història d'una de les institucions esportives i culturals més antigues del món: el Centre Excursionista de Catalunya que aquest any compleix 150 anys de vida.\n· País: España",
+        "inicio": 1798808100.0,
+        "fin": 1798811400.0
+      },
+      {
+        "titulo": "L'Àliga vola",
+        "descripcion": "· El documental narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.",
+        "inicio": 1798811400.0,
+        "fin": 1798815300.0
+      },
+      {
+        "titulo": "El mètode Fuentes",
+        "descripcion": "· Acrobàcies inimaginables, prioritat per la salut mental i inclusió del rol masculí. Andrea Fuentes ha revolucionat la natació artística i s'ha convertit en una entrenadora admirada a tot el món.\n· País: España\n· Dirección: Mireia Vicente, Txus Villanova.\n· Productora: 3Cat.",
+        "inicio": 1798815300.0,
+        "fin": 1798818900.0
+      },
+      {
+        "titulo": "Els 40 de Toni Bou",
+        "descripcion": "· Documental sobre Toni Bou, el pilot de trial més llorejat de la història del motociclisme, amb un total de 40 títols mundials, fita aconseguida de manera consecutiva des de l'any 2007.\n· País: España",
+        "inicio": 1798818900.0,
+        "fin": 1798822200.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798822200.0,
+        "fin": 1798824000.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798824000.0,
+        "fin": 1798825800.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798825800.0,
+        "fin": 1798826700.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798826700.0,
+        "fin": 1798827900.0
+      },
+      {
+        "titulo": "Onze",
+        "descripcion": "· Programa d'esports, que repassa l'actualitat del futbol i la lliga.\n· País: España\n· Presenta: Laia Tudel, Francesc Garriga.",
+        "inicio": 1798827900.0,
+        "fin": 1798831200.0
+      },
+      {
+        "titulo": "E3 Noticies",
+        "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
+        "inicio": 1798831200.0,
+        "fin": 1798834500.0
+      },
+      {
+        "titulo": "Temps de neu",
+        "descripcion": "· Temps de neu.\n· País: España\n· Dirección: Victor Patsi, Antoni Real.",
+        "inicio": 1798834500.0,
+        "fin": 1798835280.0
+      },
+      {
+        "titulo": "Liga de Campeones F T25/26 · FC Barcelona - Olympique de Lió. Final",
+        "descripcion": "· Des d'Oslo, final de la Champions femenina de futbol. El Barça aspira al quart títol en la setena final que disputa de la màxima competició europea. Amb la narració de Gemma Mallorca; l'anàlisi de Mireia Vera; i Laura Brugués, a peu de gespa.",
+        "inicio": 1798835280.0,
+        "fin": 1798842300.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798842300.0,
+        "fin": 1798843200.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798843200.0,
+        "fin": 1798844400.0
+      },
+      {
+        "titulo": "Premier Padel Finals. Barcelona T2026 · Final: Tapia/Coello - Lebron/Augsburger",
+        "descripcion": "· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.\n· País: España",
+        "inicio": 1798844400.0,
+        "fin": 1798855200.0
+      },
+      {
+        "titulo": "Premier Padel Finals. Barcelona T2026 · Final Femenina: Josemaría/González - Calvo/Fernández",
+        "descripcion": "· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.\n· País: España",
+        "inicio": 1798855200.0,
+        "fin": 1798861800.0
+      },
+      {
+        "titulo": "E3 Noticies",
+        "descripcion": "· L'espai ofereix les notícies més destacades de l'actualitat esportiva.\n· País: España",
+        "inicio": 1798861800.0,
+        "fin": 1798863900.0
+      },
+      {
+        "titulo": "Espòiler",
+        "descripcion": "· Un programa dedicat al món dels cotxes, el caravaning i, les darreres novetats del sector.\n· País: España",
+        "inicio": 1798863900.0,
+        "fin": 1798865400.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798865400.0,
         "fin": 1798866000.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1798866000.0,
-        "fin": 1798880400.0
+        "fin": 1798867200.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798880400.0,
-        "fin": 1798894800.0
+        "titulo": "Temps de neu T2026 · Episodi 553",
+        "descripcion": "· \"Temps de neu\" és un programa dedicat a divulgar tot allò referent a la neu, activitats esportives i tota mena de competicions, tant oficials com amateurs. Intentem mostrar llocs i activitats arreu de Catalunya o del món sencer.",
+        "inicio": 1798867200.0,
+        "fin": 1798868100.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798894800.0,
-        "fin": 1798909200.0
+        "titulo": "Premier Padel Finals. Barcelona T2026 · Final Femenina: Josemaría/González - Calvo/Fernández",
+        "descripcion": "· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.\n· País: España",
+        "inicio": 1798868100.0,
+        "fin": 1798874700.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798909200.0,
-        "fin": 1798923600.0
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798874700.0,
+        "fin": 1798876500.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798923600.0,
-        "fin": 1798938000.0
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798876500.0,
+        "fin": 1798878300.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798938000.0,
+        "titulo": "Temps de neu T2026 · Episodi 553",
+        "descripcion": "· \"Temps de neu\" és un programa dedicat a divulgar tot allò referent a la neu, activitats esportives i tota mena de competicions, tant oficials com amateurs. Intentem mostrar llocs i activitats arreu de Catalunya o del món sencer.",
+        "inicio": 1798878300.0,
+        "fin": 1798879200.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1798879200.0,
+        "fin": 1798884600.0
+      },
+      {
+        "titulo": "Premier Padel Finals. Barcelona T2026 · Final: Tapia/Coello - Lebron/Augsburger",
+        "descripcion": "· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.\n· País: España",
+        "inicio": 1798884600.0,
+        "fin": 1798895400.0
+      },
+      {
+        "titulo": "Esports360 T2021 · Granollers, pit i collons",
+        "descripcion": "· Les veteranes del Club de Rem Santa Cristina fa tres anys que guanyen totes les competicions. A vegades incompreses, algunes havent superat ja els seixanta, formen un equip irrepetible.",
+        "inicio": 1798895400.0,
+        "fin": 1798896000.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798896000.0,
+        "fin": 1798897200.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798897200.0,
+        "fin": 1798898100.0
+      },
+      {
+        "titulo": "Gala de les Estrelles del Futbol Català 2026",
+        "descripcion": "· Emissió de la Gala de les Estrelles del Futbol Català 2026.\n· País: España",
+        "inicio": 1798898100.0,
+        "fin": 1798902600.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798902600.0,
+        "fin": 1798904700.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798904700.0,
+        "fin": 1798905600.0
+      },
+      {
+        "titulo": "Sala de Premsa",
+        "descripcion": "· Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.\n· País: España",
+        "inicio": 1798905600.0,
+        "fin": 1798906800.0
+      },
+      {
+        "titulo": "Primera Federación T26/27 · Jornada 18: Gimnàstic - Rayo Majadahonda",
+        "descripcion": "· Jornada 18 de Primera Federación 2026/2027 entre Gimnàstic de Tarragona y CF Rayo Majadahonda.\n· País: España",
+        "inicio": 1798906800.0,
+        "fin": 1798914600.0
+      },
+      {
+        "titulo": "DIRECTO · Gol a gol",
+        "descripcion": "· \"Gol a gol\" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.\n· País: España\n· Presenta: Xavier Valls, Jordi Grau.\n· Dirección: Xavier Torres.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1798914600.0,
+        "fin": 1798919700.0
+      },
+      {
+        "titulo": "Un dia de partit",
+        "descripcion": "· Seguiment d'un partit d'una manera original, des de la casa d'un personatge culer o des de un lloc que sigui especial per a ell.\n· País: España\n· Presenta: Victor Patsi.",
+        "inicio": 1798919700.0,
+        "fin": 1798926900.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1798926900.0,
+        "fin": 1798932300.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798932300.0,
+        "fin": 1798933500.0
+      },
+      {
+        "titulo": "DIRECTO · Gol a gol",
+        "descripcion": "· \"Gol a gol\" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.\n· País: España\n· Presenta: Xavier Valls, Jordi Grau.\n· Dirección: Xavier Torres.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1798933500.0,
+        "fin": 1798938900.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798938900.0,
+        "fin": 1798940100.0
+      },
+      {
+        "titulo": "Primera Federación T26/27 · Jornada 18: Gimnàstic - Rayo Majadahonda",
+        "descripcion": "· Jornada 18 de Primera Federación 2026/2027 entre Gimnàstic de Tarragona y CF Rayo Majadahonda.\n· País: España",
+        "inicio": 1798940100.0,
+        "fin": 1798946100.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798946100.0,
+        "fin": 1798947300.0
+      },
+      {
+        "titulo": "Gala de les Estrelles del Futbol Català 2026",
+        "descripcion": "· Emissió de la Gala de les Estrelles del Futbol Català 2026.\n· País: España",
+        "inicio": 1798947300.0,
+        "fin": 1798951800.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798951800.0,
         "fin": 1798952400.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
         "inicio": 1798952400.0,
-        "fin": 1798966800.0
+        "fin": 1798952700.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798966800.0,
-        "fin": 1798981200.0
+        "titulo": "Temps de neu T2026 · Episodi 553",
+        "descripcion": "· \"Temps de neu\" és un programa dedicat a divulgar tot allò referent a la neu, activitats esportives i tota mena de competicions, tant oficials com amateurs. Intentem mostrar llocs i activitats arreu de Catalunya o del món sencer.",
+        "inicio": 1798952700.0,
+        "fin": 1798953600.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798981200.0,
-        "fin": 1798995600.0
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798953600.0,
+        "fin": 1798955700.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1798995600.0,
-        "fin": 1799010000.0
+        "titulo": "Temps de neu T2026 · Episodi 553",
+        "descripcion": "· \"Temps de neu\" és un programa dedicat a divulgar tot allò referent a la neu, activitats esportives i tota mena de competicions, tant oficials com amateurs. Intentem mostrar llocs i activitats arreu de Catalunya o del món sencer.",
+        "inicio": 1798955700.0,
+        "fin": 1798956600.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1799010000.0,
-        "fin": 1799024400.0
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798956600.0,
+        "fin": 1798957800.0
       },
       {
-        "titulo": "Esport 3",
-        "descripcion": "· Esport 3.",
-        "inicio": 1799024400.0,
+        "titulo": "DIRECTO · Gol a gol",
+        "descripcion": "· \"Gol a gol\" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.\n· País: España\n· Presenta: Xavier Valls, Jordi Grau.\n· Dirección: Xavier Torres.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1798957800.0,
+        "fin": 1798963200.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1798963200.0,
+        "fin": 1798964400.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798964400.0,
+        "fin": 1798966200.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798966200.0,
+        "fin": 1798968000.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1798968000.0,
+        "fin": 1798970100.0
+      },
+      {
+        "titulo": "DIRECTO · Gol a gol",
+        "descripcion": "· \"Gol a gol\" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.\n· País: España\n· Presenta: Xavier Valls, Jordi Grau.\n· Dirección: Xavier Torres.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1798970100.0,
+        "fin": 1798975500.0
+      },
+      {
+        "titulo": "Hockey patines: OK Liga T26/27 · Jornada 11: Reus - Barcelona",
+        "descripcion": "· El liderat en joc a la Bombonera. El Reus Deportiu Brasilia és primer amb 25 punts, i els blaugranes són segons amb 22.",
+        "inicio": 1798975500.0,
+        "fin": 1798982400.0
+      },
+      {
+        "titulo": "Temps de neu T2026 · Episodi 553",
+        "descripcion": "· \"Temps de neu\" és un programa dedicat a divulgar tot allò referent a la neu, activitats esportives i tota mena de competicions, tant oficials com amateurs. Intentem mostrar llocs i activitats arreu de Catalunya o del món sencer.",
+        "inicio": 1798982400.0,
+        "fin": 1798983300.0
+      },
+      {
+        "titulo": "DIRECTO · Gol a gol",
+        "descripcion": "· \"Gol a gol\" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.\n· País: España\n· Presenta: Xavier Valls, Jordi Grau.\n· Dirección: Xavier Torres.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1798983300.0,
+        "fin": 1798988700.0
+      },
+      {
+        "titulo": "Liga de Campeones F T25/26 · FC Barcelona - Olympique de Lió. Final",
+        "descripcion": "· Des d'Oslo, final de la Champions femenina de futbol. El Barça aspira al quart títol en la setena final que disputa de la màxima competició europea. Amb la narració de Gemma Mallorca; l'anàlisi de Mireia Vera; i Laura Brugués, a peu de gespa.",
+        "inicio": 1798988700.0,
+        "fin": 1798995900.0
+      },
+      {
+        "titulo": "DIRECTO Jornada 18: Sant Andreu - Jaén T26/27 · Primera Federación",
+        "descripcion": "· La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.\n· País: España",
+        "inicio": 1798995900.0,
+        "fin": 1799003400.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1799003400.0,
+        "fin": 1799008800.0
+      },
+      {
+        "titulo": "Espòiler",
+        "descripcion": "· Un programa dedicat al món dels cotxes, el caravaning i, les darreres novetats del sector.\n· País: España",
+        "inicio": 1799008800.0,
+        "fin": 1799010420.0
+      },
+      {
+        "titulo": "Onze",
+        "descripcion": "· Programa d'esports, que repassa l'actualitat del futbol i la lliga.\n· País: España\n· Presenta: Laia Tudel, Francesc Garriga.",
+        "inicio": 1799010420.0,
+        "fin": 1799013600.0
+      },
+      {
+        "titulo": "DIRECTO · Gol a gol",
+        "descripcion": "· \"Gol a gol\" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.\n· País: España\n· Presenta: Xavier Valls, Jordi Grau.\n· Dirección: Xavier Torres.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1799013600.0,
+        "fin": 1799019000.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1799019000.0,
+        "fin": 1799020200.0
+      },
+      {
+        "titulo": "DIRECTO · Gol a gol",
+        "descripcion": "· \"Gol a gol\" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.\n· País: España\n· Presenta: Xavier Valls, Jordi Grau.\n· Dirección: Xavier Torres.\n· Productora: TVC Televisió de Catalunya.",
+        "inicio": 1799020200.0,
+        "fin": 1799025600.0
+      },
+      {
+        "titulo": "3CatInfo Esports",
+        "descripcion": "· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.\n· País: España",
+        "inicio": 1799025600.0,
+        "fin": 1799026800.0
+      },
+      {
+        "titulo": "DIRECTO Jornada 18: Sant Andreu - Jaén T26/27 · Primera Federación",
+        "descripcion": "· La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.\n· País: España",
+        "inicio": 1799026800.0,
+        "fin": 1799032800.0
+      },
+      {
+        "titulo": "Billar a 3 bandes",
+        "descripcion": "· Billar a 3 bandes.\n· País: España",
+        "inicio": 1799032800.0,
+        "fin": 1799038200.0
+      },
+      {
+        "titulo": "ZZ",
+        "descripcion": "· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.\n· País: España\n· Dirección: Dani Barcón.\n· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.",
+        "inicio": 1799038200.0,
         "fin": 1799038800.0
       },
       {
@@ -28034,186 +29000,192 @@
         "titulo": "Profilage: Perfiles criminales T7 E4 · La espía",
         "descripcion": "· Los agentes investigan el caso del asesinato de una anciana a la que han arrojado de un automóvil después de apuñalarla y de envenenarla.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
         "inicio": 1798603920.0,
-        "fin": 1798606800.0
+        "fin": 1798607280.0
+      },
+      {
+        "titulo": "Profilage: Perfiles criminales T7 E5 · De todo corazón",
+        "descripcion": "· Emma investiga un supuesto crimen a partir de la denuncia de un famoso médium. Éste asegura haber visto a un hombre muerto en el agua y rodeado de tulipanes.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
+        "inicio": 1798607280.0,
+        "fin": 1798610580.0
       },
       {
         "titulo": "Caso abierto T3 E17 · Superestrella",
         "descripcion": "· Lilly Rush reabre un asesinato de 1973 en el que la víctima era una estrella del tenis universitario en ascenso. Y es que la hermana de la deportista ha aparecido con nuevas evidencias: una toalla que tiene restos de veneno.\n· País: Estados Unidos\n· Dirección: Bill Eagles.\n· Reparto: Mel Harris, George Coe, Lizzie Peet, Haleigh Hurst, Erik Eidem, Sam Murphy, Alicia Ziegler, Nicholas Brown, Thomas F. Wilson, Colleen Foy, Pepper Sweeney, Jeremy Ratchford, Kathryn Morris, John Finn, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Jason Tracey, Craig S. O'Neill.\n· Productora: Merri D. Howard, Veena Sud, Jonathan Littman, Jerry Bruckheimer, Meredith Stiehm, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
-        "inicio": 1798606800.0,
-        "fin": 1798609500.0
+        "inicio": 1798610580.0,
+        "fin": 1798613100.0
       },
       {
         "titulo": "Caso abierto T3 E18 · Willkommen",
         "descripcion": "· Cuando el propietario de un teatro local encuentra un arma escondida en un armario que forma parte de la utilería, el equipo reabre un caso de 2002 en el que fue asesinada a tiros una actriz no profesional que cantaba en un cabaret.\n· País: Estados Unidos\n· Dirección: Paris Barclay.\n· Reparto: Timilee Romolini, Donna Pieroni, John Rubinstein, Dwayne Barnes, Laura Bell Bundy, Judi Barton, Eric Lange, Nicholas Brown, Colleen Foy, Jeremy Ratchford, Kathryn Morris, John Finn, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Andrea Newman.\n· Productora: Veena Sud, Merri D. Howard, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
-        "inicio": 1798609500.0,
-        "fin": 1798612200.0
+        "inicio": 1798613100.0,
+        "fin": 1798615680.0
       },
       {
         "titulo": "Sin rastro T4 E9 · Caída libre",
         "descripcion": "· El equipo de Malone busca a Max Cassidy, un agente del FBI amigo de Jack, que ha desaparecido tras dejar un emotivo mensaje.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1798612200.0,
-        "fin": 1798614900.0
+        "inicio": 1798615680.0,
+        "fin": 1798618260.0
       },
       {
         "titulo": "Sin rastro T4 E10 · Al caer la noche",
         "descripcion": "· Samantha investiga el caso de una mujer desaparecida con amnesia que podría ser una asesina.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1798614900.0,
-        "fin": 1798617600.0
+        "inicio": 1798618260.0,
+        "fin": 1798620900.0
       },
       {
         "titulo": "The Closer T3 E9 · Obcecados",
         "descripcion": "· Brenda está fuera de servicio tras haber matado a tiros a un asesino. Ahora debe escoltar a un periodista.\n· País: Estados Unidos\n· Dirección: Kevin Bacon.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, Kia Skrine, Corey Reynolds, Brendan Wayne, Frank Kopyc, Jason Grutter, Brian Goodman, Blake Shields, Phillip P Keene, Steve Braun, Michelle Clunie, Barry Corbin.\n· Guion: Hunt Baldwin, John Coveny.\n· Productora: Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1798617600.0,
-        "fin": 1798620300.0
+        "inicio": 1798620900.0,
+        "fin": 1798623480.0
       },
       {
         "titulo": "The Closer T3 E10 · Choque cultural",
         "descripcion": "· Brenda investiga el asesinato de una joven japonesa propietaria de una compañía de autobuses turísticos, cuyo cadáver ha aparecido en un autobús.\n· País: Estados Unidos\n· Dirección: Elodie Keene.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, Corey Reynolds, Juting Tsang, Samuel Shen Chong, Thomas Vincent Kelly, George Cheung, Elaine Kao, John Corbett, S. Epatha Merkerson, Raymond Ma, Barry Corbin, Kelvin Yu.\n· Guion: James Duff, Adam Belanoff.\n· Productora: Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1798620300.0,
-        "fin": 1798623000.0
+        "inicio": 1798623480.0,
+        "fin": 1798626240.0
       },
       {
         "titulo": "Caso abierto T4 E4 · Baby Blues",
         "descripcion": "· Lilly Rush reabre un caso de 1982 en el que un bebé falleció de síndrome de muerte súbita.\n· País: Estados Unidos\n· Dirección: David Barrett.\n· Reparto: Brian Bloom, Rachel Vacca, Jill Remez, Helene Masiko-Crews, Hunter Huston, Patricia de León, Lisa Carletto, Nicholas Brown, Susan Chuang, Nicholas Braun, Colleen Foy, Jeremy Ratchford, Kathryn Morris, John Finn, Daniel Pino, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Liz Garcia.\n· Productora: Jonathan Littman, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
-        "inicio": 1798623000.0,
-        "fin": 1798625700.0
+        "inicio": 1798626240.0,
+        "fin": 1798628880.0
       },
       {
         "titulo": "Caso abierto T4 E5 · Salvar a Sammy",
         "descripcion": "· Lilly Rush hará todo lo posible para que un niño autista les de las pistas necesarias para esclarecer quién disparó a los padres de éste.\n· País: Estados Unidos\n· Dirección: Paris Barclay.\n· Reparto: Jake Abel, Helene McCardle, Kenny Johnson, Elyse Mirto, Peter Mackenzie, Saige Thompson, Cole Petersen, Greg Cipes, Nicholas Brown, Nicholas Braun, Colleen Foy, Jeremy Ratchford, Kathryn Morris, John Finn, Daniel Pino, Tracie Thoms, Thom Barry, Danny Pino.\n· Guion: Tyler Bensinger.\n· Productora: Merri D. Howard, CBS Paramount Network Television, Veena Sud, Warner Bros. Television, CBS Productions, Jerry Bruckheimer Television.",
-        "inicio": 1798625700.0,
-        "fin": 1798628400.0
+        "inicio": 1798628880.0,
+        "fin": 1798631580.0
       },
       {
         "titulo": "Ley y orden: unidad de víctimas especiales T16 E18 · Una historia desoladora",
         "descripcion": "· La Unidad Especial de Víctimas se ponen a investigar tras oir una noticia que revela que una estudiante de la Universidad de Hudson ha sido violada por un grupo de 4 chicos de una fraternidad.\n· País: Estados Unidos\n· Dirección: Michael Slovis.\n· Reparto: Mariska Hargitay, Ice-T, Dann Florek, Richard Belzer, Kelli Giddish, B.D. Wong, Tamara Tunie, Christopher Meloni, Danny Pino.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
-        "inicio": 1798628400.0,
-        "fin": 1798631100.0
+        "inicio": 1798631580.0,
+        "fin": 1798634220.0
       },
       {
         "titulo": "Ley y orden: unidad de víctimas especiales T16 E19 · Buscando inmunizar",
         "descripcion": "· El equipo investiga una fiesta en la que están involucrados estudiantes de colegio.\n· País: Estados Unidos\n· Dirección: Holly Dale.\n· Reparto: Mariska Hargitay, Ice-T, Dann Florek, Richard Belzer, Kelli Giddish, B.D. Wong, Tamara Tunie, Christopher Meloni, Danny Pino.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
-        "inicio": 1798631100.0,
-        "fin": 1798633800.0
+        "inicio": 1798634220.0,
+        "fin": 1798636860.0
       },
       {
         "titulo": "Ley y orden: unidad de víctimas especiales T16 E20 · Soñar despierto",
         "descripcion": "· La investigación de la Unidad Especial de Víctimas y el Departamento de Policía de Chicago, cambia de localización cuando el sospechoso de violación y asesinato rapta a Nadia Decotis de la comisaría de Chicago y se la lleva a Nueva York.\n· País: Estados Unidos\n· Dirección: Martha Mitchell.\n· Reparto: Mariska Hargitay, Ice-T, Dann Florek, Richard Belzer, Kelli Giddish, B.D. Wong, Tamara Tunie, Christopher Meloni, Danny Pino.\n· Productora: Wolf Films, Universal Television, Studios USA Television.",
-        "inicio": 1798633800.0,
-        "fin": 1798636500.0
+        "inicio": 1798636860.0,
+        "fin": 1798639380.0
       },
       {
         "titulo": "The Closer T4 E4 · Cámara oculta",
         "descripcion": "· El periodista de Los Angeles es el primero en descubrir el asesinato de un hombre que llevaba un micrófono oculto.\n· País: Estados Unidos\n· Dirección: Elodie Keene.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Robert Gossett, G.W. Bailey, Corey Reynolds, David Kelsey, Phillip P Keene, Jackie Debatin, Ryan Van de Kamp Buchanan, Gina Ravera, Stephen Martines, Michael Paul Chan, Kevin Rankin, Poppy Montgomery, Kyra Sedgewick.\n· Guion: Steven Kane.\n· Productora: Mike Berchem, Ronald Chong, James Duff, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1798636500.0,
-        "fin": 1798639500.0
+        "inicio": 1798639380.0,
+        "fin": 1798642320.0
       },
       {
         "titulo": "The Closer T4 E5 · Crimen perfecto para Provenza",
         "descripcion": "· Provenza se mete en la piel de un asesino a sueldo para investigar el caso de un encargo de asesinato.\n· País: Estados Unidos\n· Dirección: Arvin Brown.\n· Reparto: Kyra Sedgwick, J.K. Simmons, Phillip P Keene, Robert Gossett, G.W. Bailey, Paola Menacho, Ryan Van de Kamp Buchanan, Gilbert Saldivar, Corey Reynolds, Toni Torres, Ari Rubin, Wilmer Calderon, Alex Veadov, Vasili Bogazianos, Jennifer Coolidge, Kyra Sedgewick.\n· Guion: Adam Belanoff.\n· Productora: Mike Berchem, Ronald Chong, Giampaolo Debole, Michael M. Robin, Michael Weiss, Warner Bros, Warner Bros. Television, The Shephard/Robin Company.",
-        "inicio": 1798639500.0,
-        "fin": 1798642800.0
+        "inicio": 1798642320.0,
+        "fin": 1798644900.0
       },
       {
         "titulo": "Rizzoli & Isles T5 E14 · Pie suelto",
         "descripcion": "· Cuando un pie humano es encontrado en la costa, el equipo es llamado para identificar a la víctima y detectar al asesino con más partes de cuerpo que también son encontradas.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
-        "inicio": 1798642800.0,
-        "fin": 1798646400.0
+        "inicio": 1798644900.0,
+        "fin": 1798647480.0
       },
       {
         "titulo": "Rizzoli & Isles T5 E15 · El sabueso",
         "descripcion": "· El equipo une fuerzas con un investigador privado para resolver un nuevo caso en el que un exitoso diseñador de ropa es envenenado. Mientras tanto, Jane pide a Maura que enseñe a Ángela a manejar mejor sus finanzas.\n· País: Estados Unidos\n· Reparto: Angie Harmon, Lorraine Bracco, Jordan Bridges, Sasha Alexander.\n· Productora: Ostar Productions.",
-        "inicio": 1798646400.0,
-        "fin": 1798650000.0
+        "inicio": 1798647480.0,
+        "fin": 1798650120.0
       },
       {
         "titulo": "Lucifer T2 E12 · El manillar del amor",
         "descripcion": "· Lucifer y Chloe investigan un envenenamiento cuyas víctimas no son el único objetivo. Charlotte quiere decirle a Lucifer que Chloe es obra de Dios.\n· País: Estados Unidos\n· Dirección: Eagle Egilsson, Karen Gaviola, Peter M. Lenkov.\n· Reparto: Tricia Helfer, Cardi Wong, Mike Doyle, Ashton Moio, Shaun Alphonso, April Grace.\n· Guion: Alex Katsnelson.\n· Productora: Jerry Bruckheimer, Jonathan C Brody, Sheri Elwood, Preston Fischer, Len Wiseman, Jonathan Littman.",
-        "inicio": 1798650000.0,
-        "fin": 1798652700.0
+        "inicio": 1798650120.0,
+        "fin": 1798652820.0
       },
       {
         "titulo": "Lucifer T2 E13 · Un buen día para morir",
         "descripcion": "· Chloe está envenenada, al borde de la muerte, y Lucifer traza un plan para poder conseguir el antídoto, aunque para ello tenga que morir.\n· País: Estados Unidos\n· Dirección: Peter M. Lenkov, Alrick Riley, Eagle Egilsson, Michael E. Satrazemis.\n· Reparto: Tim DeKay, Henry Barrial, Kim Green, Ian Verdun, Michael Imperioli, Peter Brown.\n· Guion: Chris Rafferty, Joe Henderson.\n· Productora: Jerry Bruckheimer, Len Wiseman, Sheri Elwood, Preston Fischer, Laurence Walsh, Jonathan Littman.",
-        "inicio": 1798652700.0,
-        "fin": 1798655400.0
+        "inicio": 1798652820.0,
+        "fin": 1798655700.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E14 · Reinas de Manhattan",
         "descripcion": "· Una drag-queen famosa, Tiffany Lamp, que también apareció en un reality es encontrada asesinada en un parque, y Danny y Baez intentan averiguar quién cometió el crimen.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798655400.0,
-        "fin": 1798658400.0
+        "inicio": 1798655700.0,
+        "fin": 1798658460.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E15 · Secretos a voces",
         "descripcion": "· Una chica desaparece después de salir de la escuela, y Danny y Baez lo investigan. Danny recuerda haber trabajado en un caso parecido años antes que aún sigue sin resolver.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798658400.0,
-        "fin": 1798661400.0
+        "inicio": 1798658460.0,
+        "fin": 1798661760.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E16 · Sal en la herida",
         "descripcion": "· Una mujer amenaza con suicidarse tras matar al hombre que provocó el accidente de tráfico en el que fallecieron sus padres. Danny debe encontrarla antes de que sea demasiado tarde. Mientras, Frank y su nieto Sean van de excursión.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798661400.0,
-        "fin": 1798664400.0
+        "inicio": 1798661760.0,
+        "fin": 1798664460.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E17 · El juego del noqueo",
         "descripcion": "· Una madre embarazada cae víctima de un juego y es golpeada en la cabeza por un adolescente. Danny y Baez investiga el caso.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798664400.0,
-        "fin": 1798667400.0
+        "inicio": 1798664460.0,
+        "fin": 1798667100.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E18 · Reparando daños",
         "descripcion": "· Danny y Baez investigan la muerte de una mujer cuyo cuerpo fue abandonado después de morir por una dosis letal de lidocaína.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798667400.0,
-        "fin": 1798670400.0
+        "inicio": 1798667100.0,
+        "fin": 1798670040.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E5 · Perdido y recuperado",
         "descripcion": "· Danny y Baez se encuentran investigando la desaparición de una adolescente, que podría haber sido secuestrada. Por su parte, Frank visita al cura del Departamento de Policía, arrestado por haber conducido bajo los efectos del alcohol.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798670400.0,
-        "fin": 1798673400.0
+        "inicio": 1798670040.0,
+        "fin": 1798673220.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E6 · Jóvenes en edad de madurar",
         "descripcion": "· Cuando un pandillero muere después de que Jamie le persiga, la conducta de Jamie se pone en duda. Mientras tanto, Baez se infiltra para obtener información sobre el prometido de la ex novia de Danny, que está traficando con drogas en su gimnasio.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798673400.0,
-        "fin": 1798676100.0
+        "inicio": 1798673220.0,
+        "fin": 1798675800.0
       },
       {
         "titulo": "Blue Bloods (Familia de policías) T4 E7 · Fulminado",
         "descripcion": "· Cuando un oficial es acusado de excederse en el uso de la fuerza con un sospechoso, Frank ve como su departamento es examinado por orden del alcalde. Mientras tanto, Danny y Baez investigan el asesinato de un ejecutivo endeudado por su adicción al juego.\n· País: Estados Unidos\n· Reparto: Donnie Wahlberg, Bridget Moynahan, Len Cariou, Will Estes, Tom Selleck, Amy Carlson.\n· Productora: CBS Productions, Paw in Your Face Productions, Panda Productions Inc.",
-        "inicio": 1798676100.0,
-        "fin": 1798678800.0
+        "inicio": 1798675800.0,
+        "fin": 1798678560.0
       },
       {
         "titulo": "Sin rastro T4 E9 · Caída libre",
         "descripcion": "· El equipo de Malone busca a Max Cassidy, un agente del FBI amigo de Jack, que ha desaparecido tras dejar un emotivo mensaje.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1798678800.0,
-        "fin": 1798681500.0
+        "inicio": 1798678560.0,
+        "fin": 1798680960.0
       },
       {
         "titulo": "Sin rastro T4 E10 · Al caer la noche",
         "descripcion": "· Samantha investiga el caso de una mujer desaparecida con amnesia que podría ser una asesina.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.",
-        "inicio": 1798681500.0,
-        "fin": 1798684200.0
+        "inicio": 1798680960.0,
+        "fin": 1798683900.0
+      },
+      {
+        "titulo": "Sin rastro T2 E12 · Halcones y palomas",
+        "descripcion": "· El equipo se enfrenta a la búsqueda de una abogado desaparecido.\n· País: Estados Unidos\n· Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Poppy Montgomery, Enrique Murciano.\n· Productora: Warner Bros. Television, Jerry Bruckheimer Television, Weller/Grossman Productions.",
+        "inicio": 1798683900.0,
+        "fin": 1798686420.0
       },
       {
         "titulo": "Profilage: Perfiles criminales T7 E6 · Momia",
         "descripcion": "· Los agentes descubren el cadáver de un hombre sin hogar en el Bosque de Bolonia, que murió después de escribir tres letras con las uñas en el suelo.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
-        "inicio": 1798684200.0,
-        "fin": 1798687500.0
+        "inicio": 1798686420.0,
+        "fin": 1798689600.0
       },
       {
         "titulo": "Profilage: Perfiles criminales T7 E7 · Los elegidos (I)",
         "descripcion": "· Los agentes investigan el violento asesinato de un abogado, un caso muy personal para Rocher ya que la víctima tenía relación con la familia de la novia de su hijo.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
-        "inicio": 1798687500.0,
-        "fin": 1798690500.0
-      },
-      {
-        "titulo": "Profilage: Perfiles criminales T7 E8 · Los elegidos (II)",
-        "descripcion": "· Adele averigua que el centro educativo situado en Yonne es una peligrosa secta que droga a los niños y les obliga incluso a matar a sus padres.\n· País: Francia\n· Reparto: Raphaël Ferret, Odile Vuillemin, Jean-Michel Martial, Vanessa Valence, Guillaume Cramoisan, Guillaume de Tonquédec.\n· Productora: Radio Télévision Belge Francophone (RTBF), Beaubourg Audiovisuel, Be Films.",
-        "inicio": 1798690500.0,
+        "inicio": 1798689600.0,
         "fin": 1798693200.0
       },
       {
